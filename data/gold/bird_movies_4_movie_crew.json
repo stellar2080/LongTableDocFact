@@ -1,0 +1,962 @@
+{
+ "doc_id": "bird_movies_4_movie_crew",
+ "uid": "bird.movies_4.movie_crew",
+ "split": "train",
+ "db": "movies_4",
+ "table": "movie_crew",
+ "src": "bird",
+ "cols": [
+  "movie_id",
+  "person_id",
+  "department_id",
+  "job"
+ ],
+ "types": [
+  "INTEGER",
+  "INTEGER",
+  "INTEGER",
+  "TEXT"
+ ],
+ "window": {
+  "start": 140,
+  "n": 136
+ },
+ "rows_per_page": 34,
+ "n_rows": 136,
+ "n_cols": 4,
+ "rows": [
+  [
+   "58",
+   "1704",
+   "2",
+   "Director"
+  ],
+  [
+   "58",
+   "770",
+   "3",
+   "Producer"
+  ],
+  [
+   "58",
+   "1705",
+   "4",
+   "Screenplay"
+  ],
+  [
+   "58",
+   "1705",
+   "4",
+   "Author"
+  ],
+  [
+   "58",
+   "1706",
+   "4",
+   "Screenplay"
+  ],
+  [
+   "58",
+   "1706",
+   "4",
+   "Author"
+  ],
+  [
+   "58",
+   "1721",
+   "5",
+   "Editor"
+  ],
+  [
+   "58",
+   "1722",
+   "5",
+   "Editor"
+  ],
+  [
+   "58",
+   "947",
+   "6",
+   "Original Music Composer"
+  ],
+  [
+   "58",
+   "2443",
+   "3",
+   "Executive Producer"
+  ],
+  [
+   "58",
+   "2444",
+   "3",
+   "Executive Producer"
+  ],
+  [
+   "58",
+   "2445",
+   "3",
+   "Executive Producer"
+  ],
+  [
+   "58",
+   "2446",
+   "3",
+   "Executive Producer"
+  ],
+  [
+   "58",
+   "2447",
+   "3",
+   "Producer"
+  ],
+  [
+   "58",
+   "2448",
+   "3",
+   "Producer"
+  ],
+  [
+   "58",
+   "2215",
+   "3",
+   "Casting"
+  ],
+  [
+   "58",
+   "1226",
+   "7",
+   "Production Design"
+  ],
+  [
+   "58",
+   "146439",
+   "7",
+   "Conceptual Design"
+  ],
+  [
+   "58",
+   "406204",
+   "8",
+   "Makeup Department Head"
+  ],
+  [
+   "58",
+   "1368867",
+   "10",
+   "Special Effects Supervisor"
+  ],
+  [
+   "58",
+   "1424894",
+   "8",
+   "Hairstylist"
+  ],
+  [
+   "58",
+   "1454884",
+   "10",
+   "Visual Effects"
+  ],
+  [
+   "2454",
+   "1326",
+   "3",
+   "Casting"
+  ],
+  [
+   "2454",
+   "2073",
+   "3",
+   "Casting"
+  ],
+  [
+   "2454",
+   "4854",
+   "3",
+   "Associate Producer"
+  ],
+  [
+   "2454",
+   "4856",
+   "3",
+   "Associate Producer"
+  ],
+  [
+   "2454",
+   "5162",
+   "3",
+   "Producer"
+  ],
+  [
+   "2454",
+   "5524",
+   "4",
+   "Screenplay"
+  ],
+  [
+   "2454",
+   "5524",
+   "2",
+   "Director"
+  ],
+  [
+   "2454",
+   "5524",
+   "3",
+   "Producer"
+  ],
+  [
+   "2454",
+   "5525",
+   "4",
+   "Novel"
+  ],
+  [
+   "2454",
+   "5541",
+   "3",
+   "Producer"
+  ],
+  [
+   "2454",
+   "5542",
+   "5",
+   "Editor"
+  ],
+  [
+   "2454",
+   "5543",
+   "3",
+   "Co-Producer"
+  ],
+  [
+   "2454",
+   "5544",
+   "3",
+   "Executive Producer"
+  ],
+  [
+   "2454",
+   "5545",
+   "3",
+   "Co-Producer"
+  ],
+  [
+   "2454",
+   "5547",
+   "7",
+   "Production Design"
+  ],
+  [
+   "2454",
+   "5548",
+   "7",
+   "Set Decoration"
+  ],
+  [
+   "2454",
+   "5549",
+   "8",
+   "Costume Design"
+  ],
+  [
+   "2454",
+   "5551",
+   "4",
+   "Screenplay"
+  ],
+  [
+   "2454",
+   "5552",
+   "4",
+   "Screenplay"
+  ],
+  [
+   "2454",
+   "5553",
+   "6",
+   "Original Music Composer"
+  ],
+  [
+   "2454",
+   "8677",
+   "1",
+   "Director of Photography"
+  ],
+  [
+   "2454",
+   "9420",
+   "7",
+   "Art Direction"
+  ],
+  [
+   "2454",
+   "12579",
+   "1",
+   "Still Photographer"
+  ],
+  [
+   "2454",
+   "33931",
+   "9",
+   "Second Unit Cinematographer"
+  ],
+  [
+   "2454",
+   "25137",
+   "3",
+   "Casting"
+  ],
+  [
+   "2454",
+   "25729",
+   "3",
+   "Casting"
+  ],
+  [
+   "2454",
+   "29609",
+   "7",
+   "Art Direction"
+  ],
+  [
+   "2454",
+   "37299",
+   "7",
+   "Art Direction"
+  ],
+  [
+   "2454",
+   "37301",
+   "7",
+   "Supervising Art Director"
+  ],
+  [
+   "2454",
+   "71577",
+   "7",
+   "Art Direction"
+  ],
+  [
+   "2454",
+   "71579",
+   "7",
+   "Art Direction"
+  ],
+  [
+   "2454",
+   "77730",
+   "7",
+   "Art Direction"
+  ],
+  [
+   "2454",
+   "132596",
+   "7",
+   "Art Direction"
+  ],
+  [
+   "2454",
+   "132648",
+   "8",
+   "Set Costumer"
+  ],
+  [
+   "2454",
+   "213665",
+   "3",
+   "Associate Producer"
+  ],
+  [
+   "2454",
+   "962164",
+   "7",
+   "Art Direction"
+  ],
+  [
+   "2454",
+   "979175",
+   "9",
+   "Second Unit Cinematographer"
+  ],
+  [
+   "2454",
+   "1014915",
+   "3",
+   "Casting Associate"
+  ],
+  [
+   "2454",
+   "1037310",
+   "1",
+   "Camera Operator"
+  ],
+  [
+   "2454",
+   "1117945",
+   "3",
+   "Line Producer"
+  ],
+  [
+   "2454",
+   "1117946",
+   "3",
+   "Line Producer"
+  ],
+  [
+   "2454",
+   "1117947",
+   "5",
+   "Editor"
+  ],
+  [
+   "2454",
+   "1323281",
+   "8",
+   "Costume Supervisor"
+  ],
+  [
+   "2454",
+   "1327838",
+   "9",
+   "Armorer"
+  ],
+  [
+   "2454",
+   "1334420",
+   "7",
+   "Art Direction"
+  ],
+  [
+   "2454",
+   "1337411",
+   "6",
+   "Music Editor"
+  ],
+  [
+   "2454",
+   "1389541",
+   "11",
+   "Gaffer"
+  ],
+  [
+   "2454",
+   "1390382",
+   "6",
+   "Music Editor"
+  ],
+  [
+   "2454",
+   "1391730",
+   "1",
+   "Still Photographer"
+  ],
+  [
+   "2454",
+   "1392245",
+   "1",
+   "Still Photographer"
+  ],
+  [
+   "2454",
+   "1393282",
+   "7",
+   "Art Department Coordinator"
+  ],
+  [
+   "2454",
+   "1394072",
+   "1",
+   "Steadicam Operator"
+  ],
+  [
+   "2454",
+   "1394073",
+   "1",
+   "Camera Operator"
+  ],
+  [
+   "2454",
+   "1394117",
+   "7",
+   "Art Department Coordinator"
+  ],
+  [
+   "2454",
+   "1398935",
+   "11",
+   "Gaffer"
+  ],
+  [
+   "2454",
+   "1401803",
+   "10",
+   "Visual Effects Supervisor"
+  ],
+  [
+   "2454",
+   "1404739",
+   "1",
+   "Helicopter Camera"
+  ],
+  [
+   "2454",
+   "1405219",
+   "6",
+   "Music Editor"
+  ],
+  [
+   "2454",
+   "1405241",
+   "1",
+   "Helicopter Camera"
+  ],
+  [
+   "2454",
+   "1408834",
+   "11",
+   "Rigging Gaffer"
+  ],
+  [
+   "2454",
+   "1412990",
+   "1",
+   "Camera Operator"
+  ],
+  [
+   "2454",
+   "1417999",
+   "8",
+   "Set Costumer"
+  ],
+  [
+   "2454",
+   "1425500",
+   "1",
+   "Camera Operator"
+  ],
+  [
+   "2454",
+   "1425503",
+   "11",
+   "Gaffer"
+  ],
+  [
+   "2454",
+   "1430496",
+   "1",
+   "Still Photographer"
+  ],
+  [
+   "2454",
+   "1447503",
+   "10",
+   "Modeling"
+  ],
+  [
+   "2454",
+   "1447518",
+   "9",
+   "Stunts"
+  ],
+  [
+   "2454",
+   "1447524",
+   "7",
+   "Conceptual Design"
+  ],
+  [
+   "2454",
+   "1452991",
+   "10",
+   "Animation"
+  ],
+  [
+   "2454",
+   "1455486",
+   "2",
+   "Assistant Director"
+  ],
+  [
+   "2454",
+   "1459657",
+   "6",
+   "Orchestrator"
+  ],
+  [
+   "2454",
+   "1460588",
+   "9",
+   "Special Effects"
+  ],
+  [
+   "2454",
+   "1477203",
+   "3",
+   "Associate Producer"
+  ],
+  [
+   "2454",
+   "1483583",
+   "2",
+   "Script Supervisor"
+  ],
+  [
+   "2454",
+   "1515651",
+   "6",
+   "Orchestrator"
+  ],
+  [
+   "2454",
+   "1554878",
+   "7",
+   "Art Department Coordinator"
+  ],
+  [
+   "2454",
+   "1554879",
+   "9",
+   "Armorer"
+  ],
+  [
+   "2454",
+   "1554883",
+   "8",
+   "Costume Supervisor"
+  ],
+  [
+   "2454",
+   "1554884",
+   "8",
+   "Set Costumer"
+  ],
+  [
+   "2454",
+   "1554885",
+   "8",
+   "Set Costumer"
+  ],
+  [
+   "2454",
+   "1554886",
+   "6",
+   "Orchestrator"
+  ],
+  [
+   "2454",
+   "1554887",
+   "11",
+   "Gaffer"
+  ],
+  [
+   "2454",
+   "1554889",
+   "1",
+   "Underwater Camera"
+  ],
+  [
+   "1865",
+   "120",
+   "1",
+   "Director of Photography"
+  ],
+  [
+   "1865",
+   "770",
+   "3",
+   "Producer"
+  ],
+  [
+   "1865",
+   "1705",
+   "4",
+   "Screenplay"
+  ],
+  [
+   "1865",
+   "1706",
+   "4",
+   "Screenplay"
+  ],
+  [
+   "1865",
+   "1706",
+   "3",
+   "Executive Producer"
+  ],
+  [
+   "1865",
+   "947",
+   "6",
+   "Original Music Composer"
+  ],
+  [
+   "1865",
+   "2444",
+   "3",
+   "Executive Producer"
+  ],
+  [
+   "1865",
+   "2446",
+   "3",
+   "Executive Producer"
+  ],
+  [
+   "1865",
+   "900",
+   "6",
+   "Sound Re-Recording Mixer"
+  ],
+  [
+   "1865",
+   "4034",
+   "8",
+   "Costume Design"
+  ],
+  [
+   "1865",
+   "5132",
+   "6",
+   "Music Supervisor"
+  ],
+  [
+   "1865",
+   "6051",
+   "5",
+   "Editor"
+  ],
+  [
+   "1865",
+   "8159",
+   "6",
+   "Supervising Sound Editor"
+  ],
+  [
+   "1865",
+   "8165",
+   "6",
+   "Sound Effects Editor"
+  ],
+  [
+   "1865",
+   "10122",
+   "3",
+   "Executive Producer"
+  ],
+  [
+   "1865",
+   "14915",
+   "7",
+   "Set Decoration"
+  ],
+  [
+   "1865",
+   "11002",
+   "7",
+   "Production Design"
+  ],
+  [
+   "1865",
+   "17633",
+   "2",
+   "Director"
+  ],
+  [
+   "1865",
+   "113073",
+   "6",
+   "Sound Re-Recording Mixer"
+  ],
+  [
+   "1865",
+   "68016",
+   "6",
+   "Orchestrator"
+  ],
+  [
+   "1865",
+   "406204",
+   "8",
+   "Makeup Department Head"
+  ],
+  [
+   "1865",
+   "1255687",
+   "3",
+   "Executive Producer"
+  ],
+  [
+   "1865",
+   "1351274",
+   "7",
+   "Set Decoration"
+  ],
+  [
+   "1865",
+   "1352966",
+   "5",
+   "Dialogue Editor"
+  ],
+  [
+   "1865",
+   "1352968",
+   "5",
+   "Dialogue Editor"
+  ],
+  [
+   "1865",
+   "1355532",
+   "2",
+   "Script Supervisor"
+  ],
+  [
+   "1865",
+   "1368849",
+   "5",
+   "Editor"
+  ],
+  [
+   "1865",
+   "1368884",
+   "6",
+   "Music Editor"
+  ],
+  [
+   "1865",
+   "1368884",
+   "6",
+   "Music Supervisor"
+  ],
+  [
+   "1865",
+   "1378168",
+   "6",
+   "Supervising Sound Editor"
+  ],
+  [
+   "1865",
+   "1393883",
+   "1",
+   "Still Photographer"
+  ]
+ ],
+ "layouts": {
+  "base": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P1_drop_header": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P2_drop_key": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P6_col_drift": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P5_header_orphan": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 0
+   },
+   {
+    "page": 2,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 3,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 4,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 5,
+    "lo": 102,
+    "hi": 136
+   }
+  ]
+ }
+}

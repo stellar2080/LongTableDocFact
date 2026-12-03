@@ -1,0 +1,1100 @@
+{
+ "doc_id": "bird_movies_4_movie_cast",
+ "uid": "bird.movies_4.movie_cast",
+ "split": "train",
+ "db": "movies_4",
+ "table": "movie_cast",
+ "src": "bird",
+ "cols": [
+  "movie_id",
+  "person_id",
+  "character_name",
+  "gender_id",
+  "cast_order"
+ ],
+ "types": [
+  "INTEGER",
+  "INTEGER",
+  "TEXT",
+  "INTEGER",
+  "INTEGER"
+ ],
+ "window": {
+  "start": 130,
+  "n": 136
+ },
+ "rows_per_page": 34,
+ "n_rows": 136,
+ "n_cols": 5,
+ "rows": [
+  [
+   "559",
+   "1292243",
+   "ER Nurse (uncredited)",
+   "1",
+   "96"
+  ],
+  [
+   "559",
+   "1781334",
+   "Dog Walker (uncredited)",
+   "1",
+   "97"
+  ],
+  [
+   "559",
+   "1752230",
+   "Observer (uncredited)",
+   "0",
+   "98"
+  ],
+  [
+   "559",
+   "1781221",
+   "Businesswoman (uncredited)",
+   "1",
+   "99"
+  ],
+  [
+   "559",
+   "570374",
+   "Woman in Court (uncredited)",
+   "1",
+   "100"
+  ],
+  [
+   "559",
+   "1246221",
+   "British Publicist (uncredited)",
+   "1",
+   "101"
+  ],
+  [
+   "559",
+   "1781344",
+   "Shocked Pedestrian (uncredited)",
+   "1",
+   "102"
+  ],
+  [
+   "559",
+   "1781345",
+   "Journalist (uncredited)",
+   "1",
+   "103"
+  ],
+  [
+   "559",
+   "1781346",
+   "Girl Screaming in Camaro (uncredited)",
+   "1",
+   "104"
+  ],
+  [
+   "559",
+   "1781347",
+   "Kid in Times Square (uncredited)",
+   "0",
+   "105"
+  ],
+  [
+   "559",
+   "163930",
+   "Oscorp Receptionist (uncredited)",
+   "1",
+   "106"
+  ],
+  [
+   "559",
+   "1781348",
+   "Girl in Times Square (uncredited)",
+   "1",
+   "107"
+  ],
+  [
+   "559",
+   "1697017",
+   "Robbie's Assistant (uncredited)",
+   "1",
+   "108"
+  ],
+  [
+   "559",
+   "1781349",
+   "Theatergoer (uncredited)",
+   "0",
+   "109"
+  ],
+  [
+   "559",
+   "1480150",
+   "Businessman (uncredited)",
+   "0",
+   "110"
+  ],
+  [
+   "559",
+   "1178562",
+   "Beautiful Girl (uncredited)",
+   "1",
+   "111"
+  ],
+  [
+   "559",
+   "1344665",
+   "Beautiful Woman (uncredited)",
+   "1",
+   "112"
+  ],
+  [
+   "559",
+   "118389",
+   "Police Officer (uncredited)",
+   "0",
+   "113"
+  ],
+  [
+   "559",
+   "1781350",
+   "Beautiful Woman (uncredited)",
+   "1",
+   "114"
+  ],
+  [
+   "559",
+   "1781351",
+   "Beautiful Woman (uncredited)",
+   "0",
+   "115"
+  ],
+  [
+   "559",
+   "60127",
+   "Businesswoman (uncredited)",
+   "1",
+   "116"
+  ],
+  [
+   "559",
+   "1781352",
+   "Pedestrian (uncredited)",
+   "0",
+   "117"
+  ],
+  [
+   "559",
+   "1422991",
+   "Sandman Victim (uncredited)",
+   "1",
+   "118"
+  ],
+  [
+   "559",
+   "106147",
+   "Bad Girl (uncredited)",
+   "1",
+   "119"
+  ],
+  [
+   "559",
+   "1691382",
+   "City Hall Cheerer (uncredited)",
+   "0",
+   "120"
+  ],
+  [
+   "559",
+   "1781353",
+   "Guy with Ticket (uncredited)",
+   "0",
+   "121"
+  ],
+  [
+   "559",
+   "1367833",
+   "Jazz Club Beatnik (uncredited)",
+   "0",
+   "122"
+  ],
+  [
+   "559",
+   "1781354",
+   "Jazz Club Guest (uncredited)",
+   "0",
+   "123"
+  ],
+  [
+   "559",
+   "1781355",
+   "Cafu00e9 Girl (uncredited)",
+   "1",
+   "124"
+  ],
+  [
+   "559",
+   "1781356",
+   "Jazz Club Patron (uncredited)",
+   "1",
+   "125"
+  ],
+  [
+   "559",
+   "1340943",
+   "Jazz Club Waitress (uncredited)",
+   "1",
+   "126"
+  ],
+  [
+   "559",
+   "211964",
+   "Firefighter (uncredited)",
+   "0",
+   "127"
+  ],
+  [
+   "559",
+   "1781358",
+   "Police Officer (uncredited)",
+   "0",
+   "128"
+  ],
+  [
+   "559",
+   "1778304",
+   "Broadway Audience Member (uncredited)",
+   "0",
+   "129"
+  ],
+  [
+   "559",
+   "1781359",
+   "Jazz Club Musician (uncredited)",
+   "0",
+   "130"
+  ],
+  [
+   "559",
+   "1781360",
+   "Girl in Cab (uncredited)",
+   "1",
+   "131"
+  ],
+  [
+   "559",
+   "1454306",
+   "Model (uncredited)",
+   "1",
+   "132"
+  ],
+  [
+   "559",
+   "1781361",
+   "Hot Girl (uncredited)",
+   "0",
+   "133"
+  ],
+  [
+   "559",
+   "1781362",
+   "Beautiful Woman (uncredited)",
+   "1",
+   "134"
+  ],
+  [
+   "559",
+   "1781365",
+   "Bar Patron #5 (uncredited)",
+   "0",
+   "135"
+  ],
+  [
+   "559",
+   "1614425",
+   "Model (uncredited)",
+   "1",
+   "136"
+  ],
+  [
+   "559",
+   "567242",
+   "Model (uncredited)",
+   "0",
+   "137"
+  ],
+  [
+   "559",
+   "1781366",
+   "Student (uncredited)",
+   "0",
+   "138"
+  ],
+  [
+   "559",
+   "1781368",
+   "Restaurant Patron (uncredited)",
+   "0",
+   "139"
+  ],
+  [
+   "559",
+   "1225878",
+   "ER Nurse (uncredited)",
+   "1",
+   "140"
+  ],
+  [
+   "559",
+   "1781371",
+   "City Hall Cheerer (uncredited)",
+   "0",
+   "141"
+  ],
+  [
+   "559",
+   "1368459",
+   "Spectator (uncredited)",
+   "2",
+   "142"
+  ],
+  [
+   "767",
+   "10980",
+   "Harry Potter",
+   "2",
+   "0"
+  ],
+  [
+   "767",
+   "10989",
+   "Ron Weasley",
+   "2",
+   "1"
+  ],
+  [
+   "767",
+   "10990",
+   "Hermione Granger",
+   "1",
+   "2"
+  ],
+  [
+   "767",
+   "10993",
+   "Draco Malfoy",
+   "2",
+   "3"
+  ],
+  [
+   "767",
+   "5658",
+   "Albus Dumbledore",
+   "2",
+   "4"
+  ],
+  [
+   "767",
+   "388",
+   "Horace Slughorn",
+   "2",
+   "5"
+  ],
+  [
+   "767",
+   "1283",
+   "Bellatrix Lestrange",
+   "1",
+   "6"
+  ],
+  [
+   "767",
+   "1923",
+   "Rubeus Hagrid",
+   "2",
+   "7"
+  ],
+  [
+   "767",
+   "10978",
+   "Minerva McGonagall",
+   "1",
+   "8"
+  ],
+  [
+   "767",
+   "4566",
+   "Severus Snape",
+   "2",
+   "9"
+  ],
+  [
+   "767",
+   "9191",
+   "Peter Pettigrew",
+   "2",
+   "10"
+  ],
+  [
+   "767",
+   "11207",
+   "Remus Lupin",
+   "2",
+   "11"
+  ],
+  [
+   "767",
+   "477",
+   "Molly Weasley",
+   "1",
+   "12"
+  ],
+  [
+   "767",
+   "96841",
+   "Neville Longbottom",
+   "2",
+   "13"
+  ],
+  [
+   "767",
+   "140367",
+   "Luna Lovegood",
+   "1",
+   "14"
+  ],
+  [
+   "767",
+   "10991",
+   "Ginny Weasley",
+   "1",
+   "15"
+  ],
+  [
+   "767",
+   "140368",
+   "George Weasley",
+   "2",
+   "16"
+  ],
+  [
+   "767",
+   "96851",
+   "Fred Weasley",
+   "2",
+   "17"
+  ],
+  [
+   "767",
+   "20999",
+   "Arthur Weasley",
+   "2",
+   "18"
+  ],
+  [
+   "767",
+   "11184",
+   "Filius Flitwick",
+   "2",
+   "19"
+  ],
+  [
+   "767",
+   "3300",
+   "Nymphadora Tonks",
+   "1",
+   "20"
+  ],
+  [
+   "767",
+   "234933",
+   "Cho Chang",
+   "1",
+   "21"
+  ],
+  [
+   "767",
+   "60348",
+   "Fenrir Greyback",
+   "2",
+   "22"
+  ],
+  [
+   "767",
+   "10988",
+   "Lily Potter",
+   "1",
+   "23"
+  ],
+  [
+   "767",
+   "15737",
+   "Narcissa Malfoy",
+   "1",
+   "24"
+  ],
+  [
+   "767",
+   "234934",
+   "Cormac McLaggen",
+   "2",
+   "25"
+  ],
+  [
+   "767",
+   "11180",
+   "Argus Filch",
+   "2",
+   "26"
+  ],
+  [
+   "767",
+   "964834",
+   "Tom Riddle (16 Years)",
+   "2",
+   "27"
+  ],
+  [
+   "767",
+   "1114487",
+   "Tom Riddle (11 Years)",
+   "0",
+   "28"
+  ],
+  [
+   "767",
+   "9138",
+   "Poppy Pomfrey",
+   "1",
+   "29"
+  ],
+  [
+   "767",
+   "234926",
+   "Padma Patil",
+   "1",
+   "30"
+  ],
+  [
+   "767",
+   "234925",
+   "Parvati Patil",
+   "0",
+   "31"
+  ],
+  [
+   "767",
+   "174398",
+   "Katie Bell",
+   "1",
+   "32"
+  ],
+  [
+   "767",
+   "234922",
+   "Seamus Finnigan",
+   "2",
+   "33"
+  ],
+  [
+   "767",
+   "234929",
+   "Romilda Vane",
+   "1",
+   "34"
+  ],
+  [
+   "767",
+   "11212",
+   "Gregory Goyle",
+   "2",
+   "35"
+  ],
+  [
+   "767",
+   "956224",
+   "Vincent Crabbe",
+   "2",
+   "36"
+  ],
+  [
+   "767",
+   "234928",
+   "Pansy Parkinson",
+   "1",
+   "37"
+  ],
+  [
+   "767",
+   "234924",
+   "Lavender Brown",
+   "1",
+   "38"
+  ],
+  [
+   "767",
+   "234927",
+   "Blaise Zabini",
+   "0",
+   "39"
+  ],
+  [
+   "767",
+   "234923",
+   "Dean Thomas",
+   "0",
+   "40"
+  ],
+  [
+   "767",
+   "1796454",
+   "Marcus Belby",
+   "0",
+   "41"
+  ],
+  [
+   "767",
+   "568374",
+   "Nigel Wolpert",
+   "0",
+   "42"
+  ],
+  [
+   "767",
+   "52888",
+   "Eldred Worple",
+   "2",
+   "43"
+  ],
+  [
+   "767",
+   "234930",
+   "Leanne",
+   "0",
+   "44"
+  ],
+  [
+   "767",
+   "202032",
+   "Amycus Carrow",
+   "2",
+   "45"
+  ],
+  [
+   "767",
+   "568378",
+   "Alecto Carrow",
+   "1",
+   "46"
+  ],
+  [
+   "767",
+   "234919",
+   "Thorfinn Rowle",
+   "2",
+   "47"
+  ],
+  [
+   "767",
+   "89387",
+   "Waitress",
+   "0",
+   "48"
+  ],
+  [
+   "1452",
+   "17271",
+   "Superman / Clark Kent",
+   "2",
+   "0"
+  ],
+  [
+   "1452",
+   "1979",
+   "Lex Luthor",
+   "2",
+   "1"
+  ],
+  [
+   "1452",
+   "7517",
+   "Lois Lane",
+   "1",
+   "2"
+  ],
+  [
+   "1452",
+   "11006",
+   "Richard White",
+   "2",
+   "3"
+  ],
+  [
+   "1452",
+   "7489",
+   "Kitty Kowalski",
+   "1",
+   "4"
+  ],
+  [
+   "1452",
+   "8924",
+   "Perry White",
+   "2",
+   "5"
+  ],
+  [
+   "1452",
+   "53492",
+   "Jimmy Olsen",
+   "0",
+   "6"
+  ],
+  [
+   "1452",
+   "2639",
+   "Martha Kent",
+   "1",
+   "7"
+  ],
+  [
+   "1452",
+   "3084",
+   "Jor-El",
+   "2",
+   "8"
+  ],
+  [
+   "1452",
+   "53493",
+   "Stanford",
+   "2",
+   "9"
+  ],
+  [
+   "1452",
+   "53494",
+   "Jason White",
+   "2",
+   "10"
+  ],
+  [
+   "1452",
+   "41318",
+   "Brutus",
+   "2",
+   "11"
+  ],
+  [
+   "1452",
+   "1224391",
+   "Riley",
+   "0",
+   "12"
+  ],
+  [
+   "1452",
+   "1272955",
+   "Grant",
+   "0",
+   "13"
+  ],
+  [
+   "1452",
+   "193763",
+   "Bo the Bartender",
+   "2",
+   "15"
+  ],
+  [
+   "1452",
+   "243805",
+   "Gertrude Vanderworth",
+   "1",
+   "16"
+  ],
+  [
+   "1452",
+   "1252837",
+   "Boy with Camera",
+   "2",
+   "17"
+  ],
+  [
+   "1452",
+   "971458",
+   "Little Girl",
+   "1",
+   "18"
+  ],
+  [
+   "58",
+   "85",
+   "Captain Jack Sparrow",
+   "2",
+   "0"
+  ],
+  [
+   "58",
+   "114",
+   "Will Turner",
+   "2",
+   "1"
+  ],
+  [
+   "58",
+   "116",
+   "Elizabeth Swann",
+   "1",
+   "2"
+  ],
+  [
+   "58",
+   "1640",
+   "William Bootstrap Bill Turner",
+   "2",
+   "3"
+  ],
+  [
+   "58",
+   "2440",
+   "Captain Davy Jones",
+   "2",
+   "4"
+  ],
+  [
+   "58",
+   "1709",
+   "James Norrington",
+   "2",
+   "5"
+  ],
+  [
+   "58",
+   "2449",
+   "Joshamee Gibbs",
+   "2",
+   "6"
+  ],
+  [
+   "58",
+   "378",
+   "Governor Weatherby Swann",
+   "2",
+   "7"
+  ],
+  [
+   "58",
+   "1710",
+   "Pintel",
+   "2",
+   "8"
+  ],
+  [
+   "58",
+   "1711",
+   "Ragetti",
+   "2",
+   "9"
+  ],
+  [
+   "58",
+   "2441",
+   "Lord Cutler Beckett",
+   "2",
+   "10"
+  ],
+  [
+   "58",
+   "2038",
+   "Tia Dalma",
+   "1",
+   "11"
+  ],
+  [
+   "58",
+   "1715",
+   "Cotton",
+   "2",
+   "12"
+  ],
+  [
+   "58",
+   "4030",
+   "Marty",
+   "2",
+   "13"
+  ],
+  [
+   "58",
+   "939",
+   "Ian Mercer",
+   "0",
+   "14"
+  ],
+  [
+   "58",
+   "2451",
+   "Captain Bellamy",
+   "2",
+   "15"
+  ],
+  [
+   "58",
+   "118",
+   "Captain Hector Barbossa",
+   "2",
+   "16"
+  ],
+  [
+   "58",
+   "191751",
+   "Maccus",
+   "2",
+   "17"
+  ],
+  [
+   "58",
+   "1123",
+   "Clanker",
+   "0",
+   "18"
+  ],
+  [
+   "58",
+   "11283",
+   "Koleniko",
+   "2",
+   "19"
+  ],
+  [
+   "58",
+   "22075",
+   "Headless",
+   "2",
+   "20"
+  ],
+  [
+   "58",
+   "64102",
+   "Jimmy Legs",
+   "2",
+   "21"
+  ]
+ ],
+ "layouts": {
+  "base": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P1_drop_header": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P2_drop_key": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P6_col_drift": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P5_header_orphan": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 0
+   },
+   {
+    "page": 2,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 3,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 4,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 5,
+    "lo": 102,
+    "hi": 136
+   }
+  ]
+ }
+}

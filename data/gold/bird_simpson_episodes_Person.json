@@ -1,0 +1,1514 @@
+{
+ "doc_id": "bird_simpson_episodes_Person",
+ "uid": "bird.simpson_episodes.Person",
+ "split": "val",
+ "db": "simpson_episodes",
+ "table": "Person",
+ "src": "bird",
+ "cols": [
+  "name",
+  "birthdate",
+  "birth_name",
+  "birth_place",
+  "birth_region",
+  "birth_country",
+  "height_meters",
+  "nickname"
+ ],
+ "types": [
+  "TEXT",
+  "TEXT",
+  "TEXT",
+  "TEXT",
+  "TEXT",
+  "TEXT",
+  "REAL",
+  "TEXT"
+ ],
+ "window": {
+  "start": 59,
+  "n": 136
+ },
+ "rows_per_page": 34,
+ "n_rows": 136,
+ "n_cols": 8,
+ "rows": [
+  [
+   "Sam Im",
+   null,
+   "Samuel Sungbin Im",
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Lena Podesta",
+   null,
+   "Lena R Podesta",
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Jon L. Hooper",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "Hoops"
+  ],
+  [
+   "Victor Pesavento",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "1.88",
+   null
+  ],
+  [
+   "Amy Rychlick",
+   null,
+   "Amy Melissa Rychlick",
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Charles Ragins",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "1.85",
+   null
+  ],
+  [
+   "Travis Powers",
+   null,
+   "Travis F. Powers",
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Karen Carnegie Johnson",
+   null,
+   "Karen Lisa Carnegie",
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Felix Sanchez",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Victor E. Almaguer",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "N. Vyolet Diaz",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Rick Salonga",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Jim Reardon",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Derek Casari",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Alex Ruiz",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Martin Alvarez",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Cynthia Neill Knizek",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Tommy Tejeda",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Ely Lester",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Teresa Potter-Heimark",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Beth S. Morris",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Sean Coons",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Andrea Schell",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Orlando Baeza",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Jennifer Moeller",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Rene Vega",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Jung A. Yoo",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Alex Que",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "John Liu",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Alan Decker",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Ray Miceli",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Emily Blunt",
+   "1983-02-23",
+   "Emily Olivia Leah Blunt",
+   "London",
+   "England",
+   "UK",
+   "1.7",
+   "Boop"
+  ],
+  [
+   "Alberto Santiago",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Joe Saunders",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Viorel Voronca",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Patrick Buchanan",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Ronny Cox",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Eric Loudon",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Oscar Pangestu",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Dane Romley",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Joe Goyette",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Mary Orario-Natale",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Cynthia Jill French",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Walter Gonzalez",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Rudi Berden",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Rick Moser",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Trevor C. Johnson",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Larry Field",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Adam Greeley",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Nikki Isordia",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Jaspreet Dhillon",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Julia Fitzmaurice",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Ernie Keen",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Rosanna Lyons",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Maeve McGrath",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Natasha Wicke",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Jeff Johnson",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "John Krause",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Yelena Geodakyan",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Matt Marshall",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Ashley Brooke Cooper",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Greg Checketts",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Michael Nobori",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Oscar Cervantes",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Michael Miller",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Robyn Anderson",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Jeremy Robinson",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Jack Dyer",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Lucas Gray",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Kent Rice",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Jess Espanola",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Chris Bolden",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Bill Higley",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Mike Morris",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Colin Contreary",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Erick T. Tran",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Holly Pitrago",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Gerald Clifford Rey",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Casey E. Coffey",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "George Villaflor",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Eric Dunn",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Mark Behar",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Matthew Herbert",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Desiree E. Craig",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Jabu Henderson",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Jay Fukuto",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Lejon Douroux",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Jason Bikowski",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Rick Riccio",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Paul Newman",
+   "1925-01-26",
+   "Paul Leonard Newman",
+   "Shaker Heights",
+   "Ohio",
+   "USA",
+   "1.77",
+   "King Cool"
+  ],
+  [
+   "Will Anderson",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Javier Pineda",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "John W. Hyde",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Rick Polizzi",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Michael Bridge",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Denise Donatelli",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Elan Trinidad",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Alfred Cruz",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Andrea Romero",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Eric Lara",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Ben Lane",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Roger Injarusorn",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Michael D. Mitchell",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Eddie Rosas",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Robert Brunette",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Josh Taback",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Heliodoro Salvatierra",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Don Barrozo",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Amanda Byrnes",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Joe Montana",
+   "1956-06-11",
+   "Joseph Clifford Montana Jr.",
+   "New Eagle",
+   "Pennsylvania",
+   "USA",
+   "1.84",
+   "Joe Cool"
+  ],
+  [
+   "Louise Jaffe",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Young Yoo",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Carlton Batten",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Mike Pettengill",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Tuan Nguyen",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Matt Battle",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Bradley Winters",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Sergio Guerra",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Richard K. Chung",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Debbie Peterson",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Orlando Distor",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Ian Wilcox",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Torien Blackwolf",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Shane Sowell",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Norm MacLeod",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Michael G. Mahan",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Darrel Bowen",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Stephenie Moffatt",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Utit Choomuang",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Cameron Porter",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Jason D. Warnesky",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Andy Chen",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Ralph Sosa",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Norman P. Auble",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Brent M. Bowen",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Steven Dean Moore",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "layouts": {
+  "base": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P1_drop_header": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P2_drop_key": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P6_col_drift": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P5_header_orphan": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 0
+   },
+   {
+    "page": 2,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 3,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 4,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 5,
+    "lo": 102,
+    "hi": 136
+   }
+  ]
+ }
+}

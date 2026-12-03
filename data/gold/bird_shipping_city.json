@@ -1,0 +1,962 @@
+{
+ "doc_id": "bird_shipping_city",
+ "uid": "bird.shipping.city",
+ "split": "train",
+ "db": "shipping",
+ "table": "city",
+ "src": "bird",
+ "cols": [
+  "city_name",
+  "state",
+  "population",
+  "area"
+ ],
+ "types": [
+  "TEXT",
+  "TEXT",
+  "INTEGER",
+  "REAL"
+ ],
+ "window": {
+  "start": 68,
+  "n": 136
+ },
+ "rows_per_page": 34,
+ "n_rows": 136,
+ "n_cols": 4,
+ "rows": [
+  [
+   "Wilmington",
+   "Delaware",
+   "72664",
+   "10.8"
+  ],
+  [
+   "Lynn",
+   "Massachusetts",
+   "89050",
+   "10.8"
+  ],
+  [
+   "Cupertino",
+   "California",
+   "50546",
+   "10.9"
+  ],
+  [
+   "Arcadia",
+   "California",
+   "53054",
+   "11.0"
+  ],
+  [
+   "Wheaton",
+   "Illinois",
+   "55416",
+   "11.2"
+  ],
+  [
+   "West Allis",
+   "Wisconsin",
+   "61254",
+   "11.3"
+  ],
+  [
+   "Clifton",
+   "New Jersey",
+   "78672",
+   "11.3"
+  ],
+  [
+   "Tustin",
+   "California",
+   "67504",
+   "11.4"
+  ],
+  [
+   "Tamarac",
+   "Florida",
+   "55588",
+   "11.4"
+  ],
+  [
+   "Florissant",
+   "Missouri",
+   "50497",
+   "11.4"
+  ],
+  [
+   "St. Clair Shores",
+   "Michigan",
+   "63096",
+   "11.5"
+  ],
+  [
+   "Dearborn Heights",
+   "Michigan",
+   "58264",
+   "11.7"
+  ],
+  [
+   "Shoreline",
+   "Washington",
+   "53025",
+   "11.7"
+  ],
+  [
+   "Royal Oak",
+   "Michigan",
+   "60062",
+   "11.8"
+  ],
+  [
+   "Mountainew",
+   "California",
+   "70708",
+   "12.1"
+  ],
+  [
+   "Lodi",
+   "California",
+   "56999",
+   "12.2"
+  ],
+  [
+   "San Mateo",
+   "California",
+   "92482",
+   "12.2"
+  ],
+  [
+   "Elizabeth",
+   "New Jersey",
+   "120568",
+   "12.2"
+  ],
+  [
+   "Downey",
+   "California",
+   "107323",
+   "12.4"
+  ],
+  [
+   "Santa Cruz",
+   "California",
+   "54593",
+   "12.5"
+  ],
+  [
+   "Lake Forest",
+   "California",
+   "58707",
+   "12.5"
+  ],
+  [
+   "Waltham",
+   "Massachusetts",
+   "59226",
+   "12.7"
+  ],
+  [
+   "Palatine",
+   "Illinois",
+   "65479",
+   "13.0"
+  ],
+  [
+   "San Leandro",
+   "California",
+   "79452",
+   "13.1"
+  ],
+  [
+   "New Britain",
+   "Connecticut",
+   "71538",
+   "13.3"
+  ],
+  [
+   "Turlock",
+   "California",
+   "55810",
+   "13.3"
+  ],
+  [
+   "Deerfield Beach",
+   "Florida",
+   "64583",
+   "13.4"
+  ],
+  [
+   "Milpitas",
+   "California",
+   "62698",
+   "13.6"
+  ],
+  [
+   "Petaluma",
+   "California",
+   "54548",
+   "13.8"
+  ],
+  [
+   "Lowell",
+   "Massachusetts",
+   "105167",
+   "13.8"
+  ],
+  [
+   "Sheboygan",
+   "Wisconsin",
+   "50792",
+   "13.9"
+  ],
+  [
+   "Niagara Falls",
+   "New York",
+   "55593",
+   "14.1"
+  ],
+  [
+   "Citrus Heights",
+   "California",
+   "85071",
+   "14.3"
+  ],
+  [
+   "Springfield",
+   "Oregon",
+   "52864",
+   "14.4"
+  ],
+  [
+   "Des Plaines",
+   "Illinois",
+   "58720",
+   "14.4"
+  ],
+  [
+   "Whittier",
+   "California",
+   "83680",
+   "14.6"
+  ],
+  [
+   "El Cajon",
+   "California",
+   "94869",
+   "14.6"
+  ],
+  [
+   "Laguna Niguel",
+   "California",
+   "61891",
+   "14.7"
+  ],
+  [
+   "Diamond Bar",
+   "California",
+   "56287",
+   "14.8"
+  ],
+  [
+   "Newport Beach",
+   "California",
+   "70032",
+   "14.8"
+  ],
+  [
+   "Sarasota",
+   "Florida",
+   "52715",
+   "14.9"
+  ],
+  [
+   "Jersey City",
+   "New Jersey",
+   "240055",
+   "14.9"
+  ],
+  [
+   "Kenner",
+   "Louisiana",
+   "70517",
+   "15.1"
+  ],
+  [
+   "Upland",
+   "California",
+   "68393",
+   "15.1"
+  ],
+  [
+   "Alexandria",
+   "Virginia",
+   "128283",
+   "15.2"
+  ],
+  [
+   "Delray Beach",
+   "Florida",
+   "60020",
+   "15.4"
+  ],
+  [
+   "Racine",
+   "Wisconsin",
+   "81855",
+   "15.5"
+  ],
+  [
+   "Pittsburg",
+   "California",
+   "56769",
+   "15.6"
+  ],
+  [
+   "Costa Mesa",
+   "California",
+   "108724",
+   "15.6"
+  ],
+  [
+   "Largo",
+   "Florida",
+   "69371",
+   "15.7"
+  ],
+  [
+   "Boynton Beach",
+   "Florida",
+   "60389",
+   "15.9"
+  ],
+  [
+   "Huntington",
+   "Westrginia",
+   "51475",
+   "15.9"
+  ],
+  [
+   "Bridgeport",
+   "Connecticut",
+   "139529",
+   "16.0"
+  ],
+  [
+   "West Covina",
+   "California",
+   "105080",
+   "16.1"
+  ],
+  [
+   "Santee",
+   "California",
+   "52975",
+   "16.1"
+  ],
+  [
+   "Bowie",
+   "Maryland",
+   "50269",
+   "16.1"
+  ],
+  [
+   "Utica",
+   "New York",
+   "60651",
+   "16.3"
+  ],
+  [
+   "Beaverton",
+   "Oregon",
+   "76129",
+   "16.3"
+  ],
+  [
+   "Arlington Heights",
+   "Illinois",
+   "76031",
+   "16.4"
+  ],
+  [
+   "San Rafael",
+   "California",
+   "56063",
+   "16.6"
+  ],
+  [
+   "Quincy",
+   "Massachusetts",
+   "88025",
+   "16.8"
+  ],
+  [
+   "Champaign",
+   "Illinois",
+   "67518",
+   "17.0"
+  ],
+  [
+   "Renton",
+   "Washington",
+   "50052",
+   "17.0"
+  ],
+  [
+   "Idaho Falls",
+   "Idaho",
+   "50730",
+   "17.1"
+  ],
+  [
+   "Clovis",
+   "California",
+   "68468",
+   "17.1"
+  ],
+  [
+   "Lakewood",
+   "Washington",
+   "58211",
+   "17.1"
+  ],
+  [
+   "Burbank",
+   "California",
+   "100316",
+   "17.3"
+  ],
+  [
+   "Hartford",
+   "Connecticut",
+   "121578",
+   "17.3"
+  ],
+  [
+   "Saginaw",
+   "Michigan",
+   "61799",
+   "17.4"
+  ],
+  [
+   "Owensboro",
+   "Kentucky",
+   "54067",
+   "17.4"
+  ],
+  [
+   "Napa",
+   "California",
+   "72585",
+   "17.7"
+  ],
+  [
+   "Allentown",
+   "Pennsylvania",
+   "106632",
+   "17.7"
+  ],
+  [
+   "Garden Grove",
+   "California",
+   "165196",
+   "18.0"
+  ],
+  [
+   "Yonkers",
+   "New York",
+   "196086",
+   "18.1"
+  ],
+  [
+   "Newton",
+   "Massachusetts",
+   "83829",
+   "18.1"
+  ],
+  [
+   "North Richland Hills",
+   "Texas",
+   "55635",
+   "18.2"
+  ],
+  [
+   "Sunrise",
+   "Florida",
+   "85779",
+   "18.2"
+  ],
+  [
+   "Santa Clara",
+   "California",
+   "102361",
+   "18.4"
+  ],
+  [
+   "Orem",
+   "Utah",
+   "84324",
+   "18.4"
+  ],
+  [
+   "Providence",
+   "Rhode Island",
+   "173618",
+   "18.5"
+  ],
+  [
+   "Missionejo",
+   "California",
+   "93102",
+   "18.7"
+  ],
+  [
+   "Vista",
+   "California",
+   "89857",
+   "18.7"
+  ],
+  [
+   "Kettering",
+   "Ohio",
+   "57502",
+   "18.7"
+  ],
+  [
+   "Carson",
+   "California",
+   "89730",
+   "18.8"
+  ],
+  [
+   "New Haven",
+   "Connecticut",
+   "123626",
+   "18.9"
+  ],
+  [
+   "Camarillo",
+   "California",
+   "57077",
+   "18.9"
+  ],
+  [
+   "Schaumburg",
+   "Illinois",
+   "75386",
+   "19.0"
+  ],
+  [
+   "Santa Barbara",
+   "California",
+   "92325",
+   "19.0"
+  ],
+  [
+   "Salinas",
+   "California",
+   "151060",
+   "19.0"
+  ],
+  [
+   "Encinitas",
+   "California",
+   "58014",
+   "19.1"
+  ],
+  [
+   "Orland Park",
+   "Illinois",
+   "51077",
+   "19.1"
+  ],
+  [
+   "Hialeah",
+   "Florida",
+   "226419",
+   "19.2"
+  ],
+  [
+   "Santa Maria",
+   "California",
+   "77423",
+   "19.3"
+  ],
+  [
+   "Bethlehem",
+   "Pennsylvania",
+   "71329",
+   "19.3"
+  ],
+  [
+   "Union City",
+   "California",
+   "66869",
+   "19.3"
+  ],
+  [
+   "Yorba Linda",
+   "California",
+   "58918",
+   "19.4"
+  ],
+  [
+   "Great Falls",
+   "Montana",
+   "56690",
+   "19.5"
+  ],
+  [
+   "Redwood City",
+   "California",
+   "75402",
+   "19.5"
+  ],
+  [
+   "Bloomington",
+   "Indiana",
+   "69291",
+   "19.7"
+  ],
+  [
+   "Walnut Creek",
+   "California",
+   "64296",
+   "19.9"
+  ],
+  [
+   "Merced",
+   "California",
+   "63893",
+   "19.9"
+  ],
+  [
+   "Elyria",
+   "Ohio",
+   "55953",
+   "19.9"
+  ],
+  [
+   "Nampa",
+   "Idaho",
+   "51867",
+   "19.9"
+  ],
+  [
+   "Pontiac",
+   "Michigan",
+   "66337",
+   "20.0"
+  ],
+  [
+   "Parma",
+   "Ohio",
+   "85655",
+   "20.0"
+  ],
+  [
+   "New Bedford",
+   "Massachusetts",
+   "93768",
+   "20.1"
+  ],
+  [
+   "Yakima",
+   "Washington",
+   "71845",
+   "20.1"
+  ],
+  [
+   "Lafayette",
+   "Indiana",
+   "56397",
+   "20.1"
+  ],
+  [
+   "La Crosse",
+   "Wisconsin",
+   "51818",
+   "20.1"
+  ],
+  [
+   "Frederick",
+   "Maryland",
+   "52767",
+   "20.4"
+  ],
+  [
+   "St. Charles",
+   "Missouri",
+   "60321",
+   "20.4"
+  ],
+  [
+   "Bolingbrook",
+   "Illinois",
+   "56321",
+   "20.5"
+  ],
+  [
+   "Canton",
+   "Ohio",
+   "80806",
+   "20.5"
+  ],
+  [
+   "Westland",
+   "Michigan",
+   "86602",
+   "20.5"
+  ],
+  [
+   "Torrance",
+   "California",
+   "137946",
+   "20.5"
+  ],
+  [
+   "Pompano Beach",
+   "Florida",
+   "78191",
+   "20.6"
+  ],
+  [
+   "Layton",
+   "Utah",
+   "58474",
+   "20.7"
+  ],
+  [
+   "Appleton",
+   "Wisconsin",
+   "70087",
+   "20.9"
+  ],
+  [
+   "Federal Way",
+   "Washington",
+   "83259",
+   "21.0"
+  ],
+  [
+   "Tracy",
+   "California",
+   "56929",
+   "21.0"
+  ],
+  [
+   "Cheyenne",
+   "Wyoming",
+   "53011",
+   "21.1"
+  ],
+  [
+   "Chino",
+   "California",
+   "67168",
+   "21.1"
+  ],
+  [
+   "Ventura",
+   "California",
+   "100916",
+   "21.1"
+  ],
+  [
+   "Portland",
+   "Maine",
+   "64249",
+   "21.2"
+  ],
+  [
+   "St. Peters",
+   "Missouri",
+   "51381",
+   "21.2"
+  ],
+  [
+   "Elkhart",
+   "Indiana",
+   "51874",
+   "21.4"
+  ],
+  [
+   "Albany",
+   "New York",
+   "95658",
+   "21.4"
+  ],
+  [
+   "Brockton",
+   "Massachusetts",
+   "94304",
+   "21.5"
+  ],
+  [
+   "Waukesha",
+   "Wisconsin",
+   "64825",
+   "21.6"
+  ],
+  [
+   "Hillsboro",
+   "Oregon",
+   "70186",
+   "21.6"
+  ],
+  [
+   "Hamilton",
+   "Ohio",
+   "60690",
+   "21.6"
+  ],
+  [
+   "Ames",
+   "Iowa",
+   "50731",
+   "21.6"
+  ],
+  [
+   "Medford",
+   "Oregon",
+   "63154",
+   "21.7"
+  ],
+  [
+   "Folsom",
+   "California",
+   "51884",
+   "21.7"
+  ],
+  [
+   "Pleasanton",
+   "California",
+   "63654",
+   "21.7"
+  ],
+  [
+   "Plantation",
+   "Florida",
+   "82934",
+   "21.7"
+  ]
+ ],
+ "layouts": {
+  "base": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P1_drop_header": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P2_drop_key": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P6_col_drift": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P5_header_orphan": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 0
+   },
+   {
+    "page": 2,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 3,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 4,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 5,
+    "lo": 102,
+    "hi": 136
+   }
+  ]
+ }
+}

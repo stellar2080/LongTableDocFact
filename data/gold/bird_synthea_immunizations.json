@@ -1,0 +1,960 @@
+{
+ "doc_id": "bird_synthea_immunizations",
+ "uid": "bird.synthea.immunizations",
+ "split": "train",
+ "db": "synthea",
+ "table": "immunizations",
+ "src": "bird",
+ "cols": [
+  "DATE",
+  "PATIENT",
+  "ENCOUNTER",
+  "CODE",
+  "DESCRIPTION"
+ ],
+ "types": [
+  "DATE",
+  "TEXT",
+  "TEXT",
+  "INTEGER",
+  "TEXT"
+ ],
+ "window": {
+  "start": 65,
+  "n": 116
+ },
+ "rows_per_page": 29,
+ "n_rows": 116,
+ "n_cols": 5,
+ "rows": [
+  [
+   "2012-03-07",
+   "b545c170-d612-420b-8540-23b6ceaf904d",
+   "46b3d53d-40c4-413b-9dc1-1d94573d9548",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2013-05-11",
+   "b545c170-d612-420b-8540-23b6ceaf904d",
+   "cf825345-37ef-420b-943c-2c2413bb1f82",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2014-05-14",
+   "b545c170-d612-420b-8540-23b6ceaf904d",
+   "af1c8efd-4324-44b0-a22f-8315f058c199",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2014-05-14",
+   "b545c170-d612-420b-8540-23b6ceaf904d",
+   "af1c8efd-4324-44b0-a22f-8315f058c199",
+   "114",
+   "meningococcal MCV4P"
+  ],
+  [
+   "2014-05-14",
+   "b545c170-d612-420b-8540-23b6ceaf904d",
+   "af1c8efd-4324-44b0-a22f-8315f058c199",
+   "115",
+   "Tdap"
+  ],
+  [
+   "2014-05-14",
+   "b545c170-d612-420b-8540-23b6ceaf904d",
+   "af1c8efd-4324-44b0-a22f-8315f058c199",
+   "62",
+   "HPV  quadrivalent"
+  ],
+  [
+   "2015-06-07",
+   "b545c170-d612-420b-8540-23b6ceaf904d",
+   "aca2b77c-9dbd-46e3-b00f-4a5570edac01",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2015-06-07",
+   "b545c170-d612-420b-8540-23b6ceaf904d",
+   "aca2b77c-9dbd-46e3-b00f-4a5570edac01",
+   "62",
+   "HPV  quadrivalent"
+  ],
+  [
+   "2016-07-15",
+   "b545c170-d612-420b-8540-23b6ceaf904d",
+   "9640fcc7-b5f0-4321-9416-0bfe91fda55e",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2016-07-15",
+   "b545c170-d612-420b-8540-23b6ceaf904d",
+   "9640fcc7-b5f0-4321-9416-0bfe91fda55e",
+   "62",
+   "HPV  quadrivalent"
+  ],
+  [
+   "2017-07-20",
+   "b545c170-d612-420b-8540-23b6ceaf904d",
+   "2d3bb221-57f9-4f02-82b1-0e1ddbab2cc1",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2008-09-29",
+   "0853f544-fdef-4464-8745-239cccfe94b2",
+   "f6b2b486-2d03-4e5d-8756-35802c1ca740",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2008-09-29",
+   "0853f544-fdef-4464-8745-239cccfe94b2",
+   "f6b2b486-2d03-4e5d-8756-35802c1ca740",
+   "62",
+   "HPV  quadrivalent"
+  ],
+  [
+   "2009-09-28",
+   "0853f544-fdef-4464-8745-239cccfe94b2",
+   "3cf09bbd-51ca-4c5d-be22-e879f78b970a",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2010-11-07",
+   "0853f544-fdef-4464-8745-239cccfe94b2",
+   "6ad193e3-ad06-47a6-83d9-6f9481927822",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2010-11-07",
+   "0853f544-fdef-4464-8745-239cccfe94b2",
+   "6ad193e3-ad06-47a6-83d9-6f9481927822",
+   "114",
+   "meningococcal MCV4P"
+  ],
+  [
+   "2011-11-17",
+   "0853f544-fdef-4464-8745-239cccfe94b2",
+   "3b6d188e-78b7-4717-9980-19155d5a3e39",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2012-10-25",
+   "0853f544-fdef-4464-8745-239cccfe94b2",
+   "c80da151-fd18-40ad-b940-c9078a013eb5",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2013-10-22",
+   "0853f544-fdef-4464-8745-239cccfe94b2",
+   "8b6d8187-31a8-4f79-9d25-d041e36d1c6e",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2014-11-17",
+   "0853f544-fdef-4464-8745-239cccfe94b2",
+   "02f4fe27-e6a0-43bd-9aab-49c5b9bea380",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2013-03-28",
+   "38364c57-80ce-4749-aed6-878cdff95379",
+   "bbe17c4a-4680-4c7a-bfeb-b5a42e5f2e28",
+   "8",
+   "Hep B  adolescent or pediatric"
+  ],
+  [
+   "2013-05-03",
+   "38364c57-80ce-4749-aed6-878cdff95379",
+   "23d2dc73-abf3-4af6-8af2-b2ff68f84b45",
+   "8",
+   "Hep B  adolescent or pediatric"
+  ],
+  [
+   "2013-06-15",
+   "38364c57-80ce-4749-aed6-878cdff95379",
+   "528218f0-8689-4330-8531-c7a4beac4e98",
+   "119",
+   "rotavirus  monovalent"
+  ],
+  [
+   "2013-06-15",
+   "38364c57-80ce-4749-aed6-878cdff95379",
+   "528218f0-8689-4330-8531-c7a4beac4e98",
+   "20",
+   "DTaP"
+  ],
+  [
+   "2013-06-15",
+   "38364c57-80ce-4749-aed6-878cdff95379",
+   "528218f0-8689-4330-8531-c7a4beac4e98",
+   "49",
+   "Hib (PRP-OMP)"
+  ],
+  [
+   "2013-06-15",
+   "38364c57-80ce-4749-aed6-878cdff95379",
+   "528218f0-8689-4330-8531-c7a4beac4e98",
+   "133",
+   "Pneumococcal conjugate PCV 13"
+  ],
+  [
+   "2013-06-15",
+   "38364c57-80ce-4749-aed6-878cdff95379",
+   "528218f0-8689-4330-8531-c7a4beac4e98",
+   "10",
+   "IPV"
+  ],
+  [
+   "2013-08-26",
+   "38364c57-80ce-4749-aed6-878cdff95379",
+   "2d9b8e53-c7ce-4f03-8588-270a13e2f9dc",
+   "119",
+   "rotavirus  monovalent"
+  ],
+  [
+   "2013-08-26",
+   "38364c57-80ce-4749-aed6-878cdff95379",
+   "2d9b8e53-c7ce-4f03-8588-270a13e2f9dc",
+   "20",
+   "DTaP"
+  ],
+  [
+   "2013-08-26",
+   "38364c57-80ce-4749-aed6-878cdff95379",
+   "2d9b8e53-c7ce-4f03-8588-270a13e2f9dc",
+   "49",
+   "Hib (PRP-OMP)"
+  ],
+  [
+   "2013-08-26",
+   "38364c57-80ce-4749-aed6-878cdff95379",
+   "2d9b8e53-c7ce-4f03-8588-270a13e2f9dc",
+   "133",
+   "Pneumococcal conjugate PCV 13"
+  ],
+  [
+   "2013-08-26",
+   "38364c57-80ce-4749-aed6-878cdff95379",
+   "2d9b8e53-c7ce-4f03-8588-270a13e2f9dc",
+   "10",
+   "IPV"
+  ],
+  [
+   "2013-10-31",
+   "38364c57-80ce-4749-aed6-878cdff95379",
+   "fbc749a1-1343-48d8-aabb-ac78316f2a03",
+   "8",
+   "Hep B  adolescent or pediatric"
+  ],
+  [
+   "2013-10-31",
+   "38364c57-80ce-4749-aed6-878cdff95379",
+   "fbc749a1-1343-48d8-aabb-ac78316f2a03",
+   "20",
+   "DTaP"
+  ],
+  [
+   "2013-10-31",
+   "38364c57-80ce-4749-aed6-878cdff95379",
+   "fbc749a1-1343-48d8-aabb-ac78316f2a03",
+   "133",
+   "Pneumococcal conjugate PCV 13"
+  ],
+  [
+   "2013-10-31",
+   "38364c57-80ce-4749-aed6-878cdff95379",
+   "fbc749a1-1343-48d8-aabb-ac78316f2a03",
+   "10",
+   "IPV"
+  ],
+  [
+   "2013-10-31",
+   "38364c57-80ce-4749-aed6-878cdff95379",
+   "fbc749a1-1343-48d8-aabb-ac78316f2a03",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2014-05-08",
+   "38364c57-80ce-4749-aed6-878cdff95379",
+   "33155a2a-f643-453e-8bfd-513aed19f136",
+   "49",
+   "Hib (PRP-OMP)"
+  ],
+  [
+   "2014-05-08",
+   "38364c57-80ce-4749-aed6-878cdff95379",
+   "33155a2a-f643-453e-8bfd-513aed19f136",
+   "133",
+   "Pneumococcal conjugate PCV 13"
+  ],
+  [
+   "2014-05-08",
+   "38364c57-80ce-4749-aed6-878cdff95379",
+   "33155a2a-f643-453e-8bfd-513aed19f136",
+   "3",
+   "MMR"
+  ],
+  [
+   "2014-05-08",
+   "38364c57-80ce-4749-aed6-878cdff95379",
+   "33155a2a-f643-453e-8bfd-513aed19f136",
+   "21",
+   "varicella"
+  ],
+  [
+   "2014-05-08",
+   "38364c57-80ce-4749-aed6-878cdff95379",
+   "33155a2a-f643-453e-8bfd-513aed19f136",
+   "83",
+   "Hep A  ped/adol  2 dose"
+  ],
+  [
+   "2014-08-18",
+   "38364c57-80ce-4749-aed6-878cdff95379",
+   "d3983fe4-1e42-4244-b894-3e96150b015e",
+   "20",
+   "DTaP"
+  ],
+  [
+   "2014-12-05",
+   "38364c57-80ce-4749-aed6-878cdff95379",
+   "4789f613-997f-44c8-8d86-bed4402ae03a",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2015-06-29",
+   "38364c57-80ce-4749-aed6-878cdff95379",
+   "ba71cb22-84e7-4563-ad7f-d4ca66f2f0db",
+   "83",
+   "Hep A  ped/adol  2 dose"
+  ],
+  [
+   "2015-12-02",
+   "38364c57-80ce-4749-aed6-878cdff95379",
+   "73dfb3d3-6a70-4b42-90f0-14c41bd6d780",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2017-07-19",
+   "38364c57-80ce-4749-aed6-878cdff95379",
+   "95457f5e-db79-4a14-9181-f51954b0af21",
+   "20",
+   "DTaP"
+  ],
+  [
+   "2017-07-19",
+   "38364c57-80ce-4749-aed6-878cdff95379",
+   "95457f5e-db79-4a14-9181-f51954b0af21",
+   "10",
+   "IPV"
+  ],
+  [
+   "2017-07-19",
+   "38364c57-80ce-4749-aed6-878cdff95379",
+   "95457f5e-db79-4a14-9181-f51954b0af21",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2017-07-19",
+   "38364c57-80ce-4749-aed6-878cdff95379",
+   "95457f5e-db79-4a14-9181-f51954b0af21",
+   "3",
+   "MMR"
+  ],
+  [
+   "2017-07-19",
+   "38364c57-80ce-4749-aed6-878cdff95379",
+   "95457f5e-db79-4a14-9181-f51954b0af21",
+   "21",
+   "varicella"
+  ],
+  [
+   "2007-11-08",
+   "1131717c-e009-446d-b353-0b865cbb4194",
+   "f85f8a99-d402-4a22-a94d-5bc152efa0e4",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2008-10-16",
+   "1131717c-e009-446d-b353-0b865cbb4194",
+   "3be0d4f4-522b-42e2-aecc-7d6dedae6556",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2009-11-20",
+   "1131717c-e009-446d-b353-0b865cbb4194",
+   "1bead85b-109c-4f3d-9805-3e89ba4e5dd0",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2010-11-03",
+   "1131717c-e009-446d-b353-0b865cbb4194",
+   "a13466cc-09d4-496b-a28d-84eb8899c91d",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2011-12-06",
+   "1131717c-e009-446d-b353-0b865cbb4194",
+   "26a54911-9a13-458f-8791-7a6e502157b8",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2012-12-30",
+   "1131717c-e009-446d-b353-0b865cbb4194",
+   "d2539dee-a3e6-42cc-baef-6b653a23b167",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2013-12-21",
+   "1131717c-e009-446d-b353-0b865cbb4194",
+   "78228d8a-ebfb-4682-a6e4-4002cf9b97ed",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2013-12-21",
+   "1131717c-e009-446d-b353-0b865cbb4194",
+   "78228d8a-ebfb-4682-a6e4-4002cf9b97ed",
+   "113",
+   "Td (adult) preservative free"
+  ],
+  [
+   "2014-12-14",
+   "1131717c-e009-446d-b353-0b865cbb4194",
+   "f5a76ec1-d3c0-470c-be63-97e5fbf44e1b",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2015-11-01",
+   "1131717c-e009-446d-b353-0b865cbb4194",
+   "06d6471b-c09e-4843-9cfb-21e048479254",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2016-12-09",
+   "1131717c-e009-446d-b353-0b865cbb4194",
+   "d5b67150-b68b-4607-96a3-ebea129dbaa3",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2010-08-12",
+   "d30b9faf-89f8-497a-b876-3c07c7be641a",
+   "f39f558a-66fd-4d53-b452-110a8784af28",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2010-08-12",
+   "d30b9faf-89f8-497a-b876-3c07c7be641a",
+   "f39f558a-66fd-4d53-b452-110a8784af28",
+   "113",
+   "Td (adult) preservative free"
+  ],
+  [
+   "2014-01-08",
+   "d30b9faf-89f8-497a-b876-3c07c7be641a",
+   "e340c8df-0846-4696-b55d-201b8e58eb4b",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2017-01-13",
+   "d30b9faf-89f8-497a-b876-3c07c7be641a",
+   "34b57b91-3be2-49e4-8060-3abe5eb92449",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2009-03-20",
+   "3f4eca54-1246-4102-bc36-c1cf53fe3dbb",
+   "bbbe2f87-4406-4969-a155-c6326ea129c1",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2011-10-04",
+   "3f4eca54-1246-4102-bc36-c1cf53fe3dbb",
+   "9d3de92e-65f1-4305-b3fb-3c73dd8e5582",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2015-04-13",
+   "3f4eca54-1246-4102-bc36-c1cf53fe3dbb",
+   "c739d935-a3e3-4d73-9da7-8140713797a1",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2015-04-13",
+   "3f4eca54-1246-4102-bc36-c1cf53fe3dbb",
+   "c739d935-a3e3-4d73-9da7-8140713797a1",
+   "113",
+   "Td (adult) preservative free"
+  ],
+  [
+   "2016-09-11",
+   "b1c7569d-2a9c-42e1-a574-506962e38e1b",
+   "1af0081e-1ba8-4c20-a427-7edd8d9b3c21",
+   "8",
+   "Hep B  adolescent or pediatric"
+  ],
+  [
+   "2016-10-16",
+   "b1c7569d-2a9c-42e1-a574-506962e38e1b",
+   "7ffcee0e-8285-4f1d-8904-aef6889d9259",
+   "8",
+   "Hep B  adolescent or pediatric"
+  ],
+  [
+   "2016-11-22",
+   "b1c7569d-2a9c-42e1-a574-506962e38e1b",
+   "2d682721-6ffe-4a7c-b73c-ba543f31aec4",
+   "119",
+   "rotavirus  monovalent"
+  ],
+  [
+   "2016-11-22",
+   "b1c7569d-2a9c-42e1-a574-506962e38e1b",
+   "2d682721-6ffe-4a7c-b73c-ba543f31aec4",
+   "20",
+   "DTaP"
+  ],
+  [
+   "2016-11-22",
+   "b1c7569d-2a9c-42e1-a574-506962e38e1b",
+   "2d682721-6ffe-4a7c-b73c-ba543f31aec4",
+   "49",
+   "Hib (PRP-OMP)"
+  ],
+  [
+   "2016-11-22",
+   "b1c7569d-2a9c-42e1-a574-506962e38e1b",
+   "2d682721-6ffe-4a7c-b73c-ba543f31aec4",
+   "133",
+   "Pneumococcal conjugate PCV 13"
+  ],
+  [
+   "2016-11-22",
+   "b1c7569d-2a9c-42e1-a574-506962e38e1b",
+   "2d682721-6ffe-4a7c-b73c-ba543f31aec4",
+   "10",
+   "IPV"
+  ],
+  [
+   "2017-01-27",
+   "b1c7569d-2a9c-42e1-a574-506962e38e1b",
+   "b29ba6bf-1803-4439-8904-39e59aa5311b",
+   "119",
+   "rotavirus  monovalent"
+  ],
+  [
+   "2017-01-27",
+   "b1c7569d-2a9c-42e1-a574-506962e38e1b",
+   "b29ba6bf-1803-4439-8904-39e59aa5311b",
+   "20",
+   "DTaP"
+  ],
+  [
+   "2017-01-27",
+   "b1c7569d-2a9c-42e1-a574-506962e38e1b",
+   "b29ba6bf-1803-4439-8904-39e59aa5311b",
+   "49",
+   "Hib (PRP-OMP)"
+  ],
+  [
+   "2017-01-27",
+   "b1c7569d-2a9c-42e1-a574-506962e38e1b",
+   "b29ba6bf-1803-4439-8904-39e59aa5311b",
+   "133",
+   "Pneumococcal conjugate PCV 13"
+  ],
+  [
+   "2017-01-27",
+   "b1c7569d-2a9c-42e1-a574-506962e38e1b",
+   "b29ba6bf-1803-4439-8904-39e59aa5311b",
+   "10",
+   "IPV"
+  ],
+  [
+   "2017-03-28",
+   "b1c7569d-2a9c-42e1-a574-506962e38e1b",
+   "6de4ed42-6b34-4af6-9c03-dee81fcce1ed",
+   "8",
+   "Hep B  adolescent or pediatric"
+  ],
+  [
+   "2017-03-28",
+   "b1c7569d-2a9c-42e1-a574-506962e38e1b",
+   "6de4ed42-6b34-4af6-9c03-dee81fcce1ed",
+   "20",
+   "DTaP"
+  ],
+  [
+   "2017-03-28",
+   "b1c7569d-2a9c-42e1-a574-506962e38e1b",
+   "6de4ed42-6b34-4af6-9c03-dee81fcce1ed",
+   "133",
+   "Pneumococcal conjugate PCV 13"
+  ],
+  [
+   "2017-03-28",
+   "b1c7569d-2a9c-42e1-a574-506962e38e1b",
+   "6de4ed42-6b34-4af6-9c03-dee81fcce1ed",
+   "10",
+   "IPV"
+  ],
+  [
+   "2017-03-28",
+   "b1c7569d-2a9c-42e1-a574-506962e38e1b",
+   "6de4ed42-6b34-4af6-9c03-dee81fcce1ed",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2007-12-30",
+   "86fc9c5b-ce25-4f37-850b-697fcd3256c1",
+   "016b2a4b-87b2-4ec3-894a-277b67f62f35",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2009-01-20",
+   "86fc9c5b-ce25-4f37-850b-697fcd3256c1",
+   "6b77eea7-fd2a-49bb-9a2f-5a85e54e4332",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2010-03-12",
+   "86fc9c5b-ce25-4f37-850b-697fcd3256c1",
+   "92b1911e-9684-4fef-97e7-3832daddeb7f",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2011-04-24",
+   "86fc9c5b-ce25-4f37-850b-697fcd3256c1",
+   "fe60bd1e-7694-41f5-8c3e-2910e216163c",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2014-05-20",
+   "86fc9c5b-ce25-4f37-850b-697fcd3256c1",
+   "5a4ab547-3289-4718-95d2-4327ca5dc9e7",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2014-05-20",
+   "86fc9c5b-ce25-4f37-850b-697fcd3256c1",
+   "5a4ab547-3289-4718-95d2-4327ca5dc9e7",
+   "113",
+   "Td (adult) preservative free"
+  ],
+  [
+   "2017-05-02",
+   "86fc9c5b-ce25-4f37-850b-697fcd3256c1",
+   "b0e95a36-bc29-457d-ac63-2edee9a93209",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2010-06-14",
+   "81979c08-df99-4792-b608-65fcf28f4019",
+   "f3c9bdc5-2474-4458-a2cd-3255353a21e5",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2010-06-14",
+   "81979c08-df99-4792-b608-65fcf28f4019",
+   "f3c9bdc5-2474-4458-a2cd-3255353a21e5",
+   "113",
+   "Td (adult) preservative free"
+  ],
+  [
+   "2012-06-23",
+   "81979c08-df99-4792-b608-65fcf28f4019",
+   "c8632e9b-be36-4502-80be-1b616863dc1e",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2014-05-12",
+   "81979c08-df99-4792-b608-65fcf28f4019",
+   "c98a2f55-482f-497c-83cd-3d6e374e8b66",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2016-05-01",
+   "81979c08-df99-4792-b608-65fcf28f4019",
+   "9a1ce976-5abc-4df4-9743-31d70c6bb571",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2008-07-24",
+   "6166101c-e02f-4230-b6c1-533865470674",
+   "20f7e491-edf5-458e-9835-bac1d76cadf2",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2009-07-05",
+   "6166101c-e02f-4230-b6c1-533865470674",
+   "bf33abfb-5c89-46a9-8cfb-aa0c14b86c10",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2010-07-07",
+   "6166101c-e02f-4230-b6c1-533865470674",
+   "1a8aa820-fdb6-43d2-b83e-fea8c8d11017",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2011-05-28",
+   "6166101c-e02f-4230-b6c1-533865470674",
+   "2217aeaa-3074-40e8-9ec3-9dbebfe9d098",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2008-04-25",
+   "8ed58c42-7231-402a-8d9c-78d8012dfd0f",
+   "5ba750df-a588-48d0-928e-de7682cf7492",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2009-05-01",
+   "8ed58c42-7231-402a-8d9c-78d8012dfd0f",
+   "40ccca26-66c1-4527-8c78-f9df8a8c1dae",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2012-08-16",
+   "8ed58c42-7231-402a-8d9c-78d8012dfd0f",
+   "122a1303-94f6-441e-8d67-a2d44412b7e0",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2012-08-16",
+   "8ed58c42-7231-402a-8d9c-78d8012dfd0f",
+   "122a1303-94f6-441e-8d67-a2d44412b7e0",
+   "113",
+   "Td (adult) preservative free"
+  ],
+  [
+   "2014-12-01",
+   "8ed58c42-7231-402a-8d9c-78d8012dfd0f",
+   "c9b4f2eb-b7e7-4733-b079-b896e7ef6f3b",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2017-07-22",
+   "8ed58c42-7231-402a-8d9c-78d8012dfd0f",
+   "87a5401f-3d36-485c-8206-e4ed2bcf942a",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2010-01-22",
+   "22ab8c28-3e4b-4f59-bbfa-42d22fba7820",
+   "7fcfa8fb-c356-426c-8fea-0a4d20326243",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2013-03-23",
+   "22ab8c28-3e4b-4f59-bbfa-42d22fba7820",
+   "6b952200-9c1d-45dc-aa04-5d022672d1b1",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2013-03-23",
+   "22ab8c28-3e4b-4f59-bbfa-42d22fba7820",
+   "6b952200-9c1d-45dc-aa04-5d022672d1b1",
+   "113",
+   "Td (adult) preservative free"
+  ],
+  [
+   "2016-04-29",
+   "22ab8c28-3e4b-4f59-bbfa-42d22fba7820",
+   "12529341-3483-4721-b443-fbfbe21e417d",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2007-11-08",
+   "b9804a51-714b-495f-96a5-7aa9d0bc3361",
+   "8efacc41-4b08-430c-af42-c64e65405743",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ],
+  [
+   "2007-11-08",
+   "b9804a51-714b-495f-96a5-7aa9d0bc3361",
+   "8efacc41-4b08-430c-af42-c64e65405743",
+   "62",
+   "HPV  quadrivalent"
+  ],
+  [
+   "2008-11-21",
+   "b9804a51-714b-495f-96a5-7aa9d0bc3361",
+   "a8b67d8a-306e-4113-a6a0-36aecb42cb6a",
+   "140",
+   "Influenza  seasonal  injectable  preservative free"
+  ]
+ ],
+ "layouts": {
+  "base": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 29
+   },
+   {
+    "page": 2,
+    "lo": 29,
+    "hi": 58
+   },
+   {
+    "page": 3,
+    "lo": 58,
+    "hi": 87
+   },
+   {
+    "page": 4,
+    "lo": 87,
+    "hi": 116
+   }
+  ],
+  "P1_drop_header": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 29
+   },
+   {
+    "page": 2,
+    "lo": 29,
+    "hi": 58
+   },
+   {
+    "page": 3,
+    "lo": 58,
+    "hi": 87
+   },
+   {
+    "page": 4,
+    "lo": 87,
+    "hi": 116
+   }
+  ],
+  "P2_drop_key": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 29
+   },
+   {
+    "page": 2,
+    "lo": 29,
+    "hi": 58
+   },
+   {
+    "page": 3,
+    "lo": 58,
+    "hi": 87
+   },
+   {
+    "page": 4,
+    "lo": 87,
+    "hi": 116
+   }
+  ],
+  "P6_col_drift": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 29
+   },
+   {
+    "page": 2,
+    "lo": 29,
+    "hi": 58
+   },
+   {
+    "page": 3,
+    "lo": 58,
+    "hi": 87
+   },
+   {
+    "page": 4,
+    "lo": 87,
+    "hi": 116
+   }
+  ],
+  "P5_header_orphan": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 0
+   },
+   {
+    "page": 2,
+    "lo": 0,
+    "hi": 29
+   },
+   {
+    "page": 3,
+    "lo": 29,
+    "hi": 58
+   },
+   {
+    "page": 4,
+    "lo": 58,
+    "hi": 87
+   },
+   {
+    "page": 5,
+    "lo": 87,
+    "hi": 116
+   }
+  ]
+ }
+}

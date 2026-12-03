@@ -1,0 +1,908 @@
+{
+ "doc_id": "bird_movie_3_customer",
+ "uid": "bird.movie_3.customer",
+ "split": "train",
+ "db": "movie_3",
+ "table": "customer",
+ "src": "bird",
+ "cols": [
+  "store_id",
+  "first_name",
+  "last_name",
+  "email",
+  "active",
+  "create_date",
+  "last_update"
+ ],
+ "types": [
+  "INTEGER",
+  "TEXT",
+  "TEXT",
+  "TEXT",
+  "INTEGER",
+  "DATETIME",
+  "DATETIME"
+ ],
+ "window": {
+  "start": 146,
+  "n": 84
+ },
+ "rows_per_page": 21,
+ "n_rows": 84,
+ "n_cols": 7,
+ "rows": [
+  [
+   "2",
+   "JOANNE",
+   "ROBERTSON",
+   "JOANNE.ROBERTSON@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "ELEANOR",
+   "HUNT",
+   "ELEANOR.HUNT@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "VALERIE",
+   "BLACK",
+   "VALERIE.BLACK@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "DANIELLE",
+   "DANIELS",
+   "DANIELLE.DANIELS@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "MEGAN",
+   "PALMER",
+   "MEGAN.PALMER@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "ALICIA",
+   "MILLS",
+   "ALICIA.MILLS@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "SUZANNE",
+   "NICHOLS",
+   "SUZANNE.NICHOLS@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "MICHELE",
+   "GRANT",
+   "MICHELE.GRANT@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "GAIL",
+   "KNIGHT",
+   "GAIL.KNIGHT@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "BERTHA",
+   "FERGUSON",
+   "BERTHA.FERGUSON@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "DARLENE",
+   "ROSE",
+   "DARLENE.ROSE@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "VERONICA",
+   "STONE",
+   "VERONICA.STONE@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "JILL",
+   "HAWKINS",
+   "JILL.HAWKINS@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "ERIN",
+   "DUNN",
+   "ERIN.DUNN@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "GERALDINE",
+   "PERKINS",
+   "GERALDINE.PERKINS@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "LAUREN",
+   "HUDSON",
+   "LAUREN.HUDSON@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "CATHY",
+   "SPENCER",
+   "CATHY.SPENCER@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "JOANN",
+   "GARDNER",
+   "JOANN.GARDNER@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "LORRAINE",
+   "STEPHENS",
+   "LORRAINE.STEPHENS@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "LYNN",
+   "PAYNE",
+   "LYNN.PAYNE@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "SALLY",
+   "PIERCE",
+   "SALLY.PIERCE@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "REGINA",
+   "BERRY",
+   "REGINA.BERRY@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "ERICA",
+   "MATTHEWS",
+   "ERICA.MATTHEWS@sakilacustomer.org",
+   "0",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "BEATRICE",
+   "ARNOLD",
+   "BEATRICE.ARNOLD@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "DOLORES",
+   "WAGNER",
+   "DOLORES.WAGNER@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "BERNICE",
+   "WILLIS",
+   "BERNICE.WILLIS@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "AUDREY",
+   "RAY",
+   "AUDREY.RAY@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "YVONNE",
+   "WATKINS",
+   "YVONNE.WATKINS@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "ANNETTE",
+   "OLSON",
+   "ANNETTE.OLSON@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "JUNE",
+   "CARROLL",
+   "JUNE.CARROLL@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "SAMANTHA",
+   "DUNCAN",
+   "SAMANTHA.DUNCAN@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "MARION",
+   "SNYDER",
+   "MARION.SNYDER@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "DANA",
+   "HART",
+   "DANA.HART@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "STACY",
+   "CUNNINGHAM",
+   "STACY.CUNNINGHAM@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "ANA",
+   "BRADLEY",
+   "ANA.BRADLEY@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "RENEE",
+   "LANE",
+   "RENEE.LANE@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "IDA",
+   "ANDREWS",
+   "IDA.ANDREWS@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "VIVIAN",
+   "RUIZ",
+   "VIVIAN.RUIZ@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "ROBERTA",
+   "HARPER",
+   "ROBERTA.HARPER@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "HOLLY",
+   "FOX",
+   "HOLLY.FOX@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "BRITTANY",
+   "RILEY",
+   "BRITTANY.RILEY@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "MELANIE",
+   "ARMSTRONG",
+   "MELANIE.ARMSTRONG@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "LORETTA",
+   "CARPENTER",
+   "LORETTA.CARPENTER@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "YOLANDA",
+   "WEAVER",
+   "YOLANDA.WEAVER@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "JEANETTE",
+   "GREENE",
+   "JEANETTE.GREENE@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "LAURIE",
+   "LAWRENCE",
+   "LAURIE.LAWRENCE@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "KATIE",
+   "ELLIOTT",
+   "KATIE.ELLIOTT@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "KRISTEN",
+   "CHAVEZ",
+   "KRISTEN.CHAVEZ@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "VANESSA",
+   "SIMS",
+   "VANESSA.SIMS@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "ALMA",
+   "AUSTIN",
+   "ALMA.AUSTIN@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "SUE",
+   "PETERS",
+   "SUE.PETERS@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "ELSIE",
+   "KELLEY",
+   "ELSIE.KELLEY@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "BETH",
+   "FRANKLIN",
+   "BETH.FRANKLIN@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "JEANNE",
+   "LAWSON",
+   "JEANNE.LAWSON@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "VICKI",
+   "FIELDS",
+   "VICKI.FIELDS@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "CARLA",
+   "GUTIERREZ",
+   "CARLA.GUTIERREZ@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "TARA",
+   "RYAN",
+   "TARA.RYAN@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "ROSEMARY",
+   "SCHMIDT",
+   "ROSEMARY.SCHMIDT@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "EILEEN",
+   "CARR",
+   "EILEEN.CARR@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "TERRI",
+   "VASQUEZ",
+   "TERRI.VASQUEZ@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "GERTRUDE",
+   "CASTILLO",
+   "GERTRUDE.CASTILLO@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "LUCY",
+   "WHEELER",
+   "LUCY.WHEELER@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "TONYA",
+   "CHAPMAN",
+   "TONYA.CHAPMAN@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "ELLA",
+   "OLIVER",
+   "ELLA.OLIVER@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "STACEY",
+   "MONTGOMERY",
+   "STACEY.MONTGOMERY@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "WILMA",
+   "RICHARDS",
+   "WILMA.RICHARDS@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "GINA",
+   "WILLIAMSON",
+   "GINA.WILLIAMSON@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "KRISTIN",
+   "JOHNSTON",
+   "KRISTIN.JOHNSTON@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "JESSIE",
+   "BANKS",
+   "JESSIE.BANKS@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "NATALIE",
+   "MEYER",
+   "NATALIE.MEYER@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "AGNES",
+   "BISHOP",
+   "AGNES.BISHOP@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "VERA",
+   "MCCOY",
+   "VERA.MCCOY@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "WILLIE",
+   "HOWELL",
+   "WILLIE.HOWELL@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "CHARLENE",
+   "ALVAREZ",
+   "CHARLENE.ALVAREZ@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "BESSIE",
+   "MORRISON",
+   "BESSIE.MORRISON@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "DELORES",
+   "HANSEN",
+   "DELORES.HANSEN@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "MELINDA",
+   "FERNANDEZ",
+   "MELINDA.FERNANDEZ@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "PEARL",
+   "GARZA",
+   "PEARL.GARZA@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "ARLENE",
+   "HARVEY",
+   "ARLENE.HARVEY@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "MAUREEN",
+   "LITTLE",
+   "MAUREEN.LITTLE@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "COLLEEN",
+   "BURTON",
+   "COLLEEN.BURTON@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "ALLISON",
+   "STANLEY",
+   "ALLISON.STANLEY@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "1",
+   "TAMARA",
+   "NGUYEN",
+   "TAMARA.NGUYEN@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ],
+  [
+   "2",
+   "JOY",
+   "GEORGE",
+   "JOY.GEORGE@sakilacustomer.org",
+   "1",
+   "2006-02-14 22:04:36.0",
+   "2006-02-15 04:57:20.0"
+  ]
+ ],
+ "layouts": {
+  "base": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 21
+   },
+   {
+    "page": 2,
+    "lo": 21,
+    "hi": 42
+   },
+   {
+    "page": 3,
+    "lo": 42,
+    "hi": 63
+   },
+   {
+    "page": 4,
+    "lo": 63,
+    "hi": 84
+   }
+  ],
+  "P1_drop_header": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 21
+   },
+   {
+    "page": 2,
+    "lo": 21,
+    "hi": 42
+   },
+   {
+    "page": 3,
+    "lo": 42,
+    "hi": 63
+   },
+   {
+    "page": 4,
+    "lo": 63,
+    "hi": 84
+   }
+  ],
+  "P2_drop_key": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 21
+   },
+   {
+    "page": 2,
+    "lo": 21,
+    "hi": 42
+   },
+   {
+    "page": 3,
+    "lo": 42,
+    "hi": 63
+   },
+   {
+    "page": 4,
+    "lo": 63,
+    "hi": 84
+   }
+  ],
+  "P6_col_drift": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 21
+   },
+   {
+    "page": 2,
+    "lo": 21,
+    "hi": 42
+   },
+   {
+    "page": 3,
+    "lo": 42,
+    "hi": 63
+   },
+   {
+    "page": 4,
+    "lo": 63,
+    "hi": 84
+   }
+  ],
+  "P5_header_orphan": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 0
+   },
+   {
+    "page": 2,
+    "lo": 0,
+    "hi": 21
+   },
+   {
+    "page": 3,
+    "lo": 21,
+    "hi": 42
+   },
+   {
+    "page": 4,
+    "lo": 42,
+    "hi": 63
+   },
+   {
+    "page": 5,
+    "lo": 63,
+    "hi": 84
+   }
+  ]
+ }
+}

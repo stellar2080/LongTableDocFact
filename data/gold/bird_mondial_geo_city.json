@@ -1,0 +1,1238 @@
+{
+ "doc_id": "bird_mondial_geo_city",
+ "uid": "bird.mondial_geo.city",
+ "split": "train",
+ "db": "mondial_geo",
+ "table": "city",
+ "src": "bird",
+ "cols": [
+  "Name",
+  "Country",
+  "Province",
+  "Population",
+  "Longitude",
+  "Latitude"
+ ],
+ "types": [
+  "TEXT",
+  "TEXT",
+  "TEXT",
+  "INTEGER",
+  "REAL",
+  "REAL"
+ ],
+ "window": {
+  "start": 118,
+  "n": 136
+ },
+ "rows_per_page": 34,
+ "n_rows": 136,
+ "n_cols": 6,
+ "rows": [
+  [
+   "Anshun",
+   "TJ",
+   "Guizhou",
+   "174142",
+   null,
+   null
+  ],
+  [
+   "Antakya",
+   "TR",
+   "Hatay",
+   "137200",
+   null,
+   null
+  ],
+  [
+   "Antalya",
+   "TR",
+   "Antalya",
+   "497200",
+   null,
+   null
+  ],
+  [
+   "Antananarivo",
+   "RM",
+   "Antananarivo",
+   "1250000",
+   "47.4",
+   "-18.6"
+  ],
+  [
+   "Antsirabe",
+   "RM",
+   "Antananarivo",
+   "100000",
+   null,
+   null
+  ],
+  [
+   "Antsiranana",
+   "RM",
+   "Antsiranana",
+   "220000",
+   null,
+   null
+  ],
+  [
+   "Antwerp",
+   "B",
+   "Antwerp",
+   "459072",
+   "4.23",
+   "51.1"
+  ],
+  [
+   "Anyang",
+   "TJ",
+   "Henan",
+   "420332",
+   null,
+   null
+  ],
+  [
+   "Anzhero Sudzhensk",
+   "R",
+   "Kemerovskaya oblast",
+   "101000",
+   null,
+   null
+  ],
+  [
+   "Aomori",
+   "J",
+   "Aomori",
+   null,
+   null,
+   null
+  ],
+  [
+   "Aosta",
+   "I",
+   "Valle dAosta",
+   null,
+   "7.22",
+   "45.45"
+  ],
+  [
+   "Aparecida de Goiania",
+   "BR",
+   "Sao Paulo",
+   "265446",
+   null,
+   null
+  ],
+  [
+   "Apia",
+   "WS",
+   "Samoa",
+   "36000",
+   "-171.0",
+   "-12.0"
+  ],
+  [
+   "Apopa",
+   "ES",
+   "El Salvador",
+   "100763",
+   null,
+   null
+  ],
+  [
+   "Appenzell",
+   "CH",
+   "AI",
+   null,
+   null,
+   null
+  ],
+  [
+   "Apucarana",
+   "BR",
+   "Parana",
+   "101005",
+   null,
+   null
+  ],
+  [
+   "Aqmola",
+   "KAZ",
+   "Aqmola",
+   "280200",
+   null,
+   null
+  ],
+  [
+   "Aqtau",
+   "KAZ",
+   "Mangghystau",
+   "151300",
+   null,
+   null
+  ],
+  [
+   "Aqtobe",
+   "KAZ",
+   "Aqtobe",
+   "258900",
+   null,
+   null
+  ],
+  [
+   "Ar Ramadi",
+   "IRQ",
+   "Al Anbar",
+   "192556",
+   null,
+   null
+  ],
+  [
+   "Aracaju",
+   "BR",
+   "Sergipe",
+   "426580",
+   "-37.1",
+   "-11.0"
+  ],
+  [
+   "Aracatuba",
+   "BR",
+   "Sao Paulo",
+   "162546",
+   null,
+   null
+  ],
+  [
+   "Arad",
+   "RO",
+   "Arad",
+   "191000",
+   null,
+   null
+  ],
+  [
+   "Araguaina",
+   "BR",
+   "Goias",
+   "105000",
+   null,
+   null
+  ],
+  [
+   "Arak",
+   "IR",
+   "Markazi",
+   "378597",
+   null,
+   null
+  ],
+  [
+   "Arapiraca",
+   "BR",
+   "Sergipe",
+   "173351",
+   null,
+   null
+  ],
+  [
+   "Araraquara",
+   "BR",
+   "Sao Paulo",
+   "163831",
+   null,
+   null
+  ],
+  [
+   "Arauca",
+   "CO",
+   "Arauca",
+   null,
+   null,
+   null
+  ],
+  [
+   "Arbil",
+   "IRQ",
+   "Arbil",
+   "485968",
+   null,
+   null
+  ],
+  [
+   "Ardabil",
+   "IR",
+   "Azarbayian e Sharqi",
+   "329869",
+   null,
+   null
+  ],
+  [
+   "Arendal",
+   "N",
+   "Aust Agder",
+   "12174",
+   "8.4",
+   "58.3"
+  ],
+  [
+   "Arequipa",
+   "PE",
+   "Arequipa",
+   "619156",
+   null,
+   null
+  ],
+  [
+   "Arkhangelsk",
+   "R",
+   "Arkhangelskaya oblast",
+   "374000",
+   "40.5333",
+   "64.55"
+  ],
+  [
+   "Arlington",
+   "USA",
+   "Texas",
+   "261717",
+   null,
+   null
+  ],
+  [
+   "Arlington",
+   "USA",
+   "Virginia",
+   "170897",
+   null,
+   null
+  ],
+  [
+   "Arlon",
+   "B",
+   "Luxembourg",
+   "23150",
+   "5.8",
+   "49.7"
+  ],
+  [
+   "Armavir",
+   "R",
+   "Krasnodarsky kray",
+   "164000",
+   null,
+   null
+  ],
+  [
+   "Armenia",
+   "CO",
+   "Quindio",
+   "220303",
+   null,
+   null
+  ],
+  [
+   "Arnhem",
+   "NL",
+   "Gelderland",
+   "314159",
+   null,
+   null
+  ],
+  [
+   "Arqalyq",
+   "KAZ",
+   "Torghay",
+   null,
+   null,
+   null
+  ],
+  [
+   "Artvin",
+   "TR",
+   "Artvin",
+   null,
+   null,
+   null
+  ],
+  [
+   "Arusha",
+   "EAT",
+   "Arusha",
+   "134708",
+   null,
+   null
+  ],
+  [
+   "Arzamas",
+   "R",
+   "Nizhegorodskaya oblast",
+   "112000",
+   null,
+   null
+  ],
+  [
+   "As Samawah",
+   "IRQ",
+   "Al Muthanna",
+   null,
+   null,
+   null
+  ],
+  [
+   "As Sulaymaniyah",
+   "IRQ",
+   "As Sulaymaniyah",
+   "364096",
+   null,
+   null
+  ],
+  [
+   "Ashgabat",
+   "TM",
+   "Ahal",
+   "416400",
+   "58.2",
+   "37.58"
+  ],
+  [
+   "Asmara",
+   "ER",
+   "Eritrea",
+   null,
+   "38.9167",
+   "15.2833"
+  ],
+  [
+   "Assen",
+   "NL",
+   "Drenthe",
+   null,
+   null,
+   null
+  ],
+  [
+   "Astrakhan",
+   "R",
+   "Astrakhanskaya oblast",
+   "486000",
+   null,
+   null
+  ],
+  [
+   "Asuncion",
+   "PY",
+   "Paraguay",
+   "729307",
+   "-57.3",
+   "-25.5"
+  ],
+  [
+   "Aswan",
+   "ET",
+   "Aswan",
+   "196000",
+   null,
+   null
+  ],
+  [
+   "Asyut",
+   "ET",
+   "Asyut",
+   "291000",
+   null,
+   null
+  ],
+  [
+   "Athens",
+   "GR",
+   "Attiki",
+   "885737",
+   "23.7167",
+   "37.9667"
+  ],
+  [
+   "Atizapan de Zaragoza",
+   "MEX",
+   "Mexico, Estado de",
+   "315059",
+   null,
+   null
+  ],
+  [
+   "Atlanta",
+   "USA",
+   "Georgia",
+   "393929",
+   "-84.4",
+   "33.4"
+  ],
+  [
+   "Atyrau",
+   "KAZ",
+   "Atyrau",
+   "146900",
+   null,
+   null
+  ],
+  [
+   "Auckland",
+   "NZ",
+   "New Zealand",
+   "952600",
+   "175.0",
+   "-36.0"
+  ],
+  [
+   "Augsburg",
+   "D",
+   "Bayern",
+   "262110",
+   null,
+   null
+  ],
+  [
+   "Augusta",
+   "USA",
+   "Maine",
+   "21819",
+   "-69.8",
+   "44.3167"
+  ],
+  [
+   "Aurangabad",
+   "IND",
+   "Maharashtra",
+   "573272",
+   null,
+   null
+  ],
+  [
+   "Aurora",
+   "USA",
+   "Colorado",
+   "222103",
+   null,
+   null
+  ],
+  [
+   "Aurora",
+   "USA",
+   "Illinois",
+   "99672",
+   "-88.3333",
+   "41.75"
+  ],
+  [
+   "Austin",
+   "USA",
+   "Texas",
+   "472020",
+   "-97.7",
+   "30.3"
+  ],
+  [
+   "Avarua",
+   "COOK",
+   "Cook Islands",
+   null,
+   "-159.46",
+   "-21.12"
+  ],
+  [
+   "Aveiro",
+   "P",
+   "Aveiro",
+   null,
+   null,
+   null
+  ],
+  [
+   "Avellaneda",
+   "RA",
+   "Buenos Aires",
+   "346620",
+   null,
+   null
+  ],
+  [
+   "Ayacucho",
+   "PE",
+   "Ayacucho",
+   "105918",
+   null,
+   null
+  ],
+  [
+   "Aydin",
+   "TR",
+   "Aydin",
+   "121200",
+   null,
+   null
+  ],
+  [
+   "Aylesbury",
+   "GB",
+   "Buckinghamshire",
+   "151600",
+   null,
+   null
+  ],
+  [
+   "Babol",
+   "IR",
+   "Mazandaran",
+   "137348",
+   null,
+   null
+  ],
+  [
+   "Bacau",
+   "RO",
+   "Bacau",
+   "193000",
+   null,
+   null
+  ],
+  [
+   "Badajoz",
+   "E",
+   "Estremadura",
+   "130153",
+   null,
+   null
+  ],
+  [
+   "Badalona",
+   "E",
+   "Catalonia",
+   "219340",
+   null,
+   null
+  ],
+  [
+   "Bafoussam",
+   "CAM",
+   "Ouest",
+   "131000",
+   null,
+   null
+  ],
+  [
+   "Bage",
+   "BR",
+   "Rio Grande do Sul",
+   "114091",
+   null,
+   null
+  ],
+  [
+   "Baghdad",
+   "IRQ",
+   "Baghdad",
+   "4478000",
+   "44.4",
+   "33.3333"
+  ],
+  [
+   "Bago",
+   "MYA",
+   "Bago",
+   "150500",
+   null,
+   null
+  ],
+  [
+   "Bahawalpur",
+   "PK",
+   "Pakistan",
+   "180263",
+   null,
+   null
+  ],
+  [
+   "Bahia Blanca",
+   "RA",
+   "Buenos Aires",
+   "260096",
+   null,
+   null
+  ],
+  [
+   "Bahir Dar",
+   "ETH",
+   "Ethiopia",
+   "115531",
+   null,
+   null
+  ],
+  [
+   "Baia Mare",
+   "RO",
+   "Maramures",
+   "150000",
+   null,
+   null
+  ],
+  [
+   "Baicheng",
+   "TJ",
+   "Jilin",
+   "217987",
+   null,
+   null
+  ],
+  [
+   "Baiyin",
+   "TJ",
+   "Gansu",
+   "204970",
+   null,
+   null
+  ],
+  [
+   "Bakersfield",
+   "USA",
+   "California",
+   "176264",
+   "-119.05",
+   "35.4167"
+  ],
+  [
+   "Bakhtaran",
+   "IR",
+   "Bakhtaran",
+   "665636",
+   "47.1",
+   "34.2"
+  ],
+  [
+   "Baku",
+   "AZ",
+   "Azerbaijan",
+   "1740000",
+   "49.5",
+   "40.3"
+  ],
+  [
+   "Balakovo",
+   "R",
+   "Saratovskaya oblast",
+   "206000",
+   null,
+   null
+  ],
+  [
+   "Balashikha",
+   "R",
+   "Moskovskaya oblast",
+   "136000",
+   null,
+   null
+  ],
+  [
+   "Balikesir",
+   "TR",
+   "Balikesir",
+   "187600",
+   null,
+   null
+  ],
+  [
+   "Balikpapan",
+   "RI",
+   "Indonesia",
+   "344405",
+   null,
+   null
+  ],
+  [
+   "Baltimore",
+   "USA",
+   "Maryland",
+   "736014",
+   "-76.4167",
+   "39.3333"
+  ],
+  [
+   "Bamako",
+   "RMM",
+   "Mali",
+   null,
+   "-7.6",
+   "12.3"
+  ],
+  [
+   "Bamenda",
+   "CAM",
+   "Nordoueste",
+   "138000",
+   null,
+   null
+  ],
+  [
+   "Banda Aceh",
+   "RI",
+   "Indonesia",
+   "184699",
+   null,
+   null
+  ],
+  [
+   "Bandar Abbas",
+   "IR",
+   "Hormozgan",
+   "383515",
+   null,
+   null
+  ],
+  [
+   "Bandar e Bushehr",
+   "IR",
+   "Bushehr",
+   "132824",
+   null,
+   null
+  ],
+  [
+   "Bandar Lampung",
+   "RI",
+   "Indonesia",
+   "636706",
+   null,
+   null
+  ],
+  [
+   "Bandar Seri Begawan",
+   "BRU",
+   "Brunei",
+   "56300",
+   "115.0",
+   "5.0"
+  ],
+  [
+   "Bandundu",
+   "ZRE",
+   "Bandundu",
+   null,
+   "17.4",
+   "3.3"
+  ],
+  [
+   "Bandung",
+   "RI",
+   "Indonesia",
+   "2058649",
+   "107.4",
+   "-6.58"
+  ],
+  [
+   "Bangalore",
+   "IND",
+   "Karnataka",
+   "3302296",
+   "77.6167",
+   "12.95"
+  ],
+  [
+   "Bangkok",
+   "THA",
+   "Thailand",
+   "5876000",
+   "100.5",
+   "13.7333"
+  ],
+  [
+   "Bangui",
+   "RCA",
+   "Central African Republic",
+   null,
+   "18.5",
+   "4.3"
+  ],
+  [
+   "Banjarmasin",
+   "RI",
+   "Indonesia",
+   "481371",
+   null,
+   null
+  ],
+  [
+   "Banjul",
+   "WAG",
+   "Gambia",
+   null,
+   "-17.0",
+   "13.5"
+  ],
+  [
+   "Baoding",
+   "TJ",
+   "Hebei",
+   "483155",
+   null,
+   null
+  ],
+  [
+   "Baoji",
+   "TJ",
+   "Shaanxi",
+   "337765",
+   null,
+   null
+  ],
+  [
+   "Baotou",
+   "TJ",
+   "Nei Monggol",
+   "1200000",
+   null,
+   null
+  ],
+  [
+   "Baqubah",
+   "IRQ",
+   "Diyala",
+   "114516",
+   null,
+   null
+  ],
+  [
+   "Baracaldo",
+   "E",
+   "Basque Country",
+   "103594",
+   null,
+   null
+  ],
+  [
+   "Barbacena",
+   "BR",
+   "Minas Gerais",
+   "107843",
+   null,
+   null
+  ],
+  [
+   "Barcelona",
+   "YV",
+   "Anzoategui",
+   "221792",
+   null,
+   null
+  ],
+  [
+   "Barcelona",
+   "E",
+   "Catalonia",
+   "1630867",
+   "2.15",
+   "41.4"
+  ],
+  [
+   "Bareilly",
+   "IND",
+   "Uttar Pradesh",
+   "590661",
+   null,
+   null
+  ],
+  [
+   "Bari",
+   "I",
+   "Puglia",
+   "353032",
+   "16.5",
+   "41.8"
+  ],
+  [
+   "Barinas",
+   "YV",
+   "Barinas",
+   "153630",
+   null,
+   null
+  ],
+  [
+   "Barisal",
+   "BD",
+   "Bangladesh",
+   "188000",
+   null,
+   null
+  ],
+  [
+   "Barnaul",
+   "R",
+   "Altayskiy kray",
+   "596000",
+   null,
+   null
+  ],
+  [
+   "Barnsley",
+   "GB",
+   "South Yorkshire",
+   "226500",
+   null,
+   null
+  ],
+  [
+   "Barquisimeto",
+   "YV",
+   "Lara",
+   "625450",
+   null,
+   null
+  ],
+  [
+   "Barra Mansa",
+   "BR",
+   "Rio de Janeiro",
+   "164768",
+   null,
+   null
+  ],
+  [
+   "Barrancabermeja",
+   "CO",
+   "Santander del Sur",
+   "180653",
+   null,
+   null
+  ],
+  [
+   "Barranquilla",
+   "CO",
+   "Atlantico",
+   "1064255",
+   "-74.8",
+   "10.95"
+  ],
+  [
+   "Barreiras",
+   "BR",
+   "Bahia",
+   "113544",
+   null,
+   null
+  ],
+  [
+   "Barreiro",
+   "P",
+   "Lisbon",
+   "50863",
+   null,
+   null
+  ],
+  [
+   "Barretos",
+   "BR",
+   "Sao Paulo",
+   "104782",
+   null,
+   null
+  ],
+  [
+   "Barry",
+   "GB",
+   "Vale of Glamorgan",
+   null,
+   null,
+   null
+  ],
+  [
+   "Barueri",
+   "BR",
+   "Sao Paulo",
+   "176740",
+   null,
+   null
+  ],
+  [
+   "Baruta",
+   "YV",
+   "Miranda",
+   "182941",
+   null,
+   null
+  ],
+  [
+   "Basel",
+   "CH",
+   "BS",
+   "172768",
+   null,
+   null
+  ],
+  [
+   "Basildon",
+   "GB",
+   "Essex",
+   "161700",
+   null,
+   null
+  ],
+  [
+   "Basingstoke",
+   "GB",
+   "Hampshire",
+   "146500",
+   null,
+   null
+  ],
+  [
+   "Basse-Terre",
+   "GUAD",
+   "Guadeloupe",
+   null,
+   "-61.8",
+   "16.15"
+  ],
+  [
+   "Basseterre",
+   "KN",
+   "Saint Kitts and Nevis",
+   "14700",
+   "-62.3",
+   "17.0"
+  ],
+  [
+   "Batam",
+   "RI",
+   "Indonesia",
+   "106667",
+   null,
+   null
+  ],
+  [
+   "Batman",
+   "TR",
+   "Batman",
+   "182800",
+   null,
+   null
+  ]
+ ],
+ "layouts": {
+  "base": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P1_drop_header": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P2_drop_key": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P6_col_drift": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P5_header_orphan": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 0
+   },
+   {
+    "page": 2,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 3,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 4,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 5,
+    "lo": 102,
+    "hi": 136
+   }
+  ]
+ }
+}

@@ -1,0 +1,1238 @@
+{
+ "doc_id": "bird_hockey_AwardsPlayers",
+ "uid": "bird.hockey.AwardsPlayers",
+ "split": "test",
+ "db": "hockey",
+ "table": "AwardsPlayers",
+ "src": "bird",
+ "cols": [
+  "playerID",
+  "award",
+  "year",
+  "lgID",
+  "note",
+  "pos"
+ ],
+ "types": [
+  "TEXT",
+  "TEXT",
+  "INTEGER",
+  "TEXT",
+  "TEXT",
+  "TEXT"
+ ],
+ "window": {
+  "start": 45,
+  "n": 136
+ },
+ "rows_per_page": 34,
+ "n_rows": 136,
+ "n_cols": 6,
+ "rows": [
+  [
+   "bathgan01",
+   "Second Team All-Star",
+   "1957",
+   "NHL",
+   null,
+   "RW"
+  ],
+  [
+   "bathgan01",
+   "Second Team All-Star",
+   "1962",
+   "NHL",
+   null,
+   "RW"
+  ],
+  [
+   "bauerbo01",
+   "Lady Byng",
+   "1939",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bauerbo01",
+   "Lady Byng",
+   "1940",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bauerbo01",
+   "Lady Byng",
+   "1946",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bauerbo01",
+   "Second Team All-Star",
+   "1938",
+   "NHL",
+   null,
+   "RW"
+  ],
+  [
+   "bauerbo01",
+   "Second Team All-Star",
+   "1939",
+   "NHL",
+   null,
+   "RW"
+  ],
+  [
+   "bauerbo01",
+   "Second Team All-Star",
+   "1940",
+   "NHL",
+   null,
+   "RW"
+  ],
+  [
+   "bauerbo01",
+   "Second Team All-Star",
+   "1946",
+   "NHL",
+   null,
+   "RW"
+  ],
+  [
+   "belfoed01",
+   "All-Rookie",
+   "1990",
+   "NHL",
+   null,
+   "G"
+  ],
+  [
+   "belfoed01",
+   "Calder",
+   "1990",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "belfoed01",
+   "Crozier",
+   "1999",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "belfoed01",
+   "First Team All-Star",
+   "1990",
+   "NHL",
+   null,
+   "G"
+  ],
+  [
+   "belfoed01",
+   "First Team All-Star",
+   "1992",
+   "NHL",
+   null,
+   "G"
+  ],
+  [
+   "belfoed01",
+   "Jennings",
+   "1990",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "belfoed01",
+   "Jennings",
+   "1992",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "belfoed01",
+   "Jennings",
+   "1994",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "belfoed01",
+   "Jennings",
+   "1998",
+   "NHL",
+   "shared",
+   null
+  ],
+  [
+   "belfoed01",
+   "Second Team All-Star",
+   "1994",
+   "NHL",
+   null,
+   "G"
+  ],
+  [
+   "belfoed01",
+   "Vezina",
+   "1990",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "belfoed01",
+   "Vezina",
+   "1992",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "belivje01",
+   "Art Ross",
+   "1955",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "belivje01",
+   "Conn Smythe",
+   "1964",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "belivje01",
+   "First Team All-Star",
+   "1954",
+   "NHL",
+   null,
+   "C"
+  ],
+  [
+   "belivje01",
+   "First Team All-Star",
+   "1955",
+   "NHL",
+   null,
+   "C"
+  ],
+  [
+   "belivje01",
+   "First Team All-Star",
+   "1956",
+   "NHL",
+   null,
+   "C"
+  ],
+  [
+   "belivje01",
+   "First Team All-Star",
+   "1958",
+   "NHL",
+   null,
+   "C"
+  ],
+  [
+   "belivje01",
+   "First Team All-Star",
+   "1959",
+   "NHL",
+   null,
+   "C"
+  ],
+  [
+   "belivje01",
+   "First Team All-Star",
+   "1960",
+   "NHL",
+   null,
+   "C"
+  ],
+  [
+   "belivje01",
+   "Hart",
+   "1955",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "belivje01",
+   "Hart",
+   "1963",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "belivje01",
+   "Second Team All-Star",
+   "1957",
+   "NHL",
+   null,
+   "C"
+  ],
+  [
+   "belivje01",
+   "Second Team All-Star",
+   "1963",
+   "NHL",
+   null,
+   "C"
+  ],
+  [
+   "belivje01",
+   "Second Team All-Star",
+   "1965",
+   "NHL",
+   null,
+   "C"
+  ],
+  [
+   "belivje01",
+   "Second Team All-Star",
+   "1968",
+   "NHL",
+   null,
+   "C"
+  ],
+  [
+   "bellbr01",
+   "All-Rookie",
+   "1984",
+   "NHL",
+   null,
+   "D"
+  ],
+  [
+   "bellobr01",
+   "Second Team All-Star",
+   "1989",
+   "NHL",
+   null,
+   "LW"
+  ],
+  [
+   "bennibr01",
+   "All-Rookie",
+   "1986",
+   "NHL",
+   null,
+   "D"
+  ],
+  [
+   "bentldo01",
+   "Art Ross",
+   "1942",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bentldo01",
+   "First Team All-Star",
+   "1942",
+   "NHL",
+   null,
+   "LW"
+  ],
+  [
+   "bentldo01",
+   "First Team All-Star",
+   "1943",
+   "NHL",
+   null,
+   "LW"
+  ],
+  [
+   "bentldo01",
+   "First Team All-Star",
+   "1946",
+   "NHL",
+   null,
+   "LW"
+  ],
+  [
+   "bentldo01",
+   "Second Team All-Star",
+   "1948",
+   "NHL",
+   null,
+   "C"
+  ],
+  [
+   "bentlma01",
+   "Art Ross",
+   "1945",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bentlma01",
+   "Art Ross",
+   "1946",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bentlma01",
+   "First Team All-Star",
+   "1945",
+   "NHL",
+   null,
+   "C"
+  ],
+  [
+   "bentlma01",
+   "Hart",
+   "1945",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bentlma01",
+   "Lady Byng",
+   "1942",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bentlma01",
+   "Second Team All-Star",
+   "1946",
+   "NHL",
+   null,
+   "C"
+  ],
+  [
+   "berarbr01",
+   "All-Rookie",
+   "1996",
+   "NHL",
+   null,
+   "D"
+  ],
+  [
+   "berarbr01",
+   "Calder",
+   "1996",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "berarbr01",
+   "Masterton",
+   "2003",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "berezse01",
+   "All-Rookie",
+   "1996",
+   "NHL",
+   null,
+   "F"
+  ],
+  [
+   "bergepa01",
+   "Plus-Minus",
+   "2011",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bergepa01",
+   "Selke",
+   "2011",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bergfni01",
+   "All-Rookie",
+   "2009",
+   "NHL",
+   null,
+   "F"
+  ],
+  [
+   "berglpa01",
+   "All-Rookie",
+   "2008",
+   "NHL",
+   null,
+   "F"
+  ],
+  [
+   "bernise01",
+   "Playoff MVP",
+   "1976",
+   "WHA",
+   null,
+   null
+  ],
+  [
+   "bernise01",
+   "Second Team All-Star",
+   "1974",
+   "WHA",
+   null,
+   "C"
+  ],
+  [
+   "bertuto01",
+   "First Team All-Star",
+   "2002",
+   "NHL",
+   null,
+   "RW"
+  ],
+  [
+   "bibeapa01",
+   "Second Team All-Star",
+   "1943",
+   "NHL",
+   null,
+   "G"
+  ],
+  [
+   "blackda01",
+   "All-Rookie",
+   "2001",
+   "NHL",
+   null,
+   "G"
+  ],
+  [
+   "blakeja01",
+   "Masterton",
+   "2007",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "blakero01",
+   "All-Rookie",
+   "1990",
+   "NHL",
+   null,
+   "D"
+  ],
+  [
+   "blakero01",
+   "First Team All-Star",
+   "1997",
+   "NHL",
+   null,
+   "D"
+  ],
+  [
+   "blakero01",
+   "Norris",
+   "1997",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "blakero01",
+   "Second Team All-Star",
+   "1999",
+   "NHL",
+   null,
+   "D"
+  ],
+  [
+   "blakero01",
+   "Second Team All-Star",
+   "2000",
+   "NHL",
+   null,
+   "D"
+  ],
+  [
+   "blakero01",
+   "Second Team All-Star",
+   "2001",
+   "NHL",
+   null,
+   "D"
+  ],
+  [
+   "blaketo01",
+   "Art Ross",
+   "1938",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "blaketo01",
+   "First Team All-Star",
+   "1938",
+   "NHL",
+   null,
+   "LW"
+  ],
+  [
+   "blaketo01",
+   "First Team All-Star",
+   "1939",
+   "NHL",
+   null,
+   "LW"
+  ],
+  [
+   "blaketo01",
+   "First Team All-Star",
+   "1944",
+   "NHL",
+   null,
+   "LW"
+  ],
+  [
+   "blaketo01",
+   "Hart",
+   "1938",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "blaketo01",
+   "Lady Byng",
+   "1945",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "blaketo01",
+   "Second Team All-Star",
+   "1937",
+   "NHL",
+   null,
+   "LW"
+  ],
+  [
+   "blaketo01",
+   "Second Team All-Star",
+   "1945",
+   "NHL",
+   null,
+   "LW"
+  ],
+  [
+   "blincru01",
+   "Calder",
+   "1933",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bodnagu01",
+   "Calder",
+   "1943",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bossymi01",
+   "Calder",
+   "1977",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bossymi01",
+   "Conn Smythe",
+   "1981",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bossymi01",
+   "First Team All-Star",
+   "1980",
+   "NHL",
+   null,
+   "RW"
+  ],
+  [
+   "bossymi01",
+   "First Team All-Star",
+   "1981",
+   "NHL",
+   null,
+   "RW"
+  ],
+  [
+   "bossymi01",
+   "First Team All-Star",
+   "1982",
+   "NHL",
+   null,
+   "RW"
+  ],
+  [
+   "bossymi01",
+   "First Team All-Star",
+   "1983",
+   "NHL",
+   null,
+   "RW"
+  ],
+  [
+   "bossymi01",
+   "First Team All-Star",
+   "1985",
+   "NHL",
+   null,
+   "RW"
+  ],
+  [
+   "bossymi01",
+   "Lady Byng",
+   "1982",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bossymi01",
+   "Lady Byng",
+   "1983",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bossymi01",
+   "Lady Byng",
+   "1985",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bossymi01",
+   "Second Team All-Star",
+   "1977",
+   "NHL",
+   null,
+   "RW"
+  ],
+  [
+   "bossymi01",
+   "Second Team All-Star",
+   "1978",
+   "NHL",
+   null,
+   "RW"
+  ],
+  [
+   "bossymi01",
+   "Second Team All-Star",
+   "1984",
+   "NHL",
+   null,
+   "RW"
+  ],
+  [
+   "bouchbr01",
+   "All-Rookie",
+   "1999",
+   "NHL",
+   null,
+   "G"
+  ],
+  [
+   "bouchbu01",
+   "First Team All-Star",
+   "1944",
+   "NHL",
+   null,
+   "D"
+  ],
+  [
+   "bouchbu01",
+   "First Team All-Star",
+   "1945",
+   "NHL",
+   null,
+   "D"
+  ],
+  [
+   "bouchbu01",
+   "First Team All-Star",
+   "1946",
+   "NHL",
+   null,
+   "D"
+  ],
+  [
+   "bouchbu01",
+   "Second Team All-Star",
+   "1943",
+   "NHL",
+   null,
+   "D"
+  ],
+  [
+   "bouchfr01",
+   "First Team All-Star",
+   "1932",
+   "NHL",
+   null,
+   "C"
+  ],
+  [
+   "bouchfr01",
+   "First Team All-Star",
+   "1933",
+   "NHL",
+   null,
+   "C"
+  ],
+  [
+   "bouchfr01",
+   "First Team All-Star",
+   "1934",
+   "NHL",
+   null,
+   "C"
+  ],
+  [
+   "bouchfr01",
+   "Lady Byng",
+   "1927",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bouchfr01",
+   "Lady Byng",
+   "1928",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bouchfr01",
+   "Lady Byng",
+   "1929",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bouchfr01",
+   "Lady Byng",
+   "1930",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bouchfr01",
+   "Lady Byng",
+   "1932",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bouchfr01",
+   "Lady Byng",
+   "1933",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bouchfr01",
+   "Lady Byng",
+   "1934",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bouchfr01",
+   "Second Team All-Star",
+   "1930",
+   "NHL",
+   null,
+   "C"
+  ],
+  [
+   "bournbo01",
+   "Masterton",
+   "1987",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bourqra01",
+   "Calder",
+   "1979",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bourqra01",
+   "First Team All-Star",
+   "1979",
+   "NHL",
+   null,
+   "D"
+  ],
+  [
+   "bourqra01",
+   "First Team All-Star",
+   "1981",
+   "NHL",
+   null,
+   "D"
+  ],
+  [
+   "bourqra01",
+   "First Team All-Star",
+   "1983",
+   "NHL",
+   null,
+   "D"
+  ],
+  [
+   "bourqra01",
+   "First Team All-Star",
+   "1984",
+   "NHL",
+   null,
+   "D"
+  ],
+  [
+   "bourqra01",
+   "First Team All-Star",
+   "1986",
+   "NHL",
+   null,
+   "D"
+  ],
+  [
+   "bourqra01",
+   "First Team All-Star",
+   "1987",
+   "NHL",
+   null,
+   "D"
+  ],
+  [
+   "bourqra01",
+   "First Team All-Star",
+   "1989",
+   "NHL",
+   null,
+   "D"
+  ],
+  [
+   "bourqra01",
+   "First Team All-Star",
+   "1990",
+   "NHL",
+   null,
+   "D"
+  ],
+  [
+   "bourqra01",
+   "First Team All-Star",
+   "1991",
+   "NHL",
+   null,
+   "D"
+  ],
+  [
+   "bourqra01",
+   "First Team All-Star",
+   "1992",
+   "NHL",
+   null,
+   "D"
+  ],
+  [
+   "bourqra01",
+   "First Team All-Star",
+   "1993",
+   "NHL",
+   null,
+   "D"
+  ],
+  [
+   "bourqra01",
+   "First Team All-Star",
+   "1995",
+   "NHL",
+   null,
+   "D"
+  ],
+  [
+   "bourqra01",
+   "First Team All-Star",
+   "2000",
+   "NHL",
+   null,
+   "D"
+  ],
+  [
+   "bourqra01",
+   "King Clancy",
+   "1991",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bourqra01",
+   "Norris",
+   "1986",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bourqra01",
+   "Norris",
+   "1987",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bourqra01",
+   "Norris",
+   "1989",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bourqra01",
+   "Norris",
+   "1990",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bourqra01",
+   "Norris",
+   "1993",
+   "NHL",
+   null,
+   null
+  ],
+  [
+   "bourqra01",
+   "Second Team All-Star",
+   "1980",
+   "NHL",
+   null,
+   "D"
+  ],
+  [
+   "bourqra01",
+   "Second Team All-Star",
+   "1982",
+   "NHL",
+   null,
+   "D"
+  ],
+  [
+   "bourqra01",
+   "Second Team All-Star",
+   "1985",
+   "NHL",
+   null,
+   "D"
+  ],
+  [
+   "bourqra01",
+   "Second Team All-Star",
+   "1988",
+   "NHL",
+   null,
+   "D"
+  ],
+  [
+   "bourqra01",
+   "Second Team All-Star",
+   "1994",
+   "NHL",
+   null,
+   "D"
+  ],
+  [
+   "bourqra01",
+   "Second Team All-Star",
+   "1998",
+   "NHL",
+   null,
+   "D"
+  ],
+  [
+   "bouwmja01",
+   "All-Rookie",
+   "2002",
+   "NHL",
+   null,
+   "D"
+  ]
+ ],
+ "layouts": {
+  "base": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P1_drop_header": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P2_drop_key": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P6_col_drift": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P5_header_orphan": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 0
+   },
+   {
+    "page": 2,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 3,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 4,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 5,
+    "lo": 102,
+    "hi": 136
+   }
+  ]
+ }
+}

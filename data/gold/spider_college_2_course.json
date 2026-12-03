@@ -1,0 +1,962 @@
+{
+ "doc_id": "spider_college_2_course",
+ "uid": "spider.college_2.course",
+ "split": "train",
+ "db": "college_2",
+ "table": "course",
+ "src": "spider",
+ "cols": [
+  "course_id",
+  "title",
+  "dept_name",
+  "credits"
+ ],
+ "types": [
+  "varchar(8)",
+  "varchar(50)",
+  "varchar(20)",
+  "numeric(2,0)"
+ ],
+ "window": {
+  "start": 26,
+  "n": 136
+ },
+ "rows_per_page": 34,
+ "n_rows": 136,
+ "n_cols": 4,
+ "rows": [
+  [
+   "704",
+   "Marine Mammals",
+   "Geology",
+   "4"
+  ],
+  [
+   "774",
+   "Game Programming",
+   "Cybernetics",
+   "4"
+  ],
+  [
+   "591",
+   "Shakespeare",
+   "Pol. Sci.",
+   "4"
+  ],
+  [
+   "319",
+   "World History",
+   "Finance",
+   "4"
+  ],
+  [
+   "960",
+   "Tort Law",
+   "Civil Eng.",
+   "3"
+  ],
+  [
+   "274",
+   "Corporate Law",
+   "Comp. Sci.",
+   "4"
+  ],
+  [
+   "426",
+   "Video Gaming",
+   "Finance",
+   "3"
+  ],
+  [
+   "852",
+   "World History",
+   "Athletics",
+   "4"
+  ],
+  [
+   "408",
+   "Bankruptcy",
+   "Accounting",
+   "3"
+  ],
+  [
+   "808",
+   "Organic Chemistry",
+   "English",
+   "4"
+  ],
+  [
+   "902",
+   "Existentialism",
+   "Finance",
+   "3"
+  ],
+  [
+   "730",
+   "Quantum Mechanics",
+   "Elec. Eng.",
+   "4"
+  ],
+  [
+   "362",
+   "Embedded Systems",
+   "Finance",
+   "4"
+  ],
+  [
+   "341",
+   "Quantum Mechanics",
+   "Cybernetics",
+   "3"
+  ],
+  [
+   "582",
+   "Marine Mammals",
+   "Cybernetics",
+   "3"
+  ],
+  [
+   "867",
+   "The IBM 360 Architecture",
+   "History",
+   "3"
+  ],
+  [
+   "169",
+   "Marine Mammals",
+   "Elec. Eng.",
+   "3"
+  ],
+  [
+   "680",
+   "Electricity and Magnetism",
+   "Civil Eng.",
+   "3"
+  ],
+  [
+   "227",
+   "Elastic Structures",
+   "Languages",
+   "4"
+  ],
+  [
+   "991",
+   "Transaction Processing",
+   "Psychology",
+   "3"
+  ],
+  [
+   "366",
+   "Computational Biology",
+   "English",
+   "3"
+  ],
+  [
+   "376",
+   "Cost Accounting",
+   "Physics",
+   "4"
+  ],
+  [
+   "489",
+   "Journalism",
+   "Astronomy",
+   "4"
+  ],
+  [
+   "663",
+   "Geology",
+   "Psychology",
+   "3"
+  ],
+  [
+   "461",
+   "Physical Chemistry",
+   "Math",
+   "3"
+  ],
+  [
+   "105",
+   "Image Processing",
+   "Astronomy",
+   "3"
+  ],
+  [
+   "407",
+   "Industrial Organization",
+   "Languages",
+   "4"
+  ],
+  [
+   "254",
+   "Security",
+   "Cybernetics",
+   "3"
+  ],
+  [
+   "998",
+   "Immunology",
+   "Civil Eng.",
+   "4"
+  ],
+  [
+   "457",
+   "Systems Software",
+   "History",
+   "3"
+  ],
+  [
+   "401",
+   "Sanitary Engineering",
+   "Athletics",
+   "4"
+  ],
+  [
+   "127",
+   "Thermodynamics",
+   "Geology",
+   "3"
+  ],
+  [
+   "399",
+   "RPG Programming",
+   "Pol. Sci.",
+   "4"
+  ],
+  [
+   "949",
+   "Japanese",
+   "Comp. Sci.",
+   "3"
+  ],
+  [
+   "496",
+   "Aquatic Chemistry",
+   "Cybernetics",
+   "3"
+  ],
+  [
+   "334",
+   "International Trade",
+   "Athletics",
+   "3"
+  ],
+  [
+   "544",
+   "Differential Geometry",
+   "Statistics",
+   "3"
+  ],
+  [
+   "451",
+   "Database System Concepts",
+   "Pol. Sci.",
+   "4"
+  ],
+  [
+   "190",
+   "Romantic Literature",
+   "Civil Eng.",
+   "3"
+  ],
+  [
+   "630",
+   "Religion",
+   "English",
+   "3"
+  ],
+  [
+   "761",
+   "Existentialism",
+   "Athletics",
+   "3"
+  ],
+  [
+   "804",
+   "Introduction to Burglary",
+   "Cybernetics",
+   "4"
+  ],
+  [
+   "781",
+   "Compiler Design",
+   "Finance",
+   "4"
+  ],
+  [
+   "805",
+   "Composition and Literature",
+   "Statistics",
+   "4"
+  ],
+  [
+   "318",
+   "Geology",
+   "Cybernetics",
+   "3"
+  ],
+  [
+   "353",
+   "Operating Systems",
+   "Psychology",
+   "3"
+  ],
+  [
+   "394",
+   "C  Programming",
+   "Athletics",
+   "3"
+  ],
+  [
+   "137",
+   "Manufacturing",
+   "Finance",
+   "3"
+  ],
+  [
+   "192",
+   "Drama",
+   "Languages",
+   "4"
+  ],
+  [
+   "681",
+   "Medieval Civilization or Lack Thereof",
+   "English",
+   "3"
+  ],
+  [
+   "377",
+   "Differential Geometry",
+   "Astronomy",
+   "4"
+  ],
+  [
+   "959",
+   "Bacteriology",
+   "Physics",
+   "4"
+  ],
+  [
+   "235",
+   "International Trade",
+   "Math",
+   "3"
+  ],
+  [
+   "421",
+   "Aquatic Chemistry",
+   "Athletics",
+   "4"
+  ],
+  [
+   "647",
+   "Service-Oriented Architectures",
+   "Comp. Sci.",
+   "4"
+  ],
+  [
+   "598",
+   "Number Theory",
+   "Accounting",
+   "4"
+  ],
+  [
+   "858",
+   "Sailing",
+   "Math",
+   "4"
+  ],
+  [
+   "487",
+   "Physical Chemistry",
+   "History",
+   "3"
+  ],
+  [
+   "133",
+   "Antidisestablishmentarianism in Modern America",
+   "Biology",
+   "4"
+  ],
+  [
+   "267",
+   "Hydraulics",
+   "Physics",
+   "4"
+  ],
+  [
+   "200",
+   "The Music of the Ramones",
+   "Accounting",
+   "4"
+  ],
+  [
+   "664",
+   "Elastic Structures",
+   "English",
+   "3"
+  ],
+  [
+   "599",
+   "Mechanics",
+   "Psychology",
+   "4"
+  ],
+  [
+   "456",
+   "Hebrew",
+   "Civil Eng.",
+   "3"
+  ],
+  [
+   "558",
+   "Environmental Law",
+   "Psychology",
+   "3"
+  ],
+  [
+   "919",
+   "Computability Theory",
+   "Math",
+   "3"
+  ],
+  [
+   "546",
+   "Creative Writing",
+   "Mech. Eng.",
+   "4"
+  ],
+  [
+   "969",
+   "The Monkeys",
+   "Astronomy",
+   "4"
+  ],
+  [
+   "877",
+   "Composition and Literature",
+   "Biology",
+   "4"
+  ],
+  [
+   "337",
+   "Differential Geometry",
+   "Statistics",
+   "3"
+  ],
+  [
+   "983",
+   "Virology",
+   "Languages",
+   "4"
+  ],
+  [
+   "603",
+   "Care and Feeding of Cats",
+   "Statistics",
+   "3"
+  ],
+  [
+   "747",
+   "International Practicum",
+   "Comp. Sci.",
+   "4"
+  ],
+  [
+   "659",
+   "Geology",
+   "Math",
+   "4"
+  ],
+  [
+   "559",
+   "Martian History",
+   "Biology",
+   "3"
+  ],
+  [
+   "403",
+   "Immunology",
+   "Biology",
+   "3"
+  ],
+  [
+   "436",
+   "Stream Processing",
+   "Physics",
+   "4"
+  ],
+  [
+   "656",
+   "Groups and Rings",
+   "Civil Eng.",
+   "4"
+  ],
+  [
+   "731",
+   "The Music of Donovan",
+   "Physics",
+   "4"
+  ],
+  [
+   "820",
+   "Assembly Language Programming",
+   "Cybernetics",
+   "3"
+  ],
+  [
+   "898",
+   "Petroleum Engineering",
+   "Marketing",
+   "4"
+  ],
+  [
+   "545",
+   "International Practicum",
+   "History",
+   "3"
+  ],
+  [
+   "893",
+   "Systems Software",
+   "Cybernetics",
+   "3"
+  ],
+  [
+   "818",
+   "Environmental Law",
+   "Astronomy",
+   "4"
+  ],
+  [
+   "618",
+   "Thermodynamics",
+   "English",
+   "4"
+  ],
+  [
+   "416",
+   "Data Mining",
+   "Accounting",
+   "3"
+  ],
+  [
+   "716",
+   "Medieval Civilization or Lack Thereof",
+   "Languages",
+   "4"
+  ],
+  [
+   "130",
+   "Differential Geometry",
+   "Physics",
+   "3"
+  ],
+  [
+   "476",
+   "International Communication",
+   "Astronomy",
+   "4"
+  ],
+  [
+   "101",
+   "Diffusion and Phase Transformation",
+   "Mech. Eng.",
+   "3"
+  ],
+  [
+   "123",
+   "Differential Equations",
+   "Mech. Eng.",
+   "3"
+  ],
+  [
+   "209",
+   "International Trade",
+   "Cybernetics",
+   "4"
+  ],
+  [
+   "352",
+   "Compiler Design",
+   "Psychology",
+   "4"
+  ],
+  [
+   "393",
+   "Aerodynamics",
+   "Languages",
+   "3"
+  ],
+  [
+   "795",
+   "Death and Taxes",
+   "Marketing",
+   "3"
+  ],
+  [
+   "577",
+   "The Music of Dave Edmunds",
+   "Elec. Eng.",
+   "3"
+  ],
+  [
+   "584",
+   "Computability Theory",
+   "Comp. Sci.",
+   "3"
+  ],
+  [
+   "864",
+   "Heat Transfer",
+   "Geology",
+   "3"
+  ],
+  [
+   "594",
+   "Cognitive Psychology",
+   "Finance",
+   "3"
+  ],
+  [
+   "802",
+   "African History",
+   "Cybernetics",
+   "3"
+  ],
+  [
+   "692",
+   "Cat Herding",
+   "Athletics",
+   "3"
+  ],
+  [
+   "258",
+   "Colloid and Surface Chemistry",
+   "Math",
+   "3"
+  ],
+  [
+   "748",
+   "Tort Law",
+   "Cybernetics",
+   "4"
+  ],
+  [
+   "770",
+   "European History",
+   "Pol. Sci.",
+   "3"
+  ],
+  [
+   "340",
+   "Corporate Law",
+   "History",
+   "3"
+  ],
+  [
+   "158",
+   "Elastic Structures",
+   "Cybernetics",
+   "3"
+  ],
+  [
+   "276",
+   "Game Design",
+   "Comp. Sci.",
+   "4"
+  ],
+  [
+   "626",
+   "Multimedia Design",
+   "History",
+   "4"
+  ],
+  [
+   "696",
+   "Heat Transfer",
+   "Marketing",
+   "4"
+  ],
+  [
+   "239",
+   "The Music of the Ramones",
+   "Physics",
+   "4"
+  ],
+  [
+   "962",
+   "Animal Behavior",
+   "Psychology",
+   "3"
+  ],
+  [
+   "527",
+   "Graphics",
+   "Finance",
+   "3"
+  ],
+  [
+   "275",
+   "Romantic Literature",
+   "Languages",
+   "3"
+  ],
+  [
+   "549",
+   "Banking and Finance",
+   "Astronomy",
+   "3"
+  ],
+  [
+   "974",
+   "Astronautics",
+   "Accounting",
+   "3"
+  ],
+  [
+   "897",
+   "How to Succeed in Business Without Really Trying",
+   "Languages",
+   "4"
+  ],
+  [
+   "359",
+   "Game Programming",
+   "Comp. Sci.",
+   "4"
+  ],
+  [
+   "345",
+   "Race Car Driving",
+   "Accounting",
+   "4"
+  ],
+  [
+   "371",
+   "Milton",
+   "Finance",
+   "3"
+  ],
+  [
+   "284",
+   "Topology",
+   "Comp. Sci.",
+   "4"
+  ],
+  [
+   "642",
+   "Video Gaming",
+   "Psychology",
+   "3"
+  ],
+  [
+   "769",
+   "Logic",
+   "Elec. Eng.",
+   "4"
+  ],
+  [
+   "947",
+   "Real-Time Database Systems",
+   "Accounting",
+   "3"
+  ],
+  [
+   "265",
+   "Thermal Physics",
+   "Cybernetics",
+   "4"
+  ],
+  [
+   "927",
+   "Differential Geometry",
+   "Cybernetics",
+   "4"
+  ],
+  [
+   "694",
+   "Optics",
+   "Math",
+   "3"
+  ],
+  [
+   "580",
+   "The Music of Dave Edmunds",
+   "Physics",
+   "4"
+  ],
+  [
+   "324",
+   "Ponzi Schemes",
+   "Civil Eng.",
+   "3"
+  ],
+  [
+   "349",
+   "Networking",
+   "Finance",
+   "4"
+  ],
+  [
+   "392",
+   "Recursive Function Theory",
+   "Astronomy",
+   "4"
+  ],
+  [
+   "735",
+   "Greek Tragedy",
+   "Geology",
+   "3"
+  ],
+  [
+   "702",
+   "Arabic",
+   "Biology",
+   "3"
+  ],
+  [
+   "458",
+   "The Renaissance",
+   "Civil Eng.",
+   "4"
+  ],
+  [
+   "348",
+   "Compiler Design",
+   "Elec. Eng.",
+   "3"
+  ],
+  [
+   "500",
+   "Networking",
+   "Astronomy",
+   "3"
+  ],
+  [
+   "494",
+   "Automobile Mechanics",
+   "Pol. Sci.",
+   "4"
+  ]
+ ],
+ "layouts": {
+  "base": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P1_drop_header": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P2_drop_key": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P6_col_drift": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P5_header_orphan": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 0
+   },
+   {
+    "page": 2,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 3,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 4,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 5,
+    "lo": 102,
+    "hi": 136
+   }
+  ]
+ }
+}

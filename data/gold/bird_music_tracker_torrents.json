@@ -1,0 +1,1238 @@
+{
+ "doc_id": "bird_music_tracker_torrents",
+ "uid": "bird.music_tracker.torrents",
+ "split": "test",
+ "db": "music_tracker",
+ "table": "torrents",
+ "src": "bird",
+ "cols": [
+  "groupName",
+  "totalSnatched",
+  "artist",
+  "groupYear",
+  "releaseType",
+  "groupId"
+ ],
+ "types": [
+  "TEXT",
+  "INTEGER",
+  "TEXT",
+  "INTEGER",
+  "TEXT",
+  "INTEGER"
+ ],
+ "window": {
+  "start": 112,
+  "n": 136
+ },
+ "rows_per_page": 34,
+ "n_rows": 136,
+ "n_cols": 6,
+ "rows": [
+  [
+   "escape",
+   "1062",
+   "whodini",
+   "1984",
+   "album",
+   "92395"
+  ],
+  [
+   "run-d.m.c.",
+   "4304",
+   "run-d.m.c.",
+   "1984",
+   "album",
+   "12764"
+  ],
+  [
+   "jam on it",
+   "164",
+   "newcleus",
+   "1984",
+   "single",
+   "216211"
+  ],
+  [
+   "ego trip",
+   "153",
+   "kurtis blow",
+   "1984",
+   "album",
+   "327226"
+  ],
+  [
+   "scratchin&#39;",
+   "65",
+   "malcolm mclaren",
+   "1984",
+   "single",
+   "327240"
+  ],
+  [
+   "break dance party",
+   "206",
+   "break machine",
+   "1984",
+   "album",
+   "335687"
+  ],
+  [
+   "we come to rock",
+   "141",
+   "imperial brothers",
+   "1984",
+   "single",
+   "356810"
+  ],
+  [
+   "automan / where&#39;s the beat",
+   "69",
+   "newcleus",
+   "1984",
+   "ep",
+   "356999"
+  ],
+  [
+   "fat boys",
+   "577",
+   "fat boys",
+   "1984",
+   "album",
+   "11957"
+  ],
+  [
+   "beat street",
+   "367",
+   "various artists",
+   "1984",
+   "soundtrack",
+   "385134"
+  ],
+  [
+   "here comes that beat!",
+   "121",
+   "pumpkin & the profile all-stars",
+   "1984",
+   "single",
+   "389017"
+  ],
+  [
+   "we&#39;re rocking the planet",
+   "106",
+   "hashim",
+   "1984",
+   "single",
+   "392179"
+  ],
+  [
+   "request line / the roof is on fire (12 inch)",
+   "163",
+   "rock master scott & the dynamic three",
+   "1984",
+   "single",
+   "413906"
+  ],
+  [
+   "friends / five minutes of funk",
+   "99",
+   "whodini",
+   "1984",
+   "single",
+   "443015"
+  ],
+  [
+   "breakin&#39; original motion picture soundtrack ",
+   "296",
+   "various artists",
+   "1984",
+   "soundtrack",
+   "449185"
+  ],
+  [
+   "on the nile",
+   "773",
+   "the egyptian lover",
+   "1984",
+   "album",
+   "329465"
+  ],
+  [
+   "rappin&#39; duke 12&quot;",
+   "102",
+   "rappin' duke",
+   "1984",
+   "single",
+   "509650"
+  ],
+  [
+   "freaks come out at night",
+   "37",
+   "whodini",
+   "1984",
+   "single",
+   "556972"
+  ],
+  [
+   "d&egrave;gout",
+   "59",
+   "the master scratch band",
+   "1984",
+   "ep",
+   "570846"
+  ],
+  [
+   "jam on revenge",
+   "428",
+   "newcleus",
+   "1984",
+   "album",
+   "371742"
+  ],
+  [
+   "breakin&#39; 2 electric boogaloo",
+   "164",
+   "various artists",
+   "1984",
+   "soundtrack",
+   "38856"
+  ],
+  [
+   "mr. t&#39;s commandment",
+   "69",
+   "mr. t",
+   "1984",
+   "single",
+   "627233"
+  ],
+  [
+   "fresh",
+   "20",
+   "tyrone brunson",
+   "1984",
+   "album",
+   "647943"
+  ],
+  [
+   "world destruction",
+   "229",
+   "time zone",
+   "1984",
+   "single",
+   "649302"
+  ],
+  [
+   "ready for battle",
+   "248",
+   "the rock steady crew",
+   "1984",
+   "album",
+   "262317"
+  ],
+  [
+   "jack it up",
+   "42",
+   "captain jack",
+   "1984",
+   "single",
+   "797105"
+  ],
+  [
+   "egypt, egypt",
+   "139",
+   "the egyptian lover",
+   "1984",
+   "single",
+   "855163"
+  ],
+  [
+   "the dmx will rock",
+   "42",
+   "davy dmx",
+   "1984",
+   "ep",
+   "71801631"
+  ],
+  [
+   "unity",
+   "127",
+   "afrika bambaataa & james brown",
+   "1984",
+   "ep",
+   "71888403"
+  ],
+  [
+   "starchild",
+   "90",
+   "teena marie",
+   "1984",
+   "album",
+   "71948543"
+  ],
+  [
+   "can&#39;t afford",
+   "79",
+   "52nd street",
+   "1984",
+   "single",
+   "72047753"
+  ],
+  [
+   "hey d.j.",
+   "60",
+   "world's famous supreme team",
+   "1984",
+   "single",
+   "72085105"
+  ],
+  [
+   "greatest messages",
+   "55",
+   "grandmaster flash & the furious five",
+   "1984",
+   "anthology",
+   "72087427"
+  ],
+  [
+   "electro 3",
+   "33",
+   "herbie laidley & mastermind",
+   "1984",
+   "dj mix",
+   "72091184"
+  ],
+  [
+   "dial-a-freak  / yes, yes, yes",
+   "53",
+   "uncle jamm's army",
+   "1984",
+   "single",
+   "72098495"
+  ],
+  [
+   "what people do for money",
+   "75",
+   "divine sounds",
+   "1984",
+   "single",
+   "72106486"
+  ],
+  [
+   "can you feel it",
+   "24",
+   "fat boys",
+   "1984",
+   "single",
+   "483659"
+  ],
+  [
+   "breakdance fever",
+   "23",
+   "various artists",
+   "1984",
+   "compilation",
+   "72153042"
+  ],
+  [
+   "frantic situation",
+   "38",
+   "afrika bambaataa & soulsonic force",
+   "1984",
+   "single",
+   "72209337"
+  ],
+  [
+   "surgery",
+   "33",
+   "world class wreckin' cru",
+   "1984",
+   "single",
+   "72209760"
+  ],
+  [
+   "hip hop the original and the best",
+   "45",
+   "various artists",
+   "1984",
+   "compilation",
+   "72280689"
+  ],
+  [
+   "essential electro - the business",
+   "434",
+   "various artists",
+   "1984",
+   "compilation",
+   "72282619"
+  ],
+  [
+   "step off",
+   "26",
+   "the furious five",
+   "1984",
+   "single",
+   "72402968"
+  ],
+  [
+   "electro 6",
+   "24",
+   "herbie laidley & mastermind",
+   "1984",
+   "dj mix",
+   "72572759"
+  ],
+  [
+   "electro 5",
+   "5",
+   "dj maurice & dj noel",
+   "1984",
+   "dj mix",
+   "72586002"
+  ],
+  [
+   "808 beats (eight hundred and eight beats)",
+   "47",
+   "the unknown dj",
+   "1984",
+   "single",
+   "341735"
+  ],
+  [
+   "jesse",
+   "14",
+   "grandmaster melle mel",
+   "1984",
+   "single",
+   "72613106"
+  ],
+  [
+   "electric breakdance",
+   "48",
+   "various artists",
+   "1984",
+   "compilation",
+   "72630909"
+  ],
+  [
+   "reckless / tebitan jam",
+   "28",
+   "various artists",
+   "1984",
+   "ep",
+   "72832912"
+  ],
+  [
+   "i need a beat",
+   "33",
+   "ll cool j",
+   "1984",
+   "single",
+   "72661846"
+  ],
+  [
+   "street sounds uk electro",
+   "38",
+   "various artists",
+   "1984",
+   "compilation",
+   "72761357"
+  ],
+  [
+   "street symphony",
+   "11",
+   "rich cason and the galactic orchestra",
+   "1984",
+   "single",
+   "72778786"
+  ],
+  [
+   "she&#39;s fresh",
+   "12",
+   "the rock steady crew",
+   "1984",
+   "single",
+   "72782844"
+  ],
+  [
+   "uprock",
+   "12",
+   "the rock steady crew",
+   "1984",
+   "single",
+   "72784480"
+  ],
+  [
+   "breakdance",
+   "10",
+   "various artists",
+   "1984",
+   "compilation",
+   "72863262"
+  ],
+  [
+   "doriella du fontaine",
+   "33",
+   "jimi hendrix & lightnin' rod",
+   "1984",
+   "single",
+   "72914092"
+  ],
+  [
+   "siberian nights",
+   "19",
+   "twilight 22",
+   "1984",
+   "single",
+   "72914751"
+  ],
+  [
+   "grandmaster melle mel &amp; the furious five",
+   "22",
+   "grandmaster melle mel & the furious five",
+   "1984",
+   "album",
+   "72918669"
+  ],
+  [
+   "keep on tryin&#39;",
+   "40",
+   "sizzle",
+   "1984",
+   "ep",
+   "72974201"
+  ],
+  [
+   "b boys breakdance",
+   "11",
+   "high fidelity three",
+   "1984",
+   "single",
+   "72987114"
+  ],
+  [
+   "our vision of a man",
+   "11",
+   "the playgirls",
+   "1984",
+   "ep",
+   "73011006"
+  ],
+  [
+   "livin&#39; in the fast lane",
+   "40",
+   "sugarhill gang",
+   "1984",
+   "album",
+   "73039578"
+  ],
+  [
+   "breakloose (breakdancin&#39;)",
+   "8",
+   "the younger generation",
+   "1984",
+   "single",
+   "73066488"
+  ],
+  [
+   "streetsounds electro 3",
+   "3",
+   "various artists",
+   "1984",
+   "compilation",
+   "73083225"
+  ],
+  [
+   "streetsounds electro 4",
+   "2",
+   "various artists",
+   "1984",
+   "compilation",
+   "73083227"
+  ],
+  [
+   "paname city rappin&#39;",
+   "17",
+   "dee nasty",
+   "1984",
+   "ep",
+   "72878073"
+  ],
+  [
+   "cold cash $ money",
+   "5",
+   "eddie \"d\"",
+   "1984",
+   "single",
+   "73092057"
+  ],
+  [
+   "breakdown new york style",
+   "23",
+   "rusty p \"the toe jammer\" & sure shot 3",
+   "1984",
+   "single",
+   "73105772"
+  ],
+  [
+   "rap 1",
+   "4",
+   "various artists",
+   "1984",
+   "compilation",
+   "73109790"
+  ],
+  [
+   "5 minutes",
+   "10",
+   "bonzo goes to washington",
+   "1984",
+   "single",
+   "73113745"
+  ],
+  [
+   "twilight 22",
+   "32",
+   "twilight 22",
+   "1984",
+   "album",
+   "73116846"
+  ],
+  [
+   "cosmic blast",
+   "21",
+   "captain rock",
+   "1984",
+   "single",
+   "73119508"
+  ],
+  [
+   "dynamic (total control)",
+   "21",
+   "dynamic breakers",
+   "1984",
+   "single",
+   "73119514"
+  ],
+  [
+   "capt. rock to the future shock",
+   "22",
+   "captain rock",
+   "1984",
+   "single",
+   "73119525"
+  ],
+  [
+   "reckless / tibetan jam",
+   "19",
+   "ice-t, the glove & dave storr",
+   "1984",
+   "single",
+   "73222453"
+  ],
+  [
+   "einstein",
+   "8",
+   "the beat box boys",
+   "1984",
+   "ep",
+   "73222856"
+  ],
+  [
+   "raiders of the lost groove",
+   "9",
+   "the empyre",
+   "1984",
+   "single",
+   "73301619"
+  ],
+  [
+   "don&#39;t let &#39;em drop the bomb",
+   "7",
+   "kold krew",
+   "1984",
+   "single",
+   "73301627"
+  ],
+  [
+   "beef box",
+   "8",
+   "m.c. cheif",
+   "1984",
+   "single",
+   "73301639"
+  ],
+  [
+   "boogie down (bronx)",
+   "8",
+   "man parrish",
+   "1984",
+   "single",
+   "73307320"
+  ],
+  [
+   "radio",
+   "3313",
+   "ll cool j",
+   "1985",
+   "album",
+   "13337"
+  ],
+  [
+   "needle to the groove",
+   "88",
+   "mantronix",
+   "1985",
+   "single",
+   "37468"
+  ],
+  [
+   "bassline",
+   "86",
+   "mantronix",
+   "1985",
+   "single",
+   "28899"
+  ],
+  [
+   "fresh is the word",
+   "71",
+   "mantronix",
+   "1985",
+   "single",
+   "35236"
+  ],
+  [
+   "the album",
+   "1194",
+   "mantronix",
+   "1985",
+   "album",
+   "145737"
+  ],
+  [
+   "alice, i want you just for me!",
+   "39",
+   "full force",
+   "1985",
+   "single",
+   "108080"
+  ],
+  [
+   "space is the place",
+   "514",
+   "newcleus",
+   "1985",
+   "album",
+   "167823"
+  ],
+  [
+   "rock hard",
+   "425",
+   "beastie boys",
+   "1985",
+   "ep",
+   "685496"
+  ],
+  [
+   "the fat boys are back",
+   "334",
+   "fat boys",
+   "1985",
+   "album",
+   "8367"
+  ],
+  [
+   "lessons 1 - 3",
+   "206",
+   "double dee & steinski",
+   "1985",
+   "ep",
+   "751714"
+  ],
+  [
+   "the roof is on fire (12&quot;)",
+   "59",
+   "rock master scott & the dynamic three",
+   "1985",
+   "single",
+   "393054"
+  ],
+  [
+   "beware (the funk is everywhere)",
+   "590",
+   "afrika bambaataa",
+   "1985",
+   "album",
+   "425571"
+  ],
+  [
+   "it&#39;s automatic / don&#39;t stop the rock",
+   "169",
+   "freestyle",
+   "1985",
+   "single",
+   "427047"
+  ],
+  [
+   "they said it couldn&#39;t be done",
+   "386",
+   "grandmaster flash",
+   "1985",
+   "album",
+   "372957"
+  ],
+  [
+   "dedication",
+   "40",
+   "the fearless four",
+   "1985",
+   "single",
+   "491666"
+  ],
+  [
+   "u.t.f.o.",
+   "161",
+   "u.t.f.o.",
+   "1985",
+   "album",
+   "494798"
+  ],
+  [
+   "america",
+   "85",
+   "kurtis blow",
+   "1985",
+   "album",
+   "517170"
+  ],
+  [
+   "how could it be",
+   "383",
+   "eddie murphy",
+   "1985",
+   "album",
+   "615665"
+  ],
+  [
+   "rock the bells",
+   "76",
+   "ll cool j",
+   "1985",
+   "single",
+   "625692"
+  ],
+  [
+   "psk (what does it mean)",
+   "55",
+   "schoolly d",
+   "1985",
+   "single",
+   "628424"
+  ],
+  [
+   "king of rock",
+   "942",
+   "run-d.m.c.",
+   "1985",
+   "album",
+   "76188"
+  ],
+  [
+   "the show",
+   "526",
+   "various artists",
+   "1985",
+   "single",
+   "854673"
+  ],
+  [
+   "the dream team is in the house!",
+   "49",
+   "l.a. dream team",
+   "1985",
+   "single",
+   "844819"
+  ],
+  [
+   "juice",
+   "108",
+   "world class wreckin' cru",
+   "1985",
+   "single",
+   "843621"
+  ],
+  [
+   "b boys style",
+   "30",
+   "lil' jazzy jay & cool supreme",
+   "1985",
+   "single",
+   "71801856"
+  ],
+  [
+   "world class",
+   "225",
+   "world class wreckin' cru",
+   "1985",
+   "album",
+   "167764"
+  ],
+  [
+   "round 1",
+   "22",
+   "roxanne shanté & sparky d",
+   "1985",
+   "unknown",
+   "71928717"
+  ],
+  [
+   "queen of rox (shant&eacute; rox on)",
+   "21",
+   "roxanne shanté",
+   "1985",
+   "single",
+   "71928726"
+  ],
+  [
+   "confusion",
+   "49",
+   "aleem & leroy burgess",
+   "1985",
+   "single",
+   "71962529"
+  ],
+  [
+   "terminator",
+   "83",
+   "kid frost",
+   "1985",
+   "single",
+   "72083423"
+  ],
+  [
+   "naughty boy / whats your sign",
+   "32",
+   "uncle jamm's army",
+   "1985",
+   "ep",
+   "72098533"
+  ],
+  [
+   "city life",
+   "33",
+   "the boogie boys",
+   "1985",
+   "album",
+   "72181945"
+  ],
+  [
+   "rapp will never die",
+   "23",
+   "mc shy d",
+   "1985",
+   "single",
+   "72412699"
+  ],
+  [
+   "krush groove",
+   "102",
+   "various artists",
+   "1985",
+   "soundtrack",
+   "72418099"
+  ],
+  [
+   "let&#39;s jam",
+   "70",
+   "the unknown dj",
+   "1985",
+   "single",
+   "72441873"
+  ],
+  [
+   "full force",
+   "59",
+   "full force",
+   "1985",
+   "album",
+   "72449601"
+  ],
+  [
+   "do you wanna get away",
+   "17",
+   "shannon",
+   "1985",
+   "single",
+   "72475010"
+  ],
+  [
+   "85 live",
+   "36",
+   "dr. dre",
+   "1985",
+   "dj mix",
+   "72509162"
+  ],
+  [
+   "schoolly d",
+   "311",
+   "schoolly d",
+   "1985",
+   "album",
+   "586264"
+  ],
+  [
+   "big mouth",
+   "9",
+   "whodini",
+   "1985",
+   "single",
+   "72533546"
+  ],
+  [
+   "we got to dance",
+   "12",
+   "super doeths",
+   "1985",
+   "album",
+   "72543231"
+  ],
+  [
+   "electro 10",
+   "21",
+   "herbie laidley & mastermind",
+   "1985",
+   "dj mix",
+   "72560910"
+  ],
+  [
+   "electro 9",
+   "13",
+   "herbie laidley & mastermind",
+   "1985",
+   "dj mix",
+   "72567619"
+  ],
+  [
+   "electro 8",
+   "18",
+   "herbie laidley & mastermind",
+   "1985",
+   "dj mix",
+   "72571902"
+  ],
+  [
+   "electro 7",
+   "19",
+   "herbie laidley & mastermind",
+   "1985",
+   "dj mix",
+   "72572187"
+  ],
+  [
+   "funk it up &#39;85",
+   "20",
+   "the sequence",
+   "1985",
+   "single",
+   "72595004"
+  ],
+  [
+   "axel f / like eddie did",
+   "10",
+   "club's rappers & det reirruc",
+   "1985",
+   "ep",
+   "72613095"
+  ],
+  [
+   "super bowl shuffle",
+   "42",
+   "the chicago bears shufflin' crew",
+   "1985",
+   "single",
+   "72661478"
+  ],
+  [
+   "drum machine",
+   "19",
+   "mca & burzootie",
+   "1985",
+   "single",
+   "72663942"
+  ],
+  [
+   "tommy boy greatest beats",
+   "39",
+   "various artists",
+   "1985",
+   "compilation",
+   "72666824"
+  ],
+  [
+   "she&#39;s on it",
+   "67",
+   "beastie boys",
+   "1985",
+   "single",
+   "72672507"
+  ],
+  [
+   "girls love the way he spins",
+   "7",
+   "grandmaster flash",
+   "1985",
+   "ep",
+   "72685883"
+  ],
+  [
+   "boogie down",
+   "32",
+   "man parrish",
+   "1985",
+   "album",
+   "72694751"
+  ],
+  [
+   "don&#39;t stop the rock",
+   "26",
+   "freestyle",
+   "1985",
+   "single",
+   "72746561"
+  ],
+  [
+   "she&#39;s a party girl",
+   "10",
+   "terrance tee",
+   "1985",
+   "single",
+   "72877599"
+  ],
+  [
+   "sun city",
+   "2",
+   "artists united against apartheid",
+   "1985",
+   "single",
+   "72993877"
+  ]
+ ],
+ "layouts": {
+  "base": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P1_drop_header": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P2_drop_key": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P6_col_drift": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P5_header_orphan": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 0
+   },
+   {
+    "page": 2,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 3,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 4,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 5,
+    "lo": 102,
+    "hi": 136
+   }
+  ]
+ }
+}

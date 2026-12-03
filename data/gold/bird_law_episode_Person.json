@@ -1,0 +1,1520 @@
+{
+ "doc_id": "bird_law_episode_Person",
+ "uid": "bird.law_episode.Person",
+ "split": "test",
+ "db": "law_episode",
+ "table": "Person",
+ "src": "bird",
+ "cols": [
+  "person_id",
+  "name",
+  "birthdate",
+  "birth_name",
+  "birth_place",
+  "birth_region",
+  "birth_country",
+  "height_meters",
+  "nickname"
+ ],
+ "types": [
+  "TEXT",
+  "TEXT",
+  "DATE",
+  "TEXT",
+  "TEXT",
+  "TEXT",
+  "TEXT",
+  "REAL",
+  "TEXT"
+ ],
+ "window": {
+  "start": 1,
+  "n": 124
+ },
+ "rows_per_page": 31,
+ "n_rows": 124,
+ "n_cols": 9,
+ "rows": [
+  [
+   "nm0049569",
+   "Rene Balcer",
+   "1954-02-09",
+   "Rene Chenevert Balcer",
+   "Montreal",
+   "Quebec",
+   "Canada",
+   null,
+   null
+  ],
+  [
+   "nm0288886",
+   "Billy Fox",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0538744",
+   "Constantine Makris",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "Gus"
+  ],
+  [
+   "nm0578294",
+   "Thomas Meloeny",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0629779",
+   "Bill Nicholson",
+   null,
+   "William M. Nicholson",
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0657970",
+   "Robert Palm",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0671992",
+   "Matthew Penn",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0686853",
+   "David Platt",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0792309",
+   "Edwin Sherin",
+   "1930-01-15",
+   null,
+   "Harrisburg",
+   "Pennsylvania",
+   "USA",
+   "1.88",
+   "Ed"
+  ],
+  [
+   "nm0902683",
+   "Jennifer von Mayrhauser",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0937725",
+   "Dick Wolf",
+   "1946-12-20",
+   "Richard A. Wolf",
+   "New York City",
+   "New York",
+   "USA",
+   "1.93",
+   null
+  ],
+  [
+   "nm2003781",
+   "Sally Stewart",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm2008303",
+   "Thaddeus Daniels",
+   "1970-04-01",
+   null,
+   "Wilmington",
+   "North Carolina",
+   "USA",
+   "1.8",
+   null
+  ],
+  [
+   "nm2022870",
+   "Alexander Robert Scott",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm2049092",
+   "Jeannine Comeau",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "1.75",
+   null
+  ],
+  [
+   "nm2074602",
+   "Theresa McCarthy",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm2082032",
+   "Jessica Molaskey",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm2116086",
+   "Nancy Johnston",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm2143220",
+   "Harry Bouvy",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm2168538",
+   "Michael Early",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm2190130",
+   "Anthony Azzara",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm2194305",
+   "Gina Ferrall",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm2215590",
+   "Anna Damergis",
+   "1971-02-07",
+   null,
+   "White Plains",
+   "New York",
+   "USA",
+   "1.63",
+   null
+  ],
+  [
+   "nm2233062",
+   "Steve Coats",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm2240611",
+   "Nicholas Albanese",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm2304806",
+   "Chris Lutkin",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm2351714",
+   "Sondra Gorney",
+   "2018-01-19",
+   "Sondra Karyl Kattlove",
+   "Le Compte",
+   "Louisiana",
+   "USA",
+   null,
+   null
+  ],
+  [
+   "nm2356266",
+   "Mark Elliot Wilson",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm2464927",
+   "Christopher Patrick Mullen",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm2620698",
+   "Michael Fisher",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm2650434",
+   "Donna Villella",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm2734886",
+   "Peggity Price",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm2762936",
+   "Lannyl Stephens",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm2895442",
+   "Valerie Leonard",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm2978591",
+   "Gwendolyn Lewis",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm2979186",
+   "Haffe Acosta",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm3025343",
+   "Stephen Paul Johnson",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm3048532",
+   "Bruno Panacciulli",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm3093316",
+   "Robert Carpenter",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm3102834",
+   "T.J. Horan",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm3124435",
+   "Jeremy Holm",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "1.85",
+   null
+  ],
+  [
+   "nm3164586",
+   "Matt Lamb",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm3174444",
+   "Margarita Espinosa",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm3470281",
+   "Ariane Von Kamp",
+   null,
+   "Ariane Rose Kamp",
+   null,
+   null,
+   null,
+   null,
+   "Dagmar"
+  ],
+  [
+   "nm3470578",
+   "Dwandra Nickole",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm3781927",
+   "Joseph Blair",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm3834080",
+   "Steve Mones",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm4097911",
+   "Jay Raphael",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm4103116",
+   "Paul Manilla",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm4223963",
+   "Keely Eastley",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm4231495",
+   "Chad Carstarphen",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm4333559",
+   "Joyce Curtis",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm4371248",
+   "Leslie Lachlan",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm4375252",
+   "Margot Ebling",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm4376108",
+   "Betty Borczon",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm4380938",
+   "Jason Kuschner",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm4385668",
+   "Desmond Curran",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm4392557",
+   "Brandon Nero",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm4396178",
+   "Mari-Esther Magaloni",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm4396405",
+   "Mary Denson",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm4396542",
+   "Anamaria Correa",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm4399152",
+   "John Rich",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm4399711",
+   "Steve Rosenberg",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm4400255",
+   "Dustin Evans",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm4668772",
+   "Kevin Elden",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm4855105",
+   "Michael Hobbs",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm5015340",
+   "Gerard Cordero",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm5272137",
+   "Kevin Brodley",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm5492923",
+   "Ray Fitzgerald",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm5524833",
+   "Kevin Ash",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm5632505",
+   "TaMarah Philpot",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm5883939",
+   "Mark Alan Gordon",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm5883940",
+   "Melissa Didio",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm6122980",
+   "Stephanie Madden",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm6214567",
+   "Nora Elcar-Verdon",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm6561258",
+   "Joyce Gordon",
+   "2029-03-25",
+   null,
+   "Des Moines",
+   "Iowa",
+   "USA",
+   null,
+   null
+  ],
+  [
+   "nm6823992",
+   "Richard K. Lubin",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm6880461",
+   "Lee Cobb",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm7107485",
+   "Judtih Hooper",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm7626023",
+   "Don Welty",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm8594548",
+   "Gregory Reid",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm8609317",
+   "Josie Chavez",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm8609318",
+   "Jennifer Sternberg",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm8609319",
+   "Joe Mulligan",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm8639197",
+   "Philip M. Cowan",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0677747",
+   "Sal Petraccione",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0682495",
+   "Wendell Pierce",
+   "1963-12-08",
+   null,
+   "New Orleans",
+   "Louisiana",
+   "USA",
+   "1.73",
+   null
+  ],
+  [
+   "nm0682922",
+   "Angela Pietropinto",
+   null,
+   null,
+   "Manhattan",
+   "New York",
+   "USA",
+   null,
+   null
+  ],
+  [
+   "nm0683978",
+   "Larry Pine",
+   "1945-03-03",
+   null,
+   "Tucson",
+   "Arizona",
+   "USA",
+   null,
+   null
+  ],
+  [
+   "nm0685472",
+   "Joe Piscopo",
+   "1951-06-17",
+   "Joseph Charles John Piscopo",
+   "Passaic",
+   "New Jersey",
+   "USA",
+   "1.83",
+   null
+  ],
+  [
+   "nm0685585",
+   "Charles Pistone",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0685588",
+   "Kimberley Pistone",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0686165",
+   "Carlos Pizarro",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "1.73",
+   null
+  ],
+  [
+   "nm0686761",
+   "Mike Platarote Jr.",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0695087",
+   "William Prael",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0696277",
+   "Brenda Pressley",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0696463",
+   "Michael Preston",
+   "1938-05-14",
+   null,
+   "Hackney",
+   "London",
+   "England",
+   "1.83",
+   "Mike Preston"
+  ],
+  [
+   "nm0696879",
+   "Dylan Price",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0697377",
+   "Joseph Priestly",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0698103",
+   "Kent Pritchett",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0700653",
+   "Angela Pupello",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0702715",
+   "Karyn Quackenbush",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0703888",
+   "John Quinn",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0705945",
+   "Lydia Radziul",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0706554",
+   "Joseph Ragno",
+   "1936-03-11",
+   null,
+   "Brooklyn",
+   "New York",
+   "USA",
+   "1.65",
+   null
+  ],
+  [
+   "nm0707238",
+   "Frank Raiter",
+   "1932-01-17",
+   null,
+   null,
+   null,
+   "USA",
+   "1.92",
+   null
+  ],
+  [
+   "nm0708744",
+   "Peter Ramos",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0709738",
+   "Steven Randazzo",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0709824",
+   "Mary Randle",
+   "1972-04-08",
+   null,
+   "Chicago",
+   "Illinois",
+   "USA",
+   null,
+   null
+  ],
+  [
+   "nm0710787",
+   "I.C. Rapoport",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0712603",
+   "Donnell Rawlings",
+   null,
+   "Donnell M. Rawlings",
+   null,
+   null,
+   null,
+   "1.73",
+   null
+  ],
+  [
+   "nm0714634",
+   "Marisa Redanty",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0715327",
+   "Bobby Reed",
+   "1956-09-26",
+   "Robert Charles Reed",
+   "New York City",
+   "New York",
+   "USA",
+   "1.73",
+   "Bobby Reed"
+  ],
+  [
+   "nm0715768",
+   "Ana Reeder",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0716134",
+   "Thomas Hudson Reeve",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0716350",
+   "John Refoua",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0716458",
+   "Patricia Regan",
+   null,
+   "Patricia Schenkel",
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0717714",
+   "Luke Reilly",
+   "1949-04-03",
+   null,
+   "New York City",
+   "New York",
+   "USA",
+   null,
+   null
+  ],
+  [
+   "nm0719546",
+   "Peter Reniers",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0720306",
+   "Amy Resnick",
+   "1960-07-14",
+   "Amy Melissa Resnick",
+   null,
+   "California",
+   "USA",
+   null,
+   null
+  ],
+  [
+   "nm0725731",
+   "Jacinto Taras Riddick",
+   "1965-08-13",
+   null,
+   "Norfolk",
+   "Virginia",
+   "USA",
+   "1.83",
+   null
+  ],
+  [
+   "nm0726940",
+   "William Riker",
+   "2023-06-08",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0728643",
+   "Gene Ritchings",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "nm0731359",
+   "Lisa Roberts Gillan",
+   null,
+   "Lisa Roberts",
+   "Decatur",
+   "Georgia",
+   "USA",
+   null,
+   null
+  ]
+ ],
+ "layouts": {
+  "base": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 31
+   },
+   {
+    "page": 2,
+    "lo": 31,
+    "hi": 62
+   },
+   {
+    "page": 3,
+    "lo": 62,
+    "hi": 93
+   },
+   {
+    "page": 4,
+    "lo": 93,
+    "hi": 124
+   }
+  ],
+  "P1_drop_header": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 31
+   },
+   {
+    "page": 2,
+    "lo": 31,
+    "hi": 62
+   },
+   {
+    "page": 3,
+    "lo": 62,
+    "hi": 93
+   },
+   {
+    "page": 4,
+    "lo": 93,
+    "hi": 124
+   }
+  ],
+  "P2_drop_key": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 31
+   },
+   {
+    "page": 2,
+    "lo": 31,
+    "hi": 62
+   },
+   {
+    "page": 3,
+    "lo": 62,
+    "hi": 93
+   },
+   {
+    "page": 4,
+    "lo": 93,
+    "hi": 124
+   }
+  ],
+  "P6_col_drift": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 31
+   },
+   {
+    "page": 2,
+    "lo": 31,
+    "hi": 62
+   },
+   {
+    "page": 3,
+    "lo": 62,
+    "hi": 93
+   },
+   {
+    "page": 4,
+    "lo": 93,
+    "hi": 124
+   }
+  ],
+  "P5_header_orphan": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 0
+   },
+   {
+    "page": 2,
+    "lo": 0,
+    "hi": 31
+   },
+   {
+    "page": 3,
+    "lo": 31,
+    "hi": 62
+   },
+   {
+    "page": 4,
+    "lo": 62,
+    "hi": 93
+   },
+   {
+    "page": 5,
+    "lo": 93,
+    "hi": 124
+   }
+  ]
+ }
+}

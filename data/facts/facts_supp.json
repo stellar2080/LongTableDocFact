@@ -1,0 +1,3560 @@
+{
+ "meta": {
+  "generator": "utils/gen_facts_v6_supp.py",
+  "seed": 13,
+  "per_doc": 11,
+  "n_facts": 114,
+  "mix": {
+   "aggregation": 84,
+   "comparison": 18,
+   "rank": 12
+  },
+  "note": "只补 v5 题库未覆盖的 v6 表；题型构造函数与 v5 同源（generate_facts_sql/_aggregation,_comparison + generate_facts_v2/_rank）；evidence 按 v6 base 分页实测；未生成负样本与 blind baseline。"
+ },
+ "facts": [
+  {
+   "fact_id": "supp_bird_books_address_f000",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many address records have country_id = 221?",
+   "answer": "3",
+   "fact": "The number of address records with country_id = 221 is 3.",
+   "sql": "SELECT COUNT(*) FROM \"address\" WHERE \"country_id\" = '221'",
+   "check": {
+    "kind": "count",
+    "gcol": "country_id",
+    "gval": "221"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    3,
+    4
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.books.address",
+    "canon": "bird.books.address",
+    "spec": 1,
+    "col": "country_id"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_books_address_f001",
+   "split": "train",
+   "reasoning_type": "comparison",
+   "shape": "filtered",
+   "question": "Which country_id, 217 or 194, has the larger total street_number in address?",
+   "answer": "194",
+   "fact": "194 has the larger total street_number in address.",
+   "sql": "SELECT \"country_id\", SUM(\"street_number\") FROM \"address\" GROUP BY \"country_id\"",
+   "check": {
+    "kind": "comparison",
+    "metric": "sum",
+    "gcol": "country_id",
+    "groups": [
+     "217",
+     "194"
+    ],
+    "agg_col": "street_number"
+   },
+   "evidence_segments": 2,
+   "evidence_segment_ids": [
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 0.5,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.books.address",
+    "canon": "bird.books.address",
+    "spec": 1,
+    "col": "country_id"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_books_address_f002",
+   "split": "train",
+   "reasoning_type": "rank",
+   "shape": "filtered",
+   "question": "Which country_id has the largest total street_number in address?",
+   "answer": "172",
+   "fact": "172 has the largest total street_number in address (203134).",
+   "sql": "SELECT \"country_id\", SUM(\"street_number\") FROM \"address\" GROUP BY \"country_id\" ORDER BY 2 DESC LIMIT 1",
+   "check": {
+    "kind": "rank",
+    "gcol": "country_id",
+    "agg_col": "street_number",
+    "answer_group": "172",
+    "answer_value": "203134"
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.books.address",
+    "canon": "bird.books.address",
+    "spec": 1,
+    "col": "country_id"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_books_address_f003",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many address records have country_id = 10?",
+   "answer": "3",
+   "fact": "The number of address records with country_id = 10 is 3.",
+   "sql": "SELECT COUNT(*) FROM \"address\" WHERE \"country_id\" = '10'",
+   "check": {
+    "kind": "count",
+    "gcol": "country_id",
+    "gval": "10"
+   },
+   "evidence_segments": 2,
+   "evidence_segment_ids": [
+    3,
+    4
+   ],
+   "evidence_share": 0.5,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.books.address",
+    "canon": "bird.books.address",
+    "spec": 1,
+    "col": "country_id"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_books_address_f004",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many address records have country_id = 172?",
+   "answer": "14",
+   "fact": "The number of address records with country_id = 172 is 14.",
+   "sql": "SELECT COUNT(*) FROM \"address\" WHERE \"country_id\" = '172'",
+   "check": {
+    "kind": "count",
+    "gcol": "country_id",
+    "gval": "172"
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.books.address",
+    "canon": "bird.books.address",
+    "spec": 1,
+    "col": "country_id"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_books_address_f005",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total street_number of address records where country_id = 159?",
+   "answer": "30074",
+   "fact": "The total street_number of address records where country_id = 159 is 30074.",
+   "sql": "SELECT SUM(\"street_number\") FROM \"address\" WHERE \"country_id\" = '159'",
+   "check": {
+    "kind": "sum",
+    "gcol": "country_id",
+    "gval": "159",
+    "agg_col": "street_number"
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.books.address",
+    "canon": "bird.books.address",
+    "spec": 1,
+    "col": "country_id"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_books_address_f006",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total street_number of address records where country_id = 1?",
+   "answer": "914",
+   "fact": "The total street_number of address records where country_id = 1 is 914.",
+   "sql": "SELECT SUM(\"street_number\") FROM \"address\" WHERE \"country_id\" = '1'",
+   "check": {
+    "kind": "sum",
+    "gcol": "country_id",
+    "gval": "1",
+    "agg_col": "street_number"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.books.address",
+    "canon": "bird.books.address",
+    "spec": 1,
+    "col": "country_id"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_books_address_f007",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total street_number of address records where country_id = 158?",
+   "answer": "104405",
+   "fact": "The total street_number of address records where country_id = 158 is 104405.",
+   "sql": "SELECT SUM(\"street_number\") FROM \"address\" WHERE \"country_id\" = '158'",
+   "check": {
+    "kind": "sum",
+    "gcol": "country_id",
+    "gval": "158",
+    "agg_col": "street_number"
+   },
+   "evidence_segments": 2,
+   "evidence_segment_ids": [
+    1,
+    3
+   ],
+   "evidence_share": 0.5,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.books.address",
+    "canon": "bird.books.address",
+    "spec": 1,
+    "col": "country_id"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_books_address_f008",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total street_number of address records where country_id = 70?",
+   "answer": "10134",
+   "fact": "The total street_number of address records where country_id = 70 is 10134.",
+   "sql": "SELECT SUM(\"street_number\") FROM \"address\" WHERE \"country_id\" = '70'",
+   "check": {
+    "kind": "sum",
+    "gcol": "country_id",
+    "gval": "70",
+    "agg_col": "street_number"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    3,
+    4
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.books.address",
+    "canon": "bird.books.address",
+    "spec": 1,
+    "col": "country_id"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_car_retails_orderdetails_f000",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many orderdetails records have quantityOrdered = 35?",
+   "answer": "4",
+   "fact": "The number of orderdetails records with quantityOrdered = 35 is 4.",
+   "sql": "SELECT COUNT(*) FROM \"orderdetails\" WHERE \"quantityOrdered\" = '35'",
+   "check": {
+    "kind": "count",
+    "gcol": "quantityOrdered",
+    "gval": "35"
+   },
+   "evidence_segments": 2,
+   "evidence_segment_ids": [
+    2,
+    3
+   ],
+   "evidence_share": 0.5,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.car_retails.orderdetails",
+    "canon": "bird.car_retails.orderdetails",
+    "spec": 1,
+    "col": "quantityOrdered"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_car_retails_orderdetails_f001",
+   "split": "train",
+   "reasoning_type": "comparison",
+   "shape": "filtered",
+   "question": "Which quantityOrdered, 27 or 31, has the larger total orderNumber in orderdetails?",
+   "answer": "27",
+   "fact": "27 has the larger total orderNumber in orderdetails.",
+   "sql": "SELECT \"quantityOrdered\", SUM(\"orderNumber\") FROM \"orderdetails\" GROUP BY \"quantityOrdered\"",
+   "check": {
+    "kind": "comparison",
+    "metric": "sum",
+    "gcol": "quantityOrdered",
+    "groups": [
+     "27",
+     "31"
+    ],
+    "agg_col": "orderNumber"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.car_retails.orderdetails",
+    "canon": "bird.car_retails.orderdetails",
+    "spec": 1,
+    "col": "quantityOrdered"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_car_retails_orderdetails_f002",
+   "split": "train",
+   "reasoning_type": "rank",
+   "shape": "filtered",
+   "question": "Which quantityOrdered has the largest total priceEach in orderdetails?",
+   "answer": "46",
+   "fact": "46 has the largest total priceEach in orderdetails (1100.2).",
+   "sql": "SELECT \"quantityOrdered\", SUM(\"priceEach\") FROM \"orderdetails\" GROUP BY \"quantityOrdered\" ORDER BY 2 DESC LIMIT 1",
+   "check": {
+    "kind": "rank",
+    "gcol": "quantityOrdered",
+    "agg_col": "priceEach",
+    "answer_group": "46",
+    "answer_value": "1100.2"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.car_retails.orderdetails",
+    "canon": "bird.car_retails.orderdetails",
+    "spec": 1,
+    "col": "quantityOrdered"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_car_retails_orderdetails_f003",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many orderdetails records have orderLineNumber = 3?",
+   "answer": "13",
+   "fact": "The number of orderdetails records with orderLineNumber = 3 is 13.",
+   "sql": "SELECT COUNT(*) FROM \"orderdetails\" WHERE \"orderLineNumber\" = '3'",
+   "check": {
+    "kind": "count",
+    "gcol": "orderLineNumber",
+    "gval": "3"
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.car_retails.orderdetails",
+    "canon": "bird.car_retails.orderdetails",
+    "spec": 1,
+    "col": "orderLineNumber"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_car_retails_orderdetails_f004",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total orderLineNumber of orderdetails records where quantityOrdered = 31?",
+   "answer": "38",
+   "fact": "The total orderLineNumber of orderdetails records where quantityOrdered = 31 is 38.",
+   "sql": "SELECT SUM(\"orderLineNumber\") FROM \"orderdetails\" WHERE \"quantityOrdered\" = '31'",
+   "check": {
+    "kind": "sum",
+    "gcol": "quantityOrdered",
+    "gval": "31",
+    "agg_col": "orderLineNumber"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    3,
+    4
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.car_retails.orderdetails",
+    "canon": "bird.car_retails.orderdetails",
+    "spec": 1,
+    "col": "quantityOrdered"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_car_retails_orderdetails_f005",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many orderdetails records have orderLineNumber = 7?",
+   "answer": "7",
+   "fact": "The number of orderdetails records with orderLineNumber = 7 is 7.",
+   "sql": "SELECT COUNT(*) FROM \"orderdetails\" WHERE \"orderLineNumber\" = '7'",
+   "check": {
+    "kind": "count",
+    "gcol": "orderLineNumber",
+    "gval": "7"
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.car_retails.orderdetails",
+    "canon": "bird.car_retails.orderdetails",
+    "spec": 1,
+    "col": "orderLineNumber"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_car_retails_orderdetails_f006",
+   "split": "train",
+   "reasoning_type": "comparison",
+   "shape": "filtered",
+   "question": "Which quantityOrdered, 29 or 32, has the larger total priceEach in orderdetails?",
+   "answer": "29",
+   "fact": "29 has the larger total priceEach in orderdetails.",
+   "sql": "SELECT \"quantityOrdered\", SUM(\"priceEach\") FROM \"orderdetails\" GROUP BY \"quantityOrdered\"",
+   "check": {
+    "kind": "comparison",
+    "metric": "sum",
+    "gcol": "quantityOrdered",
+    "groups": [
+     "29",
+     "32"
+    ],
+    "agg_col": "priceEach"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.car_retails.orderdetails",
+    "canon": "bird.car_retails.orderdetails",
+    "spec": 1,
+    "col": "quantityOrdered"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_car_retails_orderdetails_f007",
+   "split": "train",
+   "reasoning_type": "rank",
+   "shape": "filtered",
+   "question": "Which orderLineNumber has the largest total quantityOrdered in orderdetails?",
+   "answer": "2",
+   "fact": "2 has the largest total quantityOrdered in orderdetails (570).",
+   "sql": "SELECT \"orderLineNumber\", SUM(\"quantityOrdered\") FROM \"orderdetails\" GROUP BY \"orderLineNumber\" ORDER BY 2 DESC LIMIT 1",
+   "check": {
+    "kind": "rank",
+    "gcol": "orderLineNumber",
+    "agg_col": "quantityOrdered",
+    "answer_group": "2",
+    "answer_value": "570"
+   },
+   "evidence_segments": 2,
+   "evidence_segment_ids": [
+    3,
+    4
+   ],
+   "evidence_share": 0.5,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.car_retails.orderdetails",
+    "canon": "bird.car_retails.orderdetails",
+    "spec": 1,
+    "col": "orderLineNumber"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_car_retails_orderdetails_f008",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many orderdetails records have orderLineNumber = 11?",
+   "answer": "7",
+   "fact": "The number of orderdetails records with orderLineNumber = 11 is 7.",
+   "sql": "SELECT COUNT(*) FROM \"orderdetails\" WHERE \"orderLineNumber\" = '11'",
+   "check": {
+    "kind": "count",
+    "gcol": "orderLineNumber",
+    "gval": "11"
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.car_retails.orderdetails",
+    "canon": "bird.car_retails.orderdetails",
+    "spec": 1,
+    "col": "orderLineNumber"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_car_retails_orderdetails_f009",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total orderNumber of orderdetails records where quantityOrdered = 25?",
+   "answer": "40486",
+   "fact": "The total orderNumber of orderdetails records where quantityOrdered = 25 is 40486.",
+   "sql": "SELECT SUM(\"orderNumber\") FROM \"orderdetails\" WHERE \"quantityOrdered\" = '25'",
+   "check": {
+    "kind": "sum",
+    "gcol": "quantityOrdered",
+    "gval": "25",
+    "agg_col": "orderNumber"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.car_retails.orderdetails",
+    "canon": "bird.car_retails.orderdetails",
+    "spec": 1,
+    "col": "quantityOrdered"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_car_retails_orderdetails_f010",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many orderdetails records have orderLineNumber = 5?",
+   "answer": "11",
+   "fact": "The number of orderdetails records with orderLineNumber = 5 is 11.",
+   "sql": "SELECT COUNT(*) FROM \"orderdetails\" WHERE \"orderLineNumber\" = '5'",
+   "check": {
+    "kind": "count",
+    "gcol": "orderLineNumber",
+    "gval": "5"
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.car_retails.orderdetails",
+    "canon": "bird.car_retails.orderdetails",
+    "spec": 1,
+    "col": "orderLineNumber"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_car_retails_payments_f000",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total amount of payments records where customerNumber = 151?",
+   "answer": "177913.95",
+   "fact": "The total amount of payments records where customerNumber = 151 is 177913.95.",
+   "sql": "SELECT SUM(\"amount\") FROM \"payments\" WHERE \"customerNumber\" = '151'",
+   "check": {
+    "kind": "sum",
+    "gcol": "customerNumber",
+    "gval": "151",
+    "agg_col": "amount"
+   },
+   "evidence_segments": 2,
+   "evidence_segment_ids": [
+    1,
+    2
+   ],
+   "evidence_share": 0.5,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.car_retails.payments",
+    "canon": "bird.car_retails.payments",
+    "spec": 1,
+    "col": "customerNumber"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_car_retails_payments_f001",
+   "split": "train",
+   "reasoning_type": "comparison",
+   "shape": "filtered",
+   "question": "Which customerNumber, 242 or 166, has the larger total amount in payments?",
+   "answer": "166",
+   "fact": "166 has the larger total amount in payments.",
+   "sql": "SELECT \"customerNumber\", SUM(\"amount\") FROM \"payments\" GROUP BY \"customerNumber\"",
+   "check": {
+    "kind": "comparison",
+    "metric": "sum",
+    "gcol": "customerNumber",
+    "groups": [
+     "242",
+     "166"
+    ],
+    "agg_col": "amount"
+   },
+   "evidence_segments": 2,
+   "evidence_segment_ids": [
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 0.5,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.car_retails.payments",
+    "canon": "bird.car_retails.payments",
+    "spec": 1,
+    "col": "customerNumber"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_car_retails_payments_f002",
+   "split": "train",
+   "reasoning_type": "rank",
+   "shape": "filtered",
+   "question": "Which customerNumber has the largest total amount in payments?",
+   "answer": "141",
+   "fact": "141 has the largest total amount in payments (715738.98).",
+   "sql": "SELECT \"customerNumber\", SUM(\"amount\") FROM \"payments\" GROUP BY \"customerNumber\" ORDER BY 2 DESC LIMIT 1",
+   "check": {
+    "kind": "rank",
+    "gcol": "customerNumber",
+    "agg_col": "amount",
+    "answer_group": "141",
+    "answer_value": "715738.98"
+   },
+   "evidence_segments": 2,
+   "evidence_segment_ids": [
+    2,
+    3
+   ],
+   "evidence_share": 0.5,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.car_retails.payments",
+    "canon": "bird.car_retails.payments",
+    "spec": 1,
+    "col": "customerNumber"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_car_retails_payments_f003",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many payments records have customerNumber = 131?",
+   "answer": "3",
+   "fact": "The number of payments records with customerNumber = 131 is 3.",
+   "sql": "SELECT COUNT(*) FROM \"payments\" WHERE \"customerNumber\" = '131'",
+   "check": {
+    "kind": "count",
+    "gcol": "customerNumber",
+    "gval": "131"
+   },
+   "evidence_segments": 1,
+   "evidence_segment_ids": [
+    1
+   ],
+   "evidence_share": 0.25,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.car_retails.payments",
+    "canon": "bird.car_retails.payments",
+    "spec": 1,
+    "col": "customerNumber"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_car_retails_payments_f004",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total amount of payments records where customerNumber = 276?",
+   "answer": "137034.22",
+   "fact": "The total amount of payments records where customerNumber = 276 is 137034.22.",
+   "sql": "SELECT SUM(\"amount\") FROM \"payments\" WHERE \"customerNumber\" = '276'",
+   "check": {
+    "kind": "sum",
+    "gcol": "customerNumber",
+    "gval": "276",
+    "agg_col": "amount"
+   },
+   "evidence_segments": 1,
+   "evidence_segment_ids": [
+    4
+   ],
+   "evidence_share": 0.25,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.car_retails.payments",
+    "canon": "bird.car_retails.payments",
+    "spec": 1,
+    "col": "customerNumber"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_car_retails_payments_f005",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total amount of payments records where customerNumber = 216?",
+   "answer": "68520.47",
+   "fact": "The total amount of payments records where customerNumber = 216 is 68520.47.",
+   "sql": "SELECT SUM(\"amount\") FROM \"payments\" WHERE \"customerNumber\" = '216'",
+   "check": {
+    "kind": "sum",
+    "gcol": "customerNumber",
+    "gval": "216",
+    "agg_col": "amount"
+   },
+   "evidence_segments": 1,
+   "evidence_segment_ids": [
+    3
+   ],
+   "evidence_share": 0.25,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.car_retails.payments",
+    "canon": "bird.car_retails.payments",
+    "spec": 1,
+    "col": "customerNumber"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_car_retails_payments_f006",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total amount of payments records where customerNumber = 311?",
+   "answer": "95706.15",
+   "fact": "The total amount of payments records where customerNumber = 311 is 95706.15.",
+   "sql": "SELECT SUM(\"amount\") FROM \"payments\" WHERE \"customerNumber\" = '311'",
+   "check": {
+    "kind": "sum",
+    "gcol": "customerNumber",
+    "gval": "311",
+    "agg_col": "amount"
+   },
+   "evidence_segments": 1,
+   "evidence_segment_ids": [
+    4
+   ],
+   "evidence_share": 0.25,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.car_retails.payments",
+    "canon": "bird.car_retails.payments",
+    "spec": 1,
+    "col": "customerNumber"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_car_retails_payments_f007",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total amount of payments records where customerNumber = 278?",
+   "answer": "127529.69",
+   "fact": "The total amount of payments records where customerNumber = 278 is 127529.69.",
+   "sql": "SELECT SUM(\"amount\") FROM \"payments\" WHERE \"customerNumber\" = '278'",
+   "check": {
+    "kind": "sum",
+    "gcol": "customerNumber",
+    "gval": "278",
+    "agg_col": "amount"
+   },
+   "evidence_segments": 1,
+   "evidence_segment_ids": [
+    4
+   ],
+   "evidence_share": 0.25,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.car_retails.payments",
+    "canon": "bird.car_retails.payments",
+    "spec": 1,
+    "col": "customerNumber"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_car_retails_payments_f008",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many payments records have customerNumber = 146?",
+   "answer": "3",
+   "fact": "The number of payments records with customerNumber = 146 is 3.",
+   "sql": "SELECT COUNT(*) FROM \"payments\" WHERE \"customerNumber\" = '146'",
+   "check": {
+    "kind": "count",
+    "gcol": "customerNumber",
+    "gval": "146"
+   },
+   "evidence_segments": 1,
+   "evidence_segment_ids": [
+    1
+   ],
+   "evidence_share": 0.25,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.car_retails.payments",
+    "canon": "bird.car_retails.payments",
+    "spec": 1,
+    "col": "customerNumber"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_computer_student_person_f000",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many person records have yearsInProgram = Year_6?",
+   "answer": "8",
+   "fact": "The number of person records with yearsInProgram = Year_6 is 8.",
+   "sql": "SELECT COUNT(*) FROM \"person\" WHERE \"yearsInProgram\" = 'Year_6'",
+   "check": {
+    "kind": "count",
+    "gcol": "yearsInProgram",
+    "gval": "Year_6"
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.computer_student.person",
+    "canon": "bird.computer_student.person",
+    "spec": 1,
+    "col": "yearsInProgram"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_computer_student_person_f001",
+   "split": "train",
+   "reasoning_type": "comparison",
+   "shape": "filtered",
+   "question": "Does inPhase = 0 or inPhase = Pre_Quals account for more person records?",
+   "answer": "0",
+   "fact": "0 accounts for more person records than Pre_Quals.",
+   "sql": "SELECT \"inPhase\", COUNT(*) FROM \"person\" GROUP BY \"inPhase\"",
+   "check": {
+    "kind": "comparison",
+    "metric": "count",
+    "gcol": "inPhase",
+    "groups": [
+     "0",
+     "Pre_Quals"
+    ]
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.computer_student.person",
+    "canon": "bird.computer_student.person",
+    "spec": 1,
+    "col": "inPhase"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_computer_student_person_f002",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many person records have student = 1?",
+   "answer": "104",
+   "fact": "The number of person records with student = 1 is 104.",
+   "sql": "SELECT COUNT(*) FROM \"person\" WHERE \"student\" = '1'",
+   "check": {
+    "kind": "count",
+    "gcol": "student",
+    "gval": "1"
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.computer_student.person",
+    "canon": "bird.computer_student.person",
+    "spec": 1,
+    "col": "student"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_computer_student_person_f003",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many person records have hasPosition = Faculty_adj?",
+   "answer": "4",
+   "fact": "The number of person records with hasPosition = Faculty_adj is 4.",
+   "sql": "SELECT COUNT(*) FROM \"person\" WHERE \"hasPosition\" = 'Faculty_adj'",
+   "check": {
+    "kind": "count",
+    "gcol": "hasPosition",
+    "gval": "Faculty_adj"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    2,
+    4
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.computer_student.person",
+    "canon": "bird.computer_student.person",
+    "spec": 1,
+    "col": "hasPosition"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_computer_student_person_f004",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many person records have yearsInProgram = 0?",
+   "answer": "72",
+   "fact": "The number of person records with yearsInProgram = 0 is 72.",
+   "sql": "SELECT COUNT(*) FROM \"person\" WHERE \"yearsInProgram\" = '0'",
+   "check": {
+    "kind": "count",
+    "gcol": "yearsInProgram",
+    "gval": "0"
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.computer_student.person",
+    "canon": "bird.computer_student.person",
+    "spec": 1,
+    "col": "yearsInProgram"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_computer_student_person_f005",
+   "split": "train",
+   "reasoning_type": "comparison",
+   "shape": "filtered",
+   "question": "Does hasPosition = 0 or hasPosition = Faculty_adj account for more person records?",
+   "answer": "0",
+   "fact": "0 accounts for more person records than Faculty_adj.",
+   "sql": "SELECT \"hasPosition\", COUNT(*) FROM \"person\" GROUP BY \"hasPosition\"",
+   "check": {
+    "kind": "comparison",
+    "metric": "count",
+    "gcol": "hasPosition",
+    "groups": [
+     "0",
+     "Faculty_adj"
+    ]
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.computer_student.person",
+    "canon": "bird.computer_student.person",
+    "spec": 1,
+    "col": "hasPosition"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_computer_student_person_f006",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many person records have yearsInProgram = Year_3?",
+   "answer": "5",
+   "fact": "The number of person records with yearsInProgram = Year_3 is 5.",
+   "sql": "SELECT COUNT(*) FROM \"person\" WHERE \"yearsInProgram\" = 'Year_3'",
+   "check": {
+    "kind": "count",
+    "gcol": "yearsInProgram",
+    "gval": "Year_3"
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.computer_student.person",
+    "canon": "bird.computer_student.person",
+    "spec": 1,
+    "col": "yearsInProgram"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_computer_student_person_f007",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many person records have professor = 0?",
+   "answer": "104",
+   "fact": "The number of person records with professor = 0 is 104.",
+   "sql": "SELECT COUNT(*) FROM \"person\" WHERE \"professor\" = '0'",
+   "check": {
+    "kind": "count",
+    "gcol": "professor",
+    "gval": "0"
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.computer_student.person",
+    "canon": "bird.computer_student.person",
+    "spec": 1,
+    "col": "professor"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_computer_student_person_f008",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many person records have yearsInProgram = Year_4?",
+   "answer": "12",
+   "fact": "The number of person records with yearsInProgram = Year_4 is 12.",
+   "sql": "SELECT COUNT(*) FROM \"person\" WHERE \"yearsInProgram\" = 'Year_4'",
+   "check": {
+    "kind": "count",
+    "gcol": "yearsInProgram",
+    "gval": "Year_4"
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.computer_student.person",
+    "canon": "bird.computer_student.person",
+    "spec": 1,
+    "col": "yearsInProgram"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_image_and_language_IMG_REL_f000",
+   "split": "test",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many IMG_REL records have OBJ2_SAMPLE_ID = 7?",
+   "answer": "5",
+   "fact": "The number of IMG_REL records with OBJ2_SAMPLE_ID = 7 is 5.",
+   "sql": "SELECT COUNT(*) FROM \"IMG_REL\" WHERE \"OBJ2_SAMPLE_ID\" = '7'",
+   "check": {
+    "kind": "count",
+    "gcol": "OBJ2_SAMPLE_ID",
+    "gval": "7"
+   },
+   "evidence_segments": 2,
+   "evidence_segment_ids": [
+    2,
+    4
+   ],
+   "evidence_share": 0.5,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.image_and_language.IMG_REL",
+    "canon": "bird.image_and_language.IMG_REL",
+    "spec": 1,
+    "col": "OBJ2_SAMPLE_ID"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_image_and_language_IMG_REL_f001",
+   "split": "test",
+   "reasoning_type": "comparison",
+   "shape": "filtered",
+   "question": "Does OBJ1_SAMPLE_ID = 5 or OBJ1_SAMPLE_ID = 13 account for more IMG_REL records?",
+   "answer": "13",
+   "fact": "13 accounts for more IMG_REL records than 5.",
+   "sql": "SELECT \"OBJ1_SAMPLE_ID\", COUNT(*) FROM \"IMG_REL\" GROUP BY \"OBJ1_SAMPLE_ID\"",
+   "check": {
+    "kind": "comparison",
+    "metric": "count",
+    "gcol": "OBJ1_SAMPLE_ID",
+    "groups": [
+     "5",
+     "13"
+    ]
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.image_and_language.IMG_REL",
+    "canon": "bird.image_and_language.IMG_REL",
+    "spec": 1,
+    "col": "OBJ1_SAMPLE_ID"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_image_and_language_IMG_REL_f002",
+   "split": "test",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many IMG_REL records have OBJ1_SAMPLE_ID = 1?",
+   "answer": "6",
+   "fact": "The number of IMG_REL records with OBJ1_SAMPLE_ID = 1 is 6.",
+   "sql": "SELECT COUNT(*) FROM \"IMG_REL\" WHERE \"OBJ1_SAMPLE_ID\" = '1'",
+   "check": {
+    "kind": "count",
+    "gcol": "OBJ1_SAMPLE_ID",
+    "gval": "1"
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.image_and_language.IMG_REL",
+    "canon": "bird.image_and_language.IMG_REL",
+    "spec": 1,
+    "col": "OBJ1_SAMPLE_ID"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_image_and_language_IMG_REL_f003",
+   "split": "test",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many IMG_REL records have OBJ1_SAMPLE_ID = 11?",
+   "answer": "8",
+   "fact": "The number of IMG_REL records with OBJ1_SAMPLE_ID = 11 is 8.",
+   "sql": "SELECT COUNT(*) FROM \"IMG_REL\" WHERE \"OBJ1_SAMPLE_ID\" = '11'",
+   "check": {
+    "kind": "count",
+    "gcol": "OBJ1_SAMPLE_ID",
+    "gval": "11"
+   },
+   "evidence_segments": 2,
+   "evidence_segment_ids": [
+    2,
+    4
+   ],
+   "evidence_share": 0.5,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.image_and_language.IMG_REL",
+    "canon": "bird.image_and_language.IMG_REL",
+    "spec": 1,
+    "col": "OBJ1_SAMPLE_ID"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_image_and_language_IMG_REL_f004",
+   "split": "test",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many IMG_REL records have OBJ2_SAMPLE_ID = 3?",
+   "answer": "26",
+   "fact": "The number of IMG_REL records with OBJ2_SAMPLE_ID = 3 is 26.",
+   "sql": "SELECT COUNT(*) FROM \"IMG_REL\" WHERE \"OBJ2_SAMPLE_ID\" = '3'",
+   "check": {
+    "kind": "count",
+    "gcol": "OBJ2_SAMPLE_ID",
+    "gval": "3"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.image_and_language.IMG_REL",
+    "canon": "bird.image_and_language.IMG_REL",
+    "spec": 1,
+    "col": "OBJ2_SAMPLE_ID"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_image_and_language_IMG_REL_f005",
+   "split": "test",
+   "reasoning_type": "comparison",
+   "shape": "filtered",
+   "question": "Does OBJ2_SAMPLE_ID = 5 or OBJ2_SAMPLE_ID = 19 account for more IMG_REL records?",
+   "answer": "5",
+   "fact": "5 accounts for more IMG_REL records than 19.",
+   "sql": "SELECT \"OBJ2_SAMPLE_ID\", COUNT(*) FROM \"IMG_REL\" GROUP BY \"OBJ2_SAMPLE_ID\"",
+   "check": {
+    "kind": "comparison",
+    "metric": "count",
+    "gcol": "OBJ2_SAMPLE_ID",
+    "groups": [
+     "5",
+     "19"
+    ]
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.image_and_language.IMG_REL",
+    "canon": "bird.image_and_language.IMG_REL",
+    "spec": 1,
+    "col": "OBJ2_SAMPLE_ID"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_image_and_language_IMG_REL_f006",
+   "split": "test",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many IMG_REL records have OBJ1_SAMPLE_ID = 6?",
+   "answer": "11",
+   "fact": "The number of IMG_REL records with OBJ1_SAMPLE_ID = 6 is 11.",
+   "sql": "SELECT COUNT(*) FROM \"IMG_REL\" WHERE \"OBJ1_SAMPLE_ID\" = '6'",
+   "check": {
+    "kind": "count",
+    "gcol": "OBJ1_SAMPLE_ID",
+    "gval": "6"
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.image_and_language.IMG_REL",
+    "canon": "bird.image_and_language.IMG_REL",
+    "spec": 1,
+    "col": "OBJ1_SAMPLE_ID"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_image_and_language_IMG_REL_f007",
+   "split": "test",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many IMG_REL records have OBJ2_SAMPLE_ID = 8?",
+   "answer": "5",
+   "fact": "The number of IMG_REL records with OBJ2_SAMPLE_ID = 8 is 5.",
+   "sql": "SELECT COUNT(*) FROM \"IMG_REL\" WHERE \"OBJ2_SAMPLE_ID\" = '8'",
+   "check": {
+    "kind": "count",
+    "gcol": "OBJ2_SAMPLE_ID",
+    "gval": "8"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    2,
+    4
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.image_and_language.IMG_REL",
+    "canon": "bird.image_and_language.IMG_REL",
+    "spec": 1,
+    "col": "OBJ2_SAMPLE_ID"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_image_and_language_IMG_REL_f008",
+   "split": "test",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many IMG_REL records have OBJ2_SAMPLE_ID = 4?",
+   "answer": "13",
+   "fact": "The number of IMG_REL records with OBJ2_SAMPLE_ID = 4 is 13.",
+   "sql": "SELECT COUNT(*) FROM \"IMG_REL\" WHERE \"OBJ2_SAMPLE_ID\" = '4'",
+   "check": {
+    "kind": "count",
+    "gcol": "OBJ2_SAMPLE_ID",
+    "gval": "4"
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.image_and_language.IMG_REL",
+    "canon": "bird.image_and_language.IMG_REL",
+    "spec": 1,
+    "col": "OBJ2_SAMPLE_ID"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_language_corpus_pages_f000",
+   "split": "test",
+   "reasoning_type": "aggregation",
+   "shape": "whole_table",
+   "question": "How many pages records are there?",
+   "answer": "136",
+   "fact": "The number of pages records is 136.",
+   "sql": "SELECT COUNT(*) FROM \"pages\"",
+   "check": {
+    "kind": "count_all"
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.language_corpus.pages",
+    "canon": "bird.language_corpus.pages",
+    "spec": 1,
+    "col": null
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_menu_Dish_f000",
+   "split": "val",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many Dish records have last_appeared = 1987?",
+   "answer": "8",
+   "fact": "The number of Dish records with last_appeared = 1987 is 8.",
+   "sql": "SELECT COUNT(*) FROM \"Dish\" WHERE \"last_appeared\" = '1987'",
+   "check": {
+    "kind": "count",
+    "gcol": "last_appeared",
+    "gval": "1987"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    3,
+    4
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.menu.Dish",
+    "canon": "bird.menu.Dish",
+    "spec": 1,
+    "col": "last_appeared"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_menu_Dish_f001",
+   "split": "val",
+   "reasoning_type": "comparison",
+   "shape": "filtered",
+   "question": "Which first_appeared, 1892 or 1851, has the larger total lowest_price in Dish?",
+   "answer": "1851",
+   "fact": "1851 has the larger total lowest_price in Dish.",
+   "sql": "SELECT \"first_appeared\", SUM(\"lowest_price\") FROM \"Dish\" GROUP BY \"first_appeared\"",
+   "check": {
+    "kind": "comparison",
+    "metric": "sum",
+    "gcol": "first_appeared",
+    "groups": [
+     "1892",
+     "1851"
+    ],
+    "agg_col": "lowest_price"
+   },
+   "evidence_segments": 2,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 0.5,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.menu.Dish",
+    "canon": "bird.menu.Dish",
+    "spec": 1,
+    "col": "first_appeared"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_menu_Dish_f002",
+   "split": "val",
+   "reasoning_type": "rank",
+   "shape": "filtered",
+   "question": "Which last_appeared has the largest total lowest_price in Dish?",
+   "answer": "1900",
+   "fact": "1900 has the largest total lowest_price in Dish (3.25).",
+   "sql": "SELECT \"last_appeared\", SUM(\"lowest_price\") FROM \"Dish\" GROUP BY \"last_appeared\" ORDER BY 2 DESC LIMIT 1",
+   "check": {
+    "kind": "rank",
+    "gcol": "last_appeared",
+    "agg_col": "lowest_price",
+    "answer_group": "1900",
+    "answer_value": "3.25"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    3,
+    4
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.menu.Dish",
+    "canon": "bird.menu.Dish",
+    "spec": 1,
+    "col": "last_appeared"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_menu_Dish_f003",
+   "split": "val",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total lowest_price of Dish records where first_appeared = 1856?",
+   "answer": "0.3",
+   "fact": "The total lowest_price of Dish records where first_appeared = 1856 is 0.3.",
+   "sql": "SELECT SUM(\"lowest_price\") FROM \"Dish\" WHERE \"first_appeared\" = '1856'",
+   "check": {
+    "kind": "sum",
+    "gcol": "first_appeared",
+    "gval": "1856",
+    "agg_col": "lowest_price"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    3,
+    4
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.menu.Dish",
+    "canon": "bird.menu.Dish",
+    "spec": 1,
+    "col": "first_appeared"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_menu_Dish_f004",
+   "split": "val",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total lowest_price of Dish records where last_appeared = 1969?",
+   "answer": "0",
+   "fact": "The total lowest_price of Dish records where last_appeared = 1969 is 0.",
+   "sql": "SELECT SUM(\"lowest_price\") FROM \"Dish\" WHERE \"last_appeared\" = '1969'",
+   "check": {
+    "kind": "sum",
+    "gcol": "last_appeared",
+    "gval": "1969",
+    "agg_col": "lowest_price"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.menu.Dish",
+    "canon": "bird.menu.Dish",
+    "spec": 1,
+    "col": "last_appeared"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_menu_Dish_f005",
+   "split": "val",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total highest_price of Dish records where menus_appeared = 11?",
+   "answer": "6.1",
+   "fact": "The total highest_price of Dish records where menus_appeared = 11 is 6.1.",
+   "sql": "SELECT SUM(\"highest_price\") FROM \"Dish\" WHERE \"menus_appeared\" = '11'",
+   "check": {
+    "kind": "sum",
+    "gcol": "menus_appeared",
+    "gval": "11",
+    "agg_col": "highest_price"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.menu.Dish",
+    "canon": "bird.menu.Dish",
+    "spec": 1,
+    "col": "menus_appeared"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_menu_Dish_f006",
+   "split": "val",
+   "reasoning_type": "comparison",
+   "shape": "filtered",
+   "question": "Which menus_appeared, 4 or 1, has the larger total lowest_price in Dish?",
+   "answer": "4",
+   "fact": "4 has the larger total lowest_price in Dish.",
+   "sql": "SELECT \"menus_appeared\", SUM(\"lowest_price\") FROM \"Dish\" GROUP BY \"menus_appeared\"",
+   "check": {
+    "kind": "comparison",
+    "metric": "sum",
+    "gcol": "menus_appeared",
+    "groups": [
+     "4",
+     "1"
+    ],
+    "agg_col": "lowest_price"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.menu.Dish",
+    "canon": "bird.menu.Dish",
+    "spec": 1,
+    "col": "menus_appeared"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_menu_Dish_f007",
+   "split": "val",
+   "reasoning_type": "rank",
+   "shape": "filtered",
+   "question": "Which last_appeared has the largest total highest_price in Dish?",
+   "answer": "1968",
+   "fact": "1968 has the largest total highest_price in Dish (2590).",
+   "sql": "SELECT \"last_appeared\", SUM(\"highest_price\") FROM \"Dish\" GROUP BY \"last_appeared\" ORDER BY 2 DESC LIMIT 1",
+   "check": {
+    "kind": "rank",
+    "gcol": "last_appeared",
+    "agg_col": "highest_price",
+    "answer_group": "1968",
+    "answer_value": "2590"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.menu.Dish",
+    "canon": "bird.menu.Dish",
+    "spec": 1,
+    "col": "last_appeared"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_menu_Dish_f008",
+   "split": "val",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total lowest_price of Dish records where first_appeared = 1880?",
+   "answer": "0.9",
+   "fact": "The total lowest_price of Dish records where first_appeared = 1880 is 0.9.",
+   "sql": "SELECT SUM(\"lowest_price\") FROM \"Dish\" WHERE \"first_appeared\" = '1880'",
+   "check": {
+    "kind": "sum",
+    "gcol": "first_appeared",
+    "gval": "1880",
+    "agg_col": "lowest_price"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.menu.Dish",
+    "canon": "bird.menu.Dish",
+    "spec": 1,
+    "col": "first_appeared"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_menu_Dish_f009",
+   "split": "val",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total highest_price of Dish records where first_appeared = 1881?",
+   "answer": "95.9",
+   "fact": "The total highest_price of Dish records where first_appeared = 1881 is 95.9.",
+   "sql": "SELECT SUM(\"highest_price\") FROM \"Dish\" WHERE \"first_appeared\" = '1881'",
+   "check": {
+    "kind": "sum",
+    "gcol": "first_appeared",
+    "gval": "1881",
+    "agg_col": "highest_price"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    2,
+    4
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.menu.Dish",
+    "canon": "bird.menu.Dish",
+    "spec": 1,
+    "col": "first_appeared"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_menu_Dish_f010",
+   "split": "val",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total lowest_price of Dish records where menus_appeared = 16?",
+   "answer": "0.45",
+   "fact": "The total lowest_price of Dish records where menus_appeared = 16 is 0.45.",
+   "sql": "SELECT SUM(\"lowest_price\") FROM \"Dish\" WHERE \"menus_appeared\" = '16'",
+   "check": {
+    "kind": "sum",
+    "gcol": "menus_appeared",
+    "gval": "16",
+    "agg_col": "lowest_price"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    3,
+    4
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.menu.Dish",
+    "canon": "bird.menu.Dish",
+    "spec": 1,
+    "col": "menus_appeared"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_mondial_geo_country_f000",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "whole_table",
+   "question": "How many country records are there?",
+   "answer": "136",
+   "fact": "The number of country records is 136.",
+   "sql": "SELECT COUNT(*) FROM \"country\"",
+   "check": {
+    "kind": "count_all"
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.mondial_geo.country",
+    "canon": "bird.mondial_geo.country",
+    "spec": 1,
+    "col": null
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_mondial_geo_country_f001",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "whole_table",
+   "question": "What is the total total Area in country?",
+   "answer": "69931185.6",
+   "fact": "The total total Area in country is 69931185.6.",
+   "sql": "SELECT SUM(\"Area\") FROM \"country\"",
+   "check": {
+    "kind": "sum_all",
+    "agg_col": "Area"
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.mondial_geo.country",
+    "canon": "bird.mondial_geo.country",
+    "spec": 1,
+    "col": null
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_mondial_geo_country_f002",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "whole_table",
+   "question": "What is the total total Population in country?",
+   "answer": "2780360221",
+   "fact": "The total total Population in country is 2780360221.",
+   "sql": "SELECT SUM(\"Population\") FROM \"country\"",
+   "check": {
+    "kind": "sum_all",
+    "agg_col": "Population"
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.mondial_geo.country",
+    "canon": "bird.mondial_geo.country",
+    "spec": 1,
+    "col": null
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_mondial_geo_economy_f000",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "whole_table",
+   "question": "How many economy records are there?",
+   "answer": "136",
+   "fact": "The number of economy records is 136.",
+   "sql": "SELECT COUNT(*) FROM \"economy\"",
+   "check": {
+    "kind": "count_all"
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.mondial_geo.economy",
+    "canon": "bird.mondial_geo.economy",
+    "spec": 1,
+    "col": null
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_sales_Sales_f000",
+   "split": "val",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many Sales records have Quantity = 873?",
+   "answer": "3",
+   "fact": "The number of Sales records with Quantity = 873 is 3.",
+   "sql": "SELECT COUNT(*) FROM \"Sales\" WHERE \"Quantity\" = '873'",
+   "check": {
+    "kind": "count",
+    "gcol": "Quantity",
+    "gval": "873"
+   },
+   "evidence_segments": 2,
+   "evidence_segment_ids": [
+    1,
+    4
+   ],
+   "evidence_share": 0.5,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.sales.Sales",
+    "canon": "bird.sales.Sales",
+    "spec": 1,
+    "col": "Quantity"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_sales_Sales_f001",
+   "split": "val",
+   "reasoning_type": "comparison",
+   "shape": "filtered",
+   "question": "Which CustomerID, 4182 or 14664, has the larger total Quantity in Sales?",
+   "answer": "14664",
+   "fact": "14664 has the larger total Quantity in Sales.",
+   "sql": "SELECT \"CustomerID\", SUM(\"Quantity\") FROM \"Sales\" GROUP BY \"CustomerID\"",
+   "check": {
+    "kind": "comparison",
+    "metric": "sum",
+    "gcol": "CustomerID",
+    "groups": [
+     "4182",
+     "14664"
+    ],
+    "agg_col": "Quantity"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    3,
+    4
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.sales.Sales",
+    "canon": "bird.sales.Sales",
+    "spec": 1,
+    "col": "CustomerID"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_sales_Sales_f002",
+   "split": "val",
+   "reasoning_type": "rank",
+   "shape": "filtered",
+   "question": "Which SalesPersonID has the largest total Quantity in Sales?",
+   "answer": "1",
+   "fact": "1 has the largest total Quantity in Sales (7763).",
+   "sql": "SELECT \"SalesPersonID\", SUM(\"Quantity\") FROM \"Sales\" GROUP BY \"SalesPersonID\" ORDER BY 2 DESC LIMIT 1",
+   "check": {
+    "kind": "rank",
+    "gcol": "SalesPersonID",
+    "agg_col": "Quantity",
+    "answer_group": "1",
+    "answer_value": "7763"
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.sales.Sales",
+    "canon": "bird.sales.Sales",
+    "spec": 1,
+    "col": "SalesPersonID"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_sales_Sales_f003",
+   "split": "val",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many Sales records have ProductID = 166?",
+   "answer": "3",
+   "fact": "The number of Sales records with ProductID = 166 is 3.",
+   "sql": "SELECT COUNT(*) FROM \"Sales\" WHERE \"ProductID\" = '166'",
+   "check": {
+    "kind": "count",
+    "gcol": "ProductID",
+    "gval": "166"
+   },
+   "evidence_segments": 2,
+   "evidence_segment_ids": [
+    2,
+    3
+   ],
+   "evidence_share": 0.5,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.sales.Sales",
+    "canon": "bird.sales.Sales",
+    "spec": 1,
+    "col": "ProductID"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_sales_Sales_f004",
+   "split": "val",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total SalesPersonID of Sales records where Quantity = 107?",
+   "answer": "45",
+   "fact": "The total SalesPersonID of Sales records where Quantity = 107 is 45.",
+   "sql": "SELECT SUM(\"SalesPersonID\") FROM \"Sales\" WHERE \"Quantity\" = '107'",
+   "check": {
+    "kind": "sum",
+    "gcol": "Quantity",
+    "gval": "107",
+    "agg_col": "SalesPersonID"
+   },
+   "evidence_segments": 2,
+   "evidence_segment_ids": [
+    2,
+    3
+   ],
+   "evidence_share": 0.5,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.sales.Sales",
+    "canon": "bird.sales.Sales",
+    "spec": 1,
+    "col": "Quantity"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_sales_Sales_f005",
+   "split": "val",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total SalesPersonID of Sales records where ProductID = 123?",
+   "answer": "24",
+   "fact": "The total SalesPersonID of Sales records where ProductID = 123 is 24.",
+   "sql": "SELECT SUM(\"SalesPersonID\") FROM \"Sales\" WHERE \"ProductID\" = '123'",
+   "check": {
+    "kind": "sum",
+    "gcol": "ProductID",
+    "gval": "123",
+    "agg_col": "SalesPersonID"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    3,
+    4
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.sales.Sales",
+    "canon": "bird.sales.Sales",
+    "spec": 1,
+    "col": "ProductID"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_sales_Sales_f006",
+   "split": "val",
+   "reasoning_type": "comparison",
+   "shape": "filtered",
+   "question": "Which Quantity, 187 or 623, has the larger total SalesPersonID in Sales?",
+   "answer": "187",
+   "fact": "187 has the larger total SalesPersonID in Sales.",
+   "sql": "SELECT \"Quantity\", SUM(\"SalesPersonID\") FROM \"Sales\" GROUP BY \"Quantity\"",
+   "check": {
+    "kind": "comparison",
+    "metric": "sum",
+    "gcol": "Quantity",
+    "groups": [
+     "187",
+     "623"
+    ],
+    "agg_col": "SalesPersonID"
+   },
+   "evidence_segments": 2,
+   "evidence_segment_ids": [
+    1,
+    4
+   ],
+   "evidence_share": 0.5,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.sales.Sales",
+    "canon": "bird.sales.Sales",
+    "spec": 1,
+    "col": "Quantity"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_sales_Sales_f007",
+   "split": "val",
+   "reasoning_type": "rank",
+   "shape": "filtered",
+   "question": "Which ProductID has the largest total SalesPersonID in Sales?",
+   "answer": "500",
+   "fact": "500 has the largest total SalesPersonID in Sales (68).",
+   "sql": "SELECT \"ProductID\", SUM(\"SalesPersonID\") FROM \"Sales\" GROUP BY \"ProductID\" ORDER BY 2 DESC LIMIT 1",
+   "check": {
+    "kind": "rank",
+    "gcol": "ProductID",
+    "agg_col": "SalesPersonID",
+    "answer_group": "500",
+    "answer_value": "68"
+   },
+   "evidence_segments": 2,
+   "evidence_segment_ids": [
+    1,
+    4
+   ],
+   "evidence_share": 0.5,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.sales.Sales",
+    "canon": "bird.sales.Sales",
+    "spec": 1,
+    "col": "ProductID"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_sales_Sales_f008",
+   "split": "val",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total SalesPersonID of Sales records where Quantity = 750?",
+   "answer": "42",
+   "fact": "The total SalesPersonID of Sales records where Quantity = 750 is 42.",
+   "sql": "SELECT SUM(\"SalesPersonID\") FROM \"Sales\" WHERE \"Quantity\" = '750'",
+   "check": {
+    "kind": "sum",
+    "gcol": "Quantity",
+    "gval": "750",
+    "agg_col": "SalesPersonID"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    3,
+    4
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.sales.Sales",
+    "canon": "bird.sales.Sales",
+    "spec": 1,
+    "col": "Quantity"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_sales_Sales_f009",
+   "split": "val",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many Sales records have Quantity = 420?",
+   "answer": "3",
+   "fact": "The number of Sales records with Quantity = 420 is 3.",
+   "sql": "SELECT COUNT(*) FROM \"Sales\" WHERE \"Quantity\" = '420'",
+   "check": {
+    "kind": "count",
+    "gcol": "Quantity",
+    "gval": "420"
+   },
+   "evidence_segments": 2,
+   "evidence_segment_ids": [
+    2,
+    3
+   ],
+   "evidence_share": 0.5,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.sales.Sales",
+    "canon": "bird.sales.Sales",
+    "spec": 1,
+    "col": "Quantity"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_sales_Sales_f010",
+   "split": "val",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many Sales records have ProductID = 229?",
+   "answer": "3",
+   "fact": "The number of Sales records with ProductID = 229 is 3.",
+   "sql": "SELECT COUNT(*) FROM \"Sales\" WHERE \"ProductID\" = '229'",
+   "check": {
+    "kind": "count",
+    "gcol": "ProductID",
+    "gval": "229"
+   },
+   "evidence_segments": 2,
+   "evidence_segment_ids": [
+    2,
+    3
+   ],
+   "evidence_share": 0.5,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.sales.Sales",
+    "canon": "bird.sales.Sales",
+    "spec": 1,
+    "col": "ProductID"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_talkingdata_events_f000",
+   "split": "test",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many events records have latitude = 35.0?",
+   "answer": "3",
+   "fact": "The number of events records with latitude = 35.0 is 3.",
+   "sql": "SELECT COUNT(*) FROM \"events\" WHERE \"latitude\" = '35.0'",
+   "check": {
+    "kind": "count",
+    "gcol": "latitude",
+    "gval": "35.0"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    2,
+    4
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.talkingdata.events",
+    "canon": "bird.talkingdata.events",
+    "spec": 1,
+    "col": "latitude"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_talkingdata_events_f001",
+   "split": "test",
+   "reasoning_type": "comparison",
+   "shape": "filtered",
+   "question": "Does latitude = 32.0 or latitude = 0.0 account for more events records?",
+   "answer": "0.0",
+   "fact": "0.0 accounts for more events records than 32.0.",
+   "sql": "SELECT \"latitude\", COUNT(*) FROM \"events\" GROUP BY \"latitude\"",
+   "check": {
+    "kind": "comparison",
+    "metric": "count",
+    "gcol": "latitude",
+    "groups": [
+     "32.0",
+     "0.0"
+    ]
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.talkingdata.events",
+    "canon": "bird.talkingdata.events",
+    "spec": 1,
+    "col": "latitude"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_talkingdata_events_f002",
+   "split": "test",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many events records have longitude = 115.0?",
+   "answer": "8",
+   "fact": "The number of events records with longitude = 115.0 is 8.",
+   "sql": "SELECT COUNT(*) FROM \"events\" WHERE \"longitude\" = '115.0'",
+   "check": {
+    "kind": "count",
+    "gcol": "longitude",
+    "gval": "115.0"
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.talkingdata.events",
+    "canon": "bird.talkingdata.events",
+    "spec": 1,
+    "col": "longitude"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_talkingdata_events_f003",
+   "split": "test",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many events records have latitude = 30.0?",
+   "answer": "5",
+   "fact": "The number of events records with latitude = 30.0 is 5.",
+   "sql": "SELECT COUNT(*) FROM \"events\" WHERE \"latitude\" = '30.0'",
+   "check": {
+    "kind": "count",
+    "gcol": "latitude",
+    "gval": "30.0"
+   },
+   "evidence_segments": 2,
+   "evidence_segment_ids": [
+    1,
+    4
+   ],
+   "evidence_share": 0.5,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.talkingdata.events",
+    "canon": "bird.talkingdata.events",
+    "spec": 1,
+    "col": "latitude"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_talkingdata_events_f004",
+   "split": "test",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many events records have latitude = 33.0?",
+   "answer": "4",
+   "fact": "The number of events records with latitude = 33.0 is 4.",
+   "sql": "SELECT COUNT(*) FROM \"events\" WHERE \"latitude\" = '33.0'",
+   "check": {
+    "kind": "count",
+    "gcol": "latitude",
+    "gval": "33.0"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.talkingdata.events",
+    "canon": "bird.talkingdata.events",
+    "spec": 1,
+    "col": "latitude"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_talkingdata_events_f005",
+   "split": "test",
+   "reasoning_type": "comparison",
+   "shape": "filtered",
+   "question": "Does longitude = 114.0 or longitude = 108.0 account for more events records?",
+   "answer": "114.0",
+   "fact": "114.0 accounts for more events records than 108.0.",
+   "sql": "SELECT \"longitude\", COUNT(*) FROM \"events\" GROUP BY \"longitude\"",
+   "check": {
+    "kind": "comparison",
+    "metric": "count",
+    "gcol": "longitude",
+    "groups": [
+     "114.0",
+     "108.0"
+    ]
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.talkingdata.events",
+    "canon": "bird.talkingdata.events",
+    "spec": 1,
+    "col": "longitude"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_talkingdata_events_f006",
+   "split": "test",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many events records have longitude = 113.0?",
+   "answer": "3",
+   "fact": "The number of events records with longitude = 113.0 is 3.",
+   "sql": "SELECT COUNT(*) FROM \"events\" WHERE \"longitude\" = '113.0'",
+   "check": {
+    "kind": "count",
+    "gcol": "longitude",
+    "gval": "113.0"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    2,
+    4
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.talkingdata.events",
+    "canon": "bird.talkingdata.events",
+    "spec": 1,
+    "col": "longitude"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_talkingdata_events_f007",
+   "split": "test",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many events records have latitude = 23.0?",
+   "answer": "12",
+   "fact": "The number of events records with latitude = 23.0 is 12.",
+   "sql": "SELECT COUNT(*) FROM \"events\" WHERE \"latitude\" = '23.0'",
+   "check": {
+    "kind": "count",
+    "gcol": "latitude",
+    "gval": "23.0"
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.talkingdata.events",
+    "canon": "bird.talkingdata.events",
+    "spec": 1,
+    "col": "latitude"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_talkingdata_events_f008",
+   "split": "test",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many events records have latitude = 44.0?",
+   "answer": "3",
+   "fact": "The number of events records with latitude = 44.0 is 3.",
+   "sql": "SELECT COUNT(*) FROM \"events\" WHERE \"latitude\" = '44.0'",
+   "check": {
+    "kind": "count",
+    "gcol": "latitude",
+    "gval": "44.0"
+   },
+   "evidence_segments": 2,
+   "evidence_segment_ids": [
+    1,
+    3
+   ],
+   "evidence_share": 0.5,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.talkingdata.events",
+    "canon": "bird.talkingdata.events",
+    "spec": 1,
+    "col": "latitude"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_university_university_year_f000",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total student_staff_ratio of university_year records where pct_international_students = 11?",
+   "answer": "75.8",
+   "fact": "The total student_staff_ratio of university_year records where pct_international_students = 11 is 75.8.",
+   "sql": "SELECT SUM(\"student_staff_ratio\") FROM \"university_year\" WHERE \"pct_international_students\" = '11'",
+   "check": {
+    "kind": "sum",
+    "gcol": "pct_international_students",
+    "gval": "11",
+    "agg_col": "student_staff_ratio"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    2,
+    4
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.university.university_year",
+    "canon": "bird.university.university_year",
+    "spec": 1,
+    "col": "pct_international_students"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_university_university_year_f001",
+   "split": "train",
+   "reasoning_type": "comparison",
+   "shape": "filtered",
+   "question": "Which pct_female_students, 58 or 56, has the larger total student_staff_ratio in university_year?",
+   "answer": "56",
+   "fact": "56 has the larger total student_staff_ratio in university_year.",
+   "sql": "SELECT \"pct_female_students\", SUM(\"student_staff_ratio\") FROM \"university_year\" GROUP BY \"pct_female_students\"",
+   "check": {
+    "kind": "comparison",
+    "metric": "sum",
+    "gcol": "pct_female_students",
+    "groups": [
+     "58",
+     "56"
+    ],
+    "agg_col": "student_staff_ratio"
+   },
+   "evidence_segments": 2,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 0.5,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.university.university_year",
+    "canon": "bird.university.university_year",
+    "spec": 1,
+    "col": "pct_female_students"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_university_university_year_f002",
+   "split": "train",
+   "reasoning_type": "rank",
+   "shape": "filtered",
+   "question": "Which pct_international_students has the largest total student_staff_ratio in university_year?",
+   "answer": "10",
+   "fact": "10 has the largest total student_staff_ratio in university_year (115).",
+   "sql": "SELECT \"pct_international_students\", SUM(\"student_staff_ratio\") FROM \"university_year\" GROUP BY \"pct_international_students\" ORDER BY 2 DESC LIMIT 1",
+   "check": {
+    "kind": "rank",
+    "gcol": "pct_international_students",
+    "agg_col": "student_staff_ratio",
+    "answer_group": "10",
+    "answer_value": "115"
+   },
+   "evidence_segments": 2,
+   "evidence_segment_ids": [
+    2,
+    3
+   ],
+   "evidence_share": 0.5,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.university.university_year",
+    "canon": "bird.university.university_year",
+    "spec": 1,
+    "col": "pct_international_students"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_university_university_year_f003",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many university_year records have pct_female_students = 48?",
+   "answer": "8",
+   "fact": "The number of university_year records with pct_female_students = 48 is 8.",
+   "sql": "SELECT COUNT(*) FROM \"university_year\" WHERE \"pct_female_students\" = '48'",
+   "check": {
+    "kind": "count",
+    "gcol": "pct_female_students",
+    "gval": "48"
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.university.university_year",
+    "canon": "bird.university.university_year",
+    "spec": 1,
+    "col": "pct_female_students"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_university_university_year_f004",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total student_staff_ratio of university_year records where pct_international_students = 12?",
+   "answer": "112.9",
+   "fact": "The total student_staff_ratio of university_year records where pct_international_students = 12 is 112.9.",
+   "sql": "SELECT SUM(\"student_staff_ratio\") FROM \"university_year\" WHERE \"pct_international_students\" = '12'",
+   "check": {
+    "kind": "sum",
+    "gcol": "pct_international_students",
+    "gval": "12",
+    "agg_col": "student_staff_ratio"
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.university.university_year",
+    "canon": "bird.university.university_year",
+    "spec": 1,
+    "col": "pct_international_students"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_university_university_year_f005",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total student_staff_ratio of university_year records where pct_international_students = 9?",
+   "answer": "107.1",
+   "fact": "The total student_staff_ratio of university_year records where pct_international_students = 9 is 107.1.",
+   "sql": "SELECT SUM(\"student_staff_ratio\") FROM \"university_year\" WHERE \"pct_international_students\" = '9'",
+   "check": {
+    "kind": "sum",
+    "gcol": "pct_international_students",
+    "gval": "9",
+    "agg_col": "student_staff_ratio"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.university.university_year",
+    "canon": "bird.university.university_year",
+    "spec": 1,
+    "col": "pct_international_students"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_university_university_year_f006",
+   "split": "train",
+   "reasoning_type": "comparison",
+   "shape": "filtered",
+   "question": "Which pct_international_students, 14 or 35, has the larger total student_staff_ratio in university_year?",
+   "answer": "35",
+   "fact": "35 has the larger total student_staff_ratio in university_year.",
+   "sql": "SELECT \"pct_international_students\", SUM(\"student_staff_ratio\") FROM \"university_year\" GROUP BY \"pct_international_students\"",
+   "check": {
+    "kind": "comparison",
+    "metric": "sum",
+    "gcol": "pct_international_students",
+    "groups": [
+     "14",
+     "35"
+    ],
+    "agg_col": "student_staff_ratio"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.university.university_year",
+    "canon": "bird.university.university_year",
+    "spec": 1,
+    "col": "pct_international_students"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_university_university_year_f007",
+   "split": "train",
+   "reasoning_type": "rank",
+   "shape": "filtered",
+   "question": "Which pct_female_students has the largest total student_staff_ratio in university_year?",
+   "answer": "54",
+   "fact": "54 has the largest total student_staff_ratio in university_year (214.1).",
+   "sql": "SELECT \"pct_female_students\", SUM(\"student_staff_ratio\") FROM \"university_year\" GROUP BY \"pct_female_students\" ORDER BY 2 DESC LIMIT 1",
+   "check": {
+    "kind": "rank",
+    "gcol": "pct_female_students",
+    "agg_col": "student_staff_ratio",
+    "answer_group": "54",
+    "answer_value": "214.1"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    3,
+    4
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.university.university_year",
+    "canon": "bird.university.university_year",
+    "spec": 1,
+    "col": "pct_female_students"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_university_university_year_f008",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many university_year records have pct_international_students = 8?",
+   "answer": "4",
+   "fact": "The number of university_year records with pct_international_students = 8 is 4.",
+   "sql": "SELECT COUNT(*) FROM \"university_year\" WHERE \"pct_international_students\" = '8'",
+   "check": {
+    "kind": "count",
+    "gcol": "pct_international_students",
+    "gval": "8"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.university.university_year",
+    "canon": "bird.university.university_year",
+    "spec": 1,
+    "col": "pct_international_students"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_university_university_year_f009",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many university_year records have pct_female_students = 31?",
+   "answer": "3",
+   "fact": "The number of university_year records with pct_female_students = 31 is 3.",
+   "sql": "SELECT COUNT(*) FROM \"university_year\" WHERE \"pct_female_students\" = '31'",
+   "check": {
+    "kind": "count",
+    "gcol": "pct_female_students",
+    "gval": "31"
+   },
+   "evidence_segments": 2,
+   "evidence_segment_ids": [
+    1,
+    4
+   ],
+   "evidence_share": 0.5,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.university.university_year",
+    "canon": "bird.university.university_year",
+    "spec": 1,
+    "col": "pct_female_students"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_university_university_year_f010",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many university_year records have pct_international_students = 19?",
+   "answer": "4",
+   "fact": "The number of university_year records with pct_international_students = 19 is 4.",
+   "sql": "SELECT COUNT(*) FROM \"university_year\" WHERE \"pct_international_students\" = '19'",
+   "check": {
+    "kind": "count",
+    "gcol": "pct_international_students",
+    "gval": "19"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.university.university_year",
+    "canon": "bird.university.university_year",
+    "spec": 1,
+    "col": "pct_international_students"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_world_City_f000",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total Population of City records where CountryCode = BGD?",
+   "answer": "8569906",
+   "fact": "The total Population of City records where CountryCode = BGD is 8569906.",
+   "sql": "SELECT SUM(\"Population\") FROM \"City\" WHERE \"CountryCode\" = 'BGD'",
+   "check": {
+    "kind": "sum",
+    "gcol": "CountryCode",
+    "gval": "BGD",
+    "agg_col": "Population"
+   },
+   "evidence_segments": 2,
+   "evidence_segment_ids": [
+    2,
+    3
+   ],
+   "evidence_share": 0.5,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.world.City",
+    "canon": "bird.world.City",
+    "spec": 1,
+    "col": "CountryCode"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_world_City_f001",
+   "split": "train",
+   "reasoning_type": "comparison",
+   "shape": "filtered",
+   "question": "Which CountryCode, BOL or BWA, has the larger total Population in City?",
+   "answer": "BOL",
+   "fact": "BOL has the larger total Population in City.",
+   "sql": "SELECT \"CountryCode\", SUM(\"Population\") FROM \"City\" GROUP BY \"CountryCode\"",
+   "check": {
+    "kind": "comparison",
+    "metric": "sum",
+    "gcol": "CountryCode",
+    "groups": [
+     "BOL",
+     "BWA"
+    ],
+    "agg_col": "Population"
+   },
+   "evidence_segments": 2,
+   "evidence_segment_ids": [
+    3,
+    4
+   ],
+   "evidence_share": 0.5,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.world.City",
+    "canon": "bird.world.City",
+    "spec": 1,
+    "col": "CountryCode"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_world_City_f002",
+   "split": "train",
+   "reasoning_type": "rank",
+   "shape": "filtered",
+   "question": "Which CountryCode has the largest total Population in City?",
+   "answer": "BRA",
+   "fact": "BRA has the largest total Population in City (42627034).",
+   "sql": "SELECT \"CountryCode\", SUM(\"Population\") FROM \"City\" GROUP BY \"CountryCode\" ORDER BY 2 DESC LIMIT 1",
+   "check": {
+    "kind": "rank",
+    "gcol": "CountryCode",
+    "agg_col": "Population",
+    "answer_group": "BRA",
+    "answer_value": "42627034"
+   },
+   "evidence_segments": 1,
+   "evidence_segment_ids": [
+    4
+   ],
+   "evidence_share": 0.25,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.world.City",
+    "canon": "bird.world.City",
+    "spec": 1,
+    "col": "CountryCode"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_world_City_f003",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many City records have CountryCode = BEN?",
+   "answer": "4",
+   "fact": "The number of City records with CountryCode = BEN is 4.",
+   "sql": "SELECT COUNT(*) FROM \"City\" WHERE \"CountryCode\" = 'BEN'",
+   "check": {
+    "kind": "count",
+    "gcol": "CountryCode",
+    "gval": "BEN"
+   },
+   "evidence_segments": 1,
+   "evidence_segment_ids": [
+    3
+   ],
+   "evidence_share": 0.25,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.world.City",
+    "canon": "bird.world.City",
+    "spec": 1,
+    "col": "CountryCode"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_world_City_f004",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total Population of City records where CountryCode = ARG?",
+   "answer": "4688200",
+   "fact": "The total Population of City records where CountryCode = ARG is 4688200.",
+   "sql": "SELECT SUM(\"Population\") FROM \"City\" WHERE \"CountryCode\" = 'ARG'",
+   "check": {
+    "kind": "sum",
+    "gcol": "CountryCode",
+    "gval": "ARG",
+    "agg_col": "Population"
+   },
+   "evidence_segments": 1,
+   "evidence_segment_ids": [
+    1
+   ],
+   "evidence_share": 0.25,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.world.City",
+    "canon": "bird.world.City",
+    "spec": 1,
+    "col": "CountryCode"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_world_City_f005",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many City records have CountryCode = BIH?",
+   "answer": "3",
+   "fact": "The number of City records with CountryCode = BIH is 3.",
+   "sql": "SELECT COUNT(*) FROM \"City\" WHERE \"CountryCode\" = 'BIH'",
+   "check": {
+    "kind": "count",
+    "gcol": "CountryCode",
+    "gval": "BIH"
+   },
+   "evidence_segments": 1,
+   "evidence_segment_ids": [
+    4
+   ],
+   "evidence_share": 0.25,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.world.City",
+    "canon": "bird.world.City",
+    "spec": 1,
+    "col": "CountryCode"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_world_City_f006",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total Population of City records where CountryCode = ARM?",
+   "answer": "1633100",
+   "fact": "The total Population of City records where CountryCode = ARM is 1633100.",
+   "sql": "SELECT SUM(\"Population\") FROM \"City\" WHERE \"CountryCode\" = 'ARM'",
+   "check": {
+    "kind": "sum",
+    "gcol": "CountryCode",
+    "gval": "ARM",
+    "agg_col": "Population"
+   },
+   "evidence_segments": 1,
+   "evidence_segment_ids": [
+    1
+   ],
+   "evidence_share": 0.25,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.world.City",
+    "canon": "bird.world.City",
+    "spec": 1,
+    "col": "CountryCode"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_world_City_f007",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total Population of City records where CountryCode = BEL?",
+   "answer": "1609322",
+   "fact": "The total Population of City records where CountryCode = BEL is 1609322.",
+   "sql": "SELECT SUM(\"Population\") FROM \"City\" WHERE \"CountryCode\" = 'BEL'",
+   "check": {
+    "kind": "sum",
+    "gcol": "CountryCode",
+    "gval": "BEL",
+    "agg_col": "Population"
+   },
+   "evidence_segments": 1,
+   "evidence_segment_ids": [
+    3
+   ],
+   "evidence_share": 0.25,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.world.City",
+    "canon": "bird.world.City",
+    "spec": 1,
+    "col": "CountryCode"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_bird_world_City_f008",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total Population of City records where CountryCode = AZE?",
+   "answer": "2464000",
+   "fact": "The total Population of City records where CountryCode = AZE is 2464000.",
+   "sql": "SELECT SUM(\"Population\") FROM \"City\" WHERE \"CountryCode\" = 'AZE'",
+   "check": {
+    "kind": "sum",
+    "gcol": "CountryCode",
+    "gval": "AZE",
+    "agg_col": "Population"
+   },
+   "evidence_segments": 1,
+   "evidence_segment_ids": [
+    2
+   ],
+   "evidence_share": 0.25,
+   "difficulty": "easy",
+   "source": {
+    "table": "bird.world.City",
+    "canon": "bird.world.City",
+    "spec": 1,
+    "col": "CountryCode"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_spider_sakila_1_address_f000",
+   "split": "test",
+   "reasoning_type": "aggregation",
+   "shape": "whole_table",
+   "question": "How many address records are there?",
+   "answer": "124",
+   "fact": "The number of address records is 124.",
+   "sql": "SELECT COUNT(*) FROM \"address\"",
+   "check": {
+    "kind": "count_all"
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "spider.sakila_1.address",
+    "canon": "spider.sakila_1.address",
+    "spec": 1,
+    "col": null
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_spider_soccer_1_Player_f000",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total height of Player records where weight = 163?",
+   "answer": "723.9",
+   "fact": "The total height of Player records where weight = 163 is 723.9.",
+   "sql": "SELECT SUM(\"height\") FROM \"Player\" WHERE \"weight\" = '163'",
+   "check": {
+    "kind": "sum",
+    "gcol": "weight",
+    "gval": "163",
+    "agg_col": "height"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    2,
+    4
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "spider.soccer_1.Player",
+    "canon": "spider.soccer_1.Player",
+    "spec": 1,
+    "col": "weight"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_spider_soccer_1_Player_f001",
+   "split": "train",
+   "reasoning_type": "comparison",
+   "shape": "filtered",
+   "question": "Which weight, 159 or 185, has the larger total height in Player?",
+   "answer": "159",
+   "fact": "159 has the larger total height in Player.",
+   "sql": "SELECT \"weight\", SUM(\"height\") FROM \"Player\" GROUP BY \"weight\"",
+   "check": {
+    "kind": "comparison",
+    "metric": "sum",
+    "gcol": "weight",
+    "groups": [
+     "159",
+     "185"
+    ],
+    "agg_col": "height"
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "spider.soccer_1.Player",
+    "canon": "spider.soccer_1.Player",
+    "spec": 1,
+    "col": "weight"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_spider_soccer_1_Player_f002",
+   "split": "train",
+   "reasoning_type": "rank",
+   "shape": "filtered",
+   "question": "Which weight has the largest total height in Player?",
+   "answer": "165",
+   "fact": "165 has the largest total height in Player (2181.86).",
+   "sql": "SELECT \"weight\", SUM(\"height\") FROM \"Player\" GROUP BY \"weight\" ORDER BY 2 DESC LIMIT 1",
+   "check": {
+    "kind": "rank",
+    "gcol": "weight",
+    "agg_col": "height",
+    "answer_group": "165",
+    "answer_value": "2181.86"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    3,
+    4
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "spider.soccer_1.Player",
+    "canon": "spider.soccer_1.Player",
+    "spec": 1,
+    "col": "weight"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_spider_soccer_1_Player_f003",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total height of Player records where weight = 165?",
+   "answer": "2181.86",
+   "fact": "The total height of Player records where weight = 165 is 2181.86.",
+   "sql": "SELECT SUM(\"height\") FROM \"Player\" WHERE \"weight\" = '165'",
+   "check": {
+    "kind": "sum",
+    "gcol": "weight",
+    "gval": "165",
+    "agg_col": "height"
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "spider.soccer_1.Player",
+    "canon": "spider.soccer_1.Player",
+    "spec": 1,
+    "col": "weight"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_spider_soccer_1_Player_f004",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total height of Player records where weight = 161?",
+   "answer": "1414.78",
+   "fact": "The total height of Player records where weight = 161 is 1414.78.",
+   "sql": "SELECT SUM(\"height\") FROM \"Player\" WHERE \"weight\" = '161'",
+   "check": {
+    "kind": "sum",
+    "gcol": "weight",
+    "gval": "161",
+    "agg_col": "height"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "spider.soccer_1.Player",
+    "canon": "spider.soccer_1.Player",
+    "spec": 1,
+    "col": "weight"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_spider_soccer_1_Player_f005",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total height of Player records where weight = 179?",
+   "answer": "1074.42",
+   "fact": "The total height of Player records where weight = 179 is 1074.42.",
+   "sql": "SELECT SUM(\"height\") FROM \"Player\" WHERE \"weight\" = '179'",
+   "check": {
+    "kind": "sum",
+    "gcol": "weight",
+    "gval": "179",
+    "agg_col": "height"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "spider.soccer_1.Player",
+    "canon": "spider.soccer_1.Player",
+    "spec": 1,
+    "col": "weight"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_spider_soccer_1_Player_f006",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total height of Player records where weight = 176?",
+   "answer": "927.1",
+   "fact": "The total height of Player records where weight = 176 is 927.1.",
+   "sql": "SELECT SUM(\"height\") FROM \"Player\" WHERE \"weight\" = '176'",
+   "check": {
+    "kind": "sum",
+    "gcol": "weight",
+    "gval": "176",
+    "agg_col": "height"
+   },
+   "evidence_segments": 3,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3
+   ],
+   "evidence_share": 0.75,
+   "difficulty": "easy",
+   "source": {
+    "table": "spider.soccer_1.Player",
+    "canon": "spider.soccer_1.Player",
+    "spec": 1,
+    "col": "weight"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_spider_soccer_1_Player_f007",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "What is the total height of Player records where weight = 172?",
+   "answer": "1831.34",
+   "fact": "The total height of Player records where weight = 172 is 1831.34.",
+   "sql": "SELECT SUM(\"height\") FROM \"Player\" WHERE \"weight\" = '172'",
+   "check": {
+    "kind": "sum",
+    "gcol": "weight",
+    "gval": "172",
+    "agg_col": "height"
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "spider.soccer_1.Player",
+    "canon": "spider.soccer_1.Player",
+    "spec": 1,
+    "col": "weight"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_spider_soccer_1_Player_f008",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "filtered",
+   "question": "How many Player records have weight = 183?",
+   "answer": "4",
+   "fact": "The number of Player records with weight = 183 is 4.",
+   "sql": "SELECT COUNT(*) FROM \"Player\" WHERE \"weight\" = '183'",
+   "check": {
+    "kind": "count",
+    "gcol": "weight",
+    "gval": "183"
+   },
+   "evidence_segments": 2,
+   "evidence_segment_ids": [
+    2,
+    4
+   ],
+   "evidence_share": 0.5,
+   "difficulty": "easy",
+   "source": {
+    "table": "spider.soccer_1.Player",
+    "canon": "spider.soccer_1.Player",
+    "spec": 1,
+    "col": "weight"
+   },
+   "supp": true
+  },
+  {
+   "fact_id": "supp_spider_soccer_1_Team_f000",
+   "split": "train",
+   "reasoning_type": "aggregation",
+   "shape": "whole_table",
+   "question": "How many Team records are there?",
+   "answer": "136",
+   "fact": "The number of Team records is 136.",
+   "sql": "SELECT COUNT(*) FROM \"Team\"",
+   "check": {
+    "kind": "count_all"
+   },
+   "evidence_segments": 4,
+   "evidence_segment_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "evidence_share": 1.0,
+   "difficulty": "easy",
+   "source": {
+    "table": "spider.soccer_1.Team",
+    "canon": "spider.soccer_1.Team",
+    "spec": 1,
+    "col": null
+   },
+   "supp": true
+  }
+ ]
+}

@@ -1,0 +1,962 @@
+{
+ "doc_id": "bird_restaurant_generalinfo",
+ "uid": "bird.restaurant.generalinfo",
+ "split": "train",
+ "db": "restaurant",
+ "table": "generalinfo",
+ "src": "bird",
+ "cols": [
+  "label",
+  "food_type",
+  "city",
+  "review"
+ ],
+ "types": [
+  "TEXT",
+  "TEXT",
+  "TEXT",
+  "REAL"
+ ],
+ "window": {
+  "start": 137,
+  "n": 136
+ },
+ "rows_per_page": 34,
+ "n_rows": 136,
+ "n_cols": 4,
+ "rows": [
+  [
+   "peninsula fountain",
+   "american",
+   "palo alto",
+   "2.6"
+  ],
+  [
+   "q cafe billiards",
+   "american",
+   "palo alto",
+   "2.5"
+  ],
+  [
+   "stars palo alto",
+   "american",
+   "palo alto",
+   "2.6"
+  ],
+  [
+   "sundance mine company",
+   "american",
+   "palo alto",
+   "3.5"
+  ],
+  [
+   "the good earth",
+   "american",
+   "palo alto",
+   "2.2"
+  ],
+  [
+   "webster grill",
+   "american",
+   "piedmont",
+   "2.0"
+  ],
+  [
+   "the persimmon tree restraunt",
+   "american",
+   "pinole",
+   "2.7"
+  ],
+  [
+   "tommy's",
+   "american",
+   "pinole",
+   "2.0"
+  ],
+  [
+   "snooker pete's bar & grill",
+   "american",
+   "pittsburg",
+   "2.0"
+  ],
+  [
+   "coco's 63 walnut creek",
+   "american",
+   "pleasant hill",
+   "2.0"
+  ],
+  [
+   "denny's restaurant 162",
+   "american",
+   "pleasant hill",
+   "2.0"
+  ],
+  [
+   "jojo's restaurant",
+   "american",
+   "pleasant hill",
+   "2.0"
+  ],
+  [
+   "lyons restaurant",
+   "american",
+   "pleasant hill",
+   "2.0"
+  ],
+  [
+   "chili's",
+   "american",
+   "pleasanton",
+   "3.0"
+  ],
+  [
+   "denny's",
+   "american",
+   "pleasanton",
+   "2.0"
+  ],
+  [
+   "hungry hunter",
+   "american",
+   "pleasanton",
+   "3.4"
+  ],
+  [
+   "lyons restaurant",
+   "american",
+   "pleasanton",
+   "2.0"
+  ],
+  [
+   "velvet turtle",
+   "american",
+   "pleasanton",
+   "2.0"
+  ],
+  [
+   "big boy",
+   "american",
+   "richmond",
+   "2.0"
+  ],
+  [
+   "edie's cafe",
+   "american",
+   "richmond",
+   "2.0"
+  ],
+  [
+   "general store at marina bay",
+   "american",
+   "richmond",
+   "2.0"
+  ],
+  [
+   "great american hamburger & pie co.",
+   "american",
+   "richmond",
+   "2.0"
+  ],
+  [
+   "little louie's",
+   "american",
+   "richmond",
+   "2.5"
+  ],
+  [
+   "hungry hunter",
+   "american",
+   "south san francisco",
+   "2.0"
+  ],
+  [
+   "cheri's a family restaurant",
+   "american",
+   "saint helena",
+   "2.0"
+  ],
+  [
+   "spring street restaurant",
+   "american",
+   "saint helena",
+   "2.7"
+  ],
+  [
+   "chuck e cheeses",
+   "american",
+   "san bruno",
+   "2.0"
+  ],
+  [
+   "t g i  fridays",
+   "american",
+   "san bruno",
+   "2.3"
+  ],
+  [
+   "tgi fridays",
+   "american",
+   "san bruno",
+   "2.0"
+  ],
+  [
+   "amazing grace vegetarian restaurant",
+   "american",
+   "san francisco",
+   "2.0"
+  ],
+  [
+   "bullshead restaurant",
+   "american",
+   "san francisco",
+   "3.9"
+  ],
+  [
+   "cafe 222",
+   "american",
+   "san francisco",
+   "2.3"
+  ],
+  [
+   "ella's restaurant",
+   "american",
+   "san francisco",
+   "3.4"
+  ],
+  [
+   "fairmont crown buffet",
+   "american",
+   "san francisco",
+   "3.0"
+  ],
+  [
+   "fog city diner",
+   "american",
+   "san francisco",
+   "3.1"
+  ],
+  [
+   "harpoon louie's",
+   "american",
+   "san francisco",
+   "2.3"
+  ],
+  [
+   "harris' restaurant",
+   "american",
+   "san francisco",
+   "3.2"
+  ],
+  [
+   "huckleberry finn restaurant",
+   "american",
+   "san francisco",
+   "2.0"
+  ],
+  [
+   "izzy's steaks & chops",
+   "american",
+   "san francisco",
+   "4.0"
+  ],
+  [
+   "joe's cable car restaurant",
+   "american",
+   "san francisco",
+   "3.3"
+  ],
+  [
+   "lasavane west african restaurant & bar",
+   "american",
+   "san francisco",
+   "2.0"
+  ],
+  [
+   "m & m tavern",
+   "american",
+   "san francisco",
+   "2.0"
+  ],
+  [
+   "macarthur park restaurant",
+   "american",
+   "san francisco",
+   "3.0"
+  ],
+  [
+   "perry's",
+   "american",
+   "san francisco",
+   "3.0"
+  ],
+  [
+   "sabella & la torre",
+   "american",
+   "san francisco",
+   "2.7"
+  ],
+  [
+   "sugar broiler",
+   "american",
+   "san francisco",
+   "2.0"
+  ],
+  [
+   "up & down club",
+   "american",
+   "san francisco",
+   "3.3"
+  ],
+  [
+   "vince'south san francisco",
+   "american",
+   "san francisco",
+   "2.0"
+  ],
+  [
+   "broilerworks retaurants ltd",
+   "american",
+   "san jose",
+   "2.0"
+  ],
+  [
+   "california kitchen",
+   "american",
+   "san jose",
+   "2.0"
+  ],
+  [
+   "coco's",
+   "american",
+   "san jose",
+   "2.0"
+  ],
+  [
+   "enio's family restaurant",
+   "american",
+   "san jose",
+   "2.0"
+  ],
+  [
+   "hobee's montague exp",
+   "american",
+   "san jose",
+   "2.3"
+  ],
+  [
+   "hungry hunter",
+   "american",
+   "san jose",
+   "2.9"
+  ],
+  [
+   "jim's family restaurant",
+   "american",
+   "san jose",
+   "2.0"
+  ],
+  [
+   "marie callender's",
+   "american",
+   "san jose",
+   "2.0"
+  ],
+  [
+   "marie callender's pie shop",
+   "american",
+   "san jose",
+   "2.3"
+  ],
+  [
+   "marie callenders",
+   "american",
+   "san jose",
+   "2.3"
+  ],
+  [
+   "marriott family restaurants",
+   "american",
+   "san jose",
+   "2.0"
+  ],
+  [
+   "carrows hickory chip restauran",
+   "american",
+   "san leandro",
+   "2.0"
+  ],
+  [
+   "denny's restaurant",
+   "american",
+   "san leandro",
+   "2.0"
+  ],
+  [
+   "denny's restaurant",
+   "american",
+   "san leandro",
+   "2.0"
+  ],
+  [
+   "lyons restaurant",
+   "american",
+   "san leandro",
+   "2.0"
+  ],
+  [
+   "nicks family restaurant",
+   "american",
+   "san leandro",
+   "2.7"
+  ],
+  [
+   "california kitchen",
+   "american",
+   "san mateo",
+   "2.0"
+  ],
+  [
+   "t g i  fridays",
+   "american",
+   "san mateo",
+   "2.3"
+  ],
+  [
+   "friday's of california",
+   "american",
+   "san ramon",
+   "2.0"
+  ],
+  [
+   "mudd's",
+   "american",
+   "san ramon",
+   "3.8"
+  ],
+  [
+   "t g i  fridays",
+   "american",
+   "san ramon",
+   "2.3"
+  ],
+  [
+   "tommy t's",
+   "american",
+   "san ramon",
+   "2.3"
+  ],
+  [
+   "marriott family restaurants",
+   "american",
+   "santa clara",
+   "2.0"
+  ],
+  [
+   "mcneils bar & grill",
+   "american",
+   "santa clara",
+   "2.0"
+  ],
+  [
+   "the good earth",
+   "american",
+   "santa clara",
+   "2.0"
+  ],
+  [
+   "petes family restaurant",
+   "american",
+   "santa cruz",
+   "2.0"
+  ],
+  [
+   "pontiac grill",
+   "american",
+   "santa cruz",
+   "2.4"
+  ],
+  [
+   "mikayla at c.madrona",
+   "american",
+   "sausalito",
+   "3.4"
+  ],
+  [
+   "denny's",
+   "american",
+   "suisun city",
+   "2.0"
+  ],
+  [
+   "golden grill restaurant",
+   "american",
+   "suisun city",
+   "2.0"
+  ],
+  [
+   "mullins pub & grill",
+   "american",
+   "suisun city",
+   "2.3"
+  ],
+  [
+   "country gourmet &",
+   "american",
+   "sunnyvale",
+   "3.0"
+  ],
+  [
+   "silver spoon cafe",
+   "american",
+   "sunnyvale",
+   "2.0"
+  ],
+  [
+   "silver spoon cafe",
+   "american",
+   "sunnyvale",
+   "2.0"
+  ],
+  [
+   "sunnyvale cattleman's",
+   "american",
+   "sunnyvale",
+   "2.7"
+  ],
+  [
+   "the silver spoon",
+   "american",
+   "sunnyvale",
+   "2.0"
+  ],
+  [
+   "carrows hickory chip restauran",
+   "american",
+   "union city",
+   "2.0"
+  ],
+  [
+   "zaida's filipino-american cuis",
+   "american",
+   "union city",
+   "2.0"
+  ],
+  [
+   "denny's restaurant",
+   "american",
+   "vallejo",
+   "2.0"
+  ],
+  [
+   "denny's restaurant",
+   "american",
+   "vallejo",
+   "2.0"
+  ],
+  [
+   "jamerican cuisine",
+   "american",
+   "vallejo",
+   "2.0"
+  ],
+  [
+   "lyons restaurant",
+   "american",
+   "vallejo",
+   "2.0"
+  ],
+  [
+   "rod's hickory pit restaurant",
+   "american",
+   "vallejo",
+   "2.0"
+  ],
+  [
+   "tommy's",
+   "american",
+   "vallejo",
+   "2.0"
+  ],
+  [
+   "western restaurant",
+   "american",
+   "vallejo",
+   "2.0"
+  ],
+  [
+   "abernathy's restaurant",
+   "american",
+   "walnut creek",
+   "2.0"
+  ],
+  [
+   "buttercup kitchen",
+   "american",
+   "walnut creek",
+   "2.3"
+  ],
+  [
+   "copper skillet",
+   "american",
+   "walnut creek",
+   "2.0"
+  ],
+  [
+   "crogan's bar & grill",
+   "american",
+   "walnut creek",
+   "2.3"
+  ],
+  [
+   "denny's restaurant",
+   "american",
+   "walnut creek",
+   "2.0"
+  ],
+  [
+   "lyons restaurant",
+   "american",
+   "walnut creek",
+   "1.7"
+  ],
+  [
+   "marie callenders-walnut creek",
+   "american",
+   "walnut creek",
+   "2.0"
+  ],
+  [
+   "vic stewarts",
+   "american",
+   "walnut creek",
+   "2.5"
+  ],
+  [
+   "yountville bar & grill",
+   "american",
+   "yountville",
+   "2.0"
+  ],
+  [
+   "barbary coast",
+   "american",
+   "san francisco",
+   "2.8"
+  ],
+  [
+   "california cafe",
+   "american",
+   "los gatos",
+   "3.6"
+  ],
+  [
+   "hawthorne lane",
+   "american",
+   "san francisco",
+   "4.3"
+  ],
+  [
+   "boulevard",
+   "american",
+   "san francisco",
+   "4.0"
+  ],
+  [
+   "tgi fridays",
+   "american",
+   "oakland",
+   "1.5"
+  ],
+  [
+   "gate five",
+   "american",
+   "sausalito",
+   "2.8"
+  ],
+  [
+   "cacti bar and mesquite grill",
+   "american",
+   "novato",
+   "3.3"
+  ],
+  [
+   "lark creek cafe",
+   "american",
+   "walnut creek",
+   "3.1"
+  ],
+  [
+   "the house",
+   "american",
+   "san francisco",
+   "3.9"
+  ],
+  [
+   "sylvia's country kitchen",
+   "american",
+   "antioch",
+   "2.7"
+  ],
+  [
+   "spurs",
+   "american",
+   "byron",
+   "2.5"
+  ],
+  [
+   "baker's square",
+   "american",
+   "napa",
+   "2.0"
+  ],
+  [
+   "bakers square restaurant & pie shop",
+   "american",
+   "rohnert park",
+   "2.0"
+  ],
+  [
+   "bakers square restaurant & pie shop",
+   "american",
+   "santa rosa",
+   "1.7"
+  ],
+  [
+   "checkers pizza & frozen yogurt",
+   "american",
+   "santa rosa",
+   "2.0"
+  ],
+  [
+   "marios family restaurant",
+   "american",
+   "santa rosa",
+   "2.0"
+  ],
+  [
+   "union hotel restaurant",
+   "american",
+   "sebastopol",
+   "2.0"
+  ],
+  [
+   "bakers square restaurant & pie",
+   "american",
+   "san francisco",
+   "2.0"
+  ],
+  [
+   "bakers square restaurant & pies",
+   "american",
+   "san bruno",
+   "3.0"
+  ],
+  [
+   "dunville market",
+   "american",
+   "hollister",
+   "2.7"
+  ],
+  [
+   "flames",
+   "american",
+   "san jose",
+   "2.3"
+  ],
+  [
+   "birk's",
+   "american",
+   "santa clara",
+   "2.3"
+  ],
+  [
+   "mixx-an american bistro",
+   "american",
+   "santa rosa",
+   "2.8"
+  ],
+  [
+   "empire tap room",
+   "american",
+   "palo alto",
+   "3.1"
+  ],
+  [
+   "94th aero squadron",
+   "american",
+   "san jose",
+   "3.0"
+  ],
+  [
+   "t.g.i.friday",
+   "american",
+   "pleasanton",
+   "2.8"
+  ],
+  [
+   "applebees",
+   "american",
+   "livermore",
+   "2.3"
+  ],
+  [
+   "pleasanton hotel",
+   "american",
+   "pleasanton",
+   "3.5"
+  ],
+  [
+   "sky kitchen",
+   "american",
+   "san carlos",
+   "2.0"
+  ],
+  [
+   "peggy sue's",
+   "american",
+   "san jose",
+   "2.0"
+  ],
+  [
+   "harbor 15",
+   "american",
+   "san rafael",
+   "2.0"
+  ],
+  [
+   "pearl's cafe",
+   "american",
+   "fremont",
+   "3.2"
+  ],
+  [
+   "banta inn",
+   "american",
+   "banta",
+   "2.0"
+  ],
+  [
+   "green mill inn",
+   "american",
+   "pengrove",
+   "2.7"
+  ]
+ ],
+ "layouts": {
+  "base": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P1_drop_header": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P2_drop_key": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P6_col_drift": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P5_header_orphan": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 0
+   },
+   {
+    "page": 2,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 3,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 4,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 5,
+    "lo": 102,
+    "hi": 136
+   }
+  ]
+ }
+}

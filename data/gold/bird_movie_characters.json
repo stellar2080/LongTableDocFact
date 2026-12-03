@@ -1,0 +1,1238 @@
+{
+ "doc_id": "bird_movie_characters",
+ "uid": "bird.movie.characters",
+ "split": "train",
+ "db": "movie",
+ "table": "characters",
+ "src": "bird",
+ "cols": [
+  "MovieID",
+  "ActorID",
+  "Character Name",
+  "creditOrder",
+  "pay",
+  "screentime"
+ ],
+ "types": [
+  "INTEGER",
+  "INTEGER",
+  "TEXT",
+  "INTEGER",
+  "TEXT",
+  "TEXT"
+ ],
+ "window": {
+  "start": 62,
+  "n": 136
+ },
+ "rows_per_page": 34,
+ "n_rows": 136,
+ "n_cols": 6,
+ "rows": [
+  [
+   "8",
+   "61",
+   "Mr. Nolan",
+   "9",
+   null,
+   null
+  ],
+  [
+   "9",
+   "62",
+   "Gil",
+   "1",
+   null,
+   null
+  ],
+  [
+   "9",
+   "63",
+   "Karen",
+   "2",
+   null,
+   null
+  ],
+  [
+   "9",
+   "64",
+   "Helen",
+   "3",
+   null,
+   null
+  ],
+  [
+   "9",
+   "65",
+   "Frank",
+   "4",
+   null,
+   null
+  ],
+  [
+   "9",
+   "66",
+   "Nathan",
+   "5",
+   null,
+   null
+  ],
+  [
+   "9",
+   "67",
+   "Larry",
+   "6",
+   null,
+   null
+  ],
+  [
+   "9",
+   "68",
+   "Julie",
+   "7",
+   null,
+   null
+  ],
+  [
+   "9",
+   "69",
+   "Tod",
+   "8",
+   null,
+   null
+  ],
+  [
+   "9",
+   "70",
+   "Susan",
+   "9",
+   null,
+   null
+  ],
+  [
+   "10",
+   "71",
+   "Martin Riggs",
+   "1",
+   null,
+   null
+  ],
+  [
+   "10",
+   "72",
+   "Roger Murtaugh",
+   "2",
+   null,
+   null
+  ],
+  [
+   "10",
+   "73",
+   "Leo Getz",
+   "3",
+   null,
+   null
+  ],
+  [
+   "10",
+   "74",
+   "Arjen Rudd",
+   "4",
+   null,
+   null
+  ],
+  [
+   "10",
+   "75",
+   "Pieter Vorstedt",
+   "5",
+   null,
+   null
+  ],
+  [
+   "10",
+   "76",
+   "Rika Van Den Haas",
+   "6",
+   null,
+   null
+  ],
+  [
+   "10",
+   "77",
+   "Trish Murtaugh",
+   "7",
+   null,
+   null
+  ],
+  [
+   "10",
+   "78",
+   "Rianne Murtaugh",
+   "8",
+   null,
+   null
+  ],
+  [
+   "10",
+   "79",
+   "Captain Murphy",
+   "9",
+   null,
+   null
+  ],
+  [
+   "11",
+   "80",
+   "Oliver Rose",
+   "1",
+   null,
+   null
+  ],
+  [
+   "11",
+   "81",
+   "Barbara Rose",
+   "2",
+   null,
+   null
+  ],
+  [
+   "11",
+   "82",
+   "Gavin D'Amato",
+   "3",
+   null,
+   null
+  ],
+  [
+   "11",
+   "83",
+   "Susan",
+   "4",
+   null,
+   null
+  ],
+  [
+   "11",
+   "84",
+   "Josh at 17",
+   "5",
+   null,
+   null
+  ],
+  [
+   "11",
+   "85",
+   "Carolyn at 17",
+   "6",
+   null,
+   null
+  ],
+  [
+   "11",
+   "86",
+   "Harry Thurmont",
+   "7",
+   null,
+   null
+  ],
+  [
+   "11",
+   "87",
+   "Jason Larrabee",
+   "8",
+   null,
+   null
+  ],
+  [
+   "11",
+   "88",
+   "Man in Chair",
+   "9",
+   null,
+   null
+  ],
+  [
+   "12",
+   "89",
+   "Clark",
+   "1",
+   null,
+   null
+  ],
+  [
+   "12",
+   "90",
+   "Ellen",
+   "2",
+   null,
+   null
+  ],
+  [
+   "12",
+   "91",
+   "Audrey",
+   "3",
+   null,
+   null
+  ],
+  [
+   "12",
+   "92",
+   "Rusty",
+   "4",
+   null,
+   null
+  ],
+  [
+   "12",
+   "93",
+   "Clark, Sr.",
+   "5",
+   null,
+   null
+  ],
+  [
+   "12",
+   "94",
+   "Nora",
+   "6",
+   null,
+   null
+  ],
+  [
+   "12",
+   "95",
+   "Art",
+   "7",
+   null,
+   null
+  ],
+  [
+   "12",
+   "96",
+   "Francis",
+   "8",
+   null,
+   null
+  ],
+  [
+   "12",
+   "97",
+   "Cousin Eddie Johnson",
+   "9",
+   null,
+   null
+  ],
+  [
+   "13",
+   "66",
+   "Wayne Szalinski",
+   "1",
+   null,
+   null
+  ],
+  [
+   "13",
+   "98",
+   "Big Russ Thompson",
+   "2",
+   null,
+   null
+  ],
+  [
+   "13",
+   "99",
+   "Diane Szalinski",
+   "3",
+   null,
+   null
+  ],
+  [
+   "13",
+   "100",
+   "Mae Thompson",
+   "4",
+   null,
+   null
+  ],
+  [
+   "13",
+   "101",
+   "Little Russ Thompson",
+   "5",
+   null,
+   null
+  ],
+  [
+   "13",
+   "102",
+   "Ron Thompson",
+   "6",
+   null,
+   null
+  ],
+  [
+   "13",
+   "103",
+   "Amy Szalinski",
+   "7",
+   null,
+   null
+  ],
+  [
+   "13",
+   "104",
+   "Nick Szalinski",
+   "8",
+   null,
+   null
+  ],
+  [
+   "13",
+   "105",
+   "Tommy Pervis",
+   "9",
+   null,
+   null
+  ],
+  [
+   "14",
+   "106",
+   "Batman",
+   "1",
+   null,
+   "0:32:30"
+  ],
+  [
+   "14",
+   "107",
+   "Joker",
+   "2",
+   null,
+   "0:32:15"
+  ],
+  [
+   "14",
+   "108",
+   "Vicki Vale",
+   "3",
+   null,
+   "0:29:00"
+  ],
+  [
+   "14",
+   "109",
+   "Alexander Knox",
+   "4",
+   null,
+   "0:08:45"
+  ],
+  [
+   "14",
+   "110",
+   "Commissioner Gordon",
+   "5",
+   null,
+   "0:04:30"
+  ],
+  [
+   "14",
+   "111",
+   "Harvey Dent",
+   "6",
+   null,
+   "0:02:45"
+  ],
+  [
+   "14",
+   "112",
+   "Alfred",
+   "7",
+   null,
+   "0:04:15"
+  ],
+  [
+   "14",
+   "113",
+   "Grissom",
+   "8",
+   null,
+   "0:03:30"
+  ],
+  [
+   "14",
+   "114",
+   "Alicia",
+   "9",
+   null,
+   null
+  ],
+  [
+   "15",
+   "115",
+   "Dr. Peter Venkman",
+   "1",
+   null,
+   null
+  ],
+  [
+   "15",
+   "12",
+   "Dr. Raymond Stantz",
+   "2",
+   null,
+   null
+  ],
+  [
+   "15",
+   "116",
+   "Dana Barrett",
+   "3",
+   null,
+   null
+  ],
+  [
+   "15",
+   "117",
+   "Dr. Egon Spengler",
+   "4",
+   null,
+   null
+  ],
+  [
+   "15",
+   "66",
+   "Louis Tully",
+   "5",
+   null,
+   null
+  ],
+  [
+   "15",
+   "118",
+   "Winston Zeddemore",
+   "6",
+   null,
+   null
+  ],
+  [
+   "15",
+   "119",
+   "Janine Melnitz",
+   "7",
+   null,
+   null
+  ],
+  [
+   "15",
+   "120",
+   "Dr. Janosz Poha",
+   "8",
+   null,
+   null
+  ],
+  [
+   "15",
+   "121",
+   "The Judge",
+   "9",
+   null,
+   null
+  ],
+  [
+   "16",
+   "122",
+   "Louis",
+   "1",
+   null,
+   null
+  ],
+  [
+   "16",
+   "123",
+   "Eric",
+   "2",
+   null,
+   null
+  ],
+  [
+   "16",
+   "124",
+   "Ariel",
+   "3",
+   null,
+   null
+  ],
+  [
+   "16",
+   "125",
+   "Ursula",
+   "4",
+   null,
+   null
+  ],
+  [
+   "16",
+   "126",
+   "Flotsam",
+   "5",
+   null,
+   null
+  ],
+  [
+   "16",
+   "127",
+   "Scuttle",
+   "6",
+   null,
+   null
+  ],
+  [
+   "16",
+   "128",
+   "Flounder",
+   "7",
+   null,
+   null
+  ],
+  [
+   "16",
+   "129",
+   "Triton",
+   "8",
+   null,
+   null
+  ],
+  [
+   "16",
+   "130",
+   "Carlotta",
+   "9",
+   null,
+   null
+  ],
+  [
+   "17",
+   "131",
+   "Marty McFly",
+   "1",
+   null,
+   null
+  ],
+  [
+   "17",
+   "132",
+   "Doctor Emmett Brown",
+   "2",
+   null,
+   null
+  ],
+  [
+   "17",
+   "133",
+   "Lorraine",
+   "3",
+   null,
+   null
+  ],
+  [
+   "17",
+   "134",
+   "Biff Tannen",
+   "4",
+   null,
+   null
+  ],
+  [
+   "17",
+   "135",
+   "Jennifer",
+   "5",
+   null,
+   null
+  ],
+  [
+   "17",
+   "136",
+   "Strickland",
+   "6",
+   null,
+   null
+  ],
+  [
+   "17",
+   "137",
+   "George McFly",
+   "7",
+   null,
+   null
+  ],
+  [
+   "17",
+   "138",
+   "3-D",
+   "8",
+   null,
+   null
+  ],
+  [
+   "17",
+   "139",
+   "Match",
+   "9",
+   null,
+   null
+  ],
+  [
+   "18",
+   "140",
+   "Indiana Jones",
+   "1",
+   null,
+   null
+  ],
+  [
+   "18",
+   "141",
+   "Professor Henry Jones",
+   "2",
+   null,
+   null
+  ],
+  [
+   "18",
+   "142",
+   "Marcus Brody",
+   "3",
+   null,
+   null
+  ],
+  [
+   "18",
+   "143",
+   "Elsa",
+   "4",
+   null,
+   null
+  ],
+  [
+   "18",
+   "144",
+   "Sallah",
+   "5",
+   null,
+   null
+  ],
+  [
+   "18",
+   "145",
+   "Walter Donovan",
+   "6",
+   null,
+   null
+  ],
+  [
+   "18",
+   "146",
+   "Young Indy",
+   "7",
+   null,
+   null
+  ],
+  [
+   "18",
+   "147",
+   "Vogel",
+   "8",
+   null,
+   null
+  ],
+  [
+   "18",
+   "148",
+   "Kazim",
+   "9",
+   null,
+   null
+  ],
+  [
+   "20",
+   "149",
+   "M'Lynn Eatenton",
+   "1",
+   null,
+   null
+  ],
+  [
+   "20",
+   "150",
+   "Truvy Jones",
+   "2",
+   null,
+   null
+  ],
+  [
+   "20",
+   "151",
+   "Ouiser Boudreaux",
+   "3",
+   null,
+   null
+  ],
+  [
+   "20",
+   "152",
+   "Annelle Dupuy Desoto",
+   "4",
+   null,
+   null
+  ],
+  [
+   "20",
+   "3",
+   "Clairee Belcher",
+   "5",
+   null,
+   null
+  ],
+  [
+   "20",
+   "153",
+   "Shelby Eatenton Latcherie",
+   "6",
+   null,
+   null
+  ],
+  [
+   "20",
+   "154",
+   "Drum Eatenton",
+   "7",
+   null,
+   null
+  ],
+  [
+   "20",
+   "155",
+   "Spud Jones",
+   "8",
+   null,
+   null
+  ],
+  [
+   "20",
+   "156",
+   "Jackson Latcherie",
+   "9",
+   null,
+   null
+  ],
+  [
+   "22",
+   "157",
+   "April O'Neil",
+   "1",
+   null,
+   null
+  ],
+  [
+   "22",
+   "158",
+   "Casey Jones",
+   "2",
+   null,
+   null
+  ],
+  [
+   "22",
+   "159",
+   "Raphael (voice)",
+   "3",
+   null,
+   null
+  ],
+  [
+   "22",
+   "160",
+   "Leonardo",
+   "4",
+   null,
+   null
+  ],
+  [
+   "22",
+   "161",
+   "Leonardo",
+   "5",
+   null,
+   null
+  ],
+  [
+   "22",
+   "162",
+   "Donatello",
+   "6",
+   null,
+   null
+  ],
+  [
+   "22",
+   "163",
+   "Donatello",
+   "7",
+   null,
+   null
+  ],
+  [
+   "22",
+   "164",
+   "Michaelangelo",
+   "8",
+   null,
+   null
+  ],
+  [
+   "22",
+   "165",
+   "Michaelangelo",
+   "9",
+   null,
+   null
+  ],
+  [
+   "23",
+   "166",
+   "Edward Lewis",
+   "1",
+   null,
+   null
+  ],
+  [
+   "23",
+   "153",
+   "Vivian Ward",
+   "2",
+   null,
+   null
+  ],
+  [
+   "23",
+   "167",
+   "James Morse",
+   "3",
+   null,
+   null
+  ],
+  [
+   "23",
+   "168",
+   "Philip Stuckey",
+   "4",
+   null,
+   null
+  ],
+  [
+   "23",
+   "169",
+   "Kit De Luca",
+   "5",
+   null,
+   null
+  ],
+  [
+   "23",
+   "170",
+   "David Morse",
+   "6",
+   null,
+   null
+  ],
+  [
+   "23",
+   "171",
+   "Elizabeth Stuckey",
+   "7",
+   null,
+   null
+  ],
+  [
+   "23",
+   "172",
+   "Bridget",
+   "8",
+   null,
+   null
+  ],
+  [
+   "23",
+   "173",
+   "Barney Thompson",
+   "9",
+   null,
+   null
+  ],
+  [
+   "24",
+   "174",
+   "Kimble",
+   "1",
+   null,
+   null
+  ],
+  [
+   "24",
+   "175",
+   "Joyce",
+   "2",
+   null,
+   null
+  ],
+  [
+   "24",
+   "176",
+   "Phoebe",
+   "3",
+   null,
+   null
+  ],
+  [
+   "24",
+   "177",
+   "Miss Schlowski",
+   "4",
+   null,
+   null
+  ],
+  [
+   "24",
+   "178",
+   "Crisp",
+   "5",
+   null,
+   null
+  ],
+  [
+   "24",
+   "179",
+   "Eleanor Crisp",
+   "6",
+   null,
+   null
+  ],
+  [
+   "24",
+   "180",
+   "Dominic",
+   "7",
+   null,
+   null
+  ],
+  [
+   "24",
+   "181",
+   "Dominic",
+   "8",
+   null,
+   null
+  ],
+  [
+   "24",
+   "182",
+   "Sylvester's Mother",
+   "9",
+   null,
+   null
+  ],
+  [
+   "25",
+   "39",
+   "Kevin",
+   "1",
+   null,
+   null
+  ],
+  [
+   "25",
+   "73",
+   "Harry",
+   "2",
+   null,
+   null
+  ],
+  [
+   "25",
+   "183",
+   "Marv",
+   "3",
+   null,
+   null
+  ],
+  [
+   "25",
+   "184",
+   "Peter",
+   "4",
+   null,
+   null
+  ],
+  [
+   "25",
+   "185",
+   "Marley",
+   "5",
+   null,
+   null
+  ],
+  [
+   "25",
+   "186",
+   "Kate",
+   "6",
+   null,
+   null
+  ],
+  [
+   "25",
+   "187",
+   "Linnie",
+   "7",
+   null,
+   null
+  ],
+  [
+   "25",
+   "188",
+   "Buzz",
+   "8",
+   null,
+   null
+  ],
+  [
+   "25",
+   "189",
+   "Uncle Frank",
+   "9",
+   null,
+   null
+  ]
+ ],
+ "layouts": {
+  "base": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P1_drop_header": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P2_drop_key": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P6_col_drift": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P5_header_orphan": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 0
+   },
+   {
+    "page": 2,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 3,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 4,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 5,
+    "lo": 102,
+    "hi": 136
+   }
+  ]
+ }
+}

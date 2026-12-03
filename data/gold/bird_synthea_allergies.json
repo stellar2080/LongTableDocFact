@@ -1,0 +1,1174 @@
+{
+ "doc_id": "bird_synthea_allergies",
+ "uid": "bird.synthea.allergies",
+ "split": "train",
+ "db": "synthea",
+ "table": "allergies",
+ "src": "bird",
+ "cols": [
+  "START",
+  "STOP",
+  "PATIENT",
+  "ENCOUNTER",
+  "CODE",
+  "DESCRIPTION"
+ ],
+ "types": [
+  "TEXT",
+  "TEXT",
+  "TEXT",
+  "TEXT",
+  "INTEGER",
+  "TEXT"
+ ],
+ "window": {
+  "start": 150,
+  "n": 128
+ },
+ "rows_per_page": 32,
+ "n_rows": 128,
+ "n_cols": 6,
+ "rows": [
+  [
+   "6/6/16",
+   null,
+   "dcaeb448-6a7d-4c64-9d43-0a9390d26013",
+   "a637ec29-749d-4853-a0eb-6368db662f40",
+   "300913006",
+   "Shellfish allergy"
+  ],
+  [
+   "6/6/16",
+   null,
+   "dcaeb448-6a7d-4c64-9d43-0a9390d26013",
+   "a637ec29-749d-4853-a0eb-6368db662f40",
+   "418689008",
+   "Allergy to grass pollen"
+  ],
+  [
+   "6/6/16",
+   null,
+   "dcaeb448-6a7d-4c64-9d43-0a9390d26013",
+   "a637ec29-749d-4853-a0eb-6368db662f40",
+   "232347008",
+   "Dander (animal) allergy"
+  ],
+  [
+   "6/6/16",
+   null,
+   "dcaeb448-6a7d-4c64-9d43-0a9390d26013",
+   "a637ec29-749d-4853-a0eb-6368db662f40",
+   "232350006",
+   "House dust mite allergy"
+  ],
+  [
+   "6/6/16",
+   null,
+   "dcaeb448-6a7d-4c64-9d43-0a9390d26013",
+   "a637ec29-749d-4853-a0eb-6368db662f40",
+   "419474003",
+   "Allergy to mould"
+  ],
+  [
+   "6/6/16",
+   null,
+   "dcaeb448-6a7d-4c64-9d43-0a9390d26013",
+   "a637ec29-749d-4853-a0eb-6368db662f40",
+   "424213003",
+   "Allergy to bee venom"
+  ],
+  [
+   "4/12/64",
+   null,
+   "abe7ef60-0c44-4ff7-8935-fc0c521fa613",
+   "1f52d0b7-9f74-462a-8702-77092b16e6be",
+   "419474003",
+   "Allergy to mould"
+  ],
+  [
+   "12/30/36",
+   null,
+   "a4a67345-d7e5-4246-8e06-ed043a9764e2",
+   "eac97d52-097f-4a60-a066-5d79e139c437",
+   "300913006",
+   "Shellfish allergy"
+  ],
+  [
+   "7/10/06",
+   null,
+   "9ec3c4fc-2b10-46dc-a766-8c4fe82c2332",
+   "1a7fb6a8-de8c-4dd9-a3f6-ab406f8613bf",
+   "91935009",
+   "Allergy to peanuts"
+  ],
+  [
+   "7/10/06",
+   null,
+   "9ec3c4fc-2b10-46dc-a766-8c4fe82c2332",
+   "1a7fb6a8-de8c-4dd9-a3f6-ab406f8613bf",
+   "91934008",
+   "Allergy to nut"
+  ],
+  [
+   "7/10/06",
+   null,
+   "9ec3c4fc-2b10-46dc-a766-8c4fe82c2332",
+   "1a7fb6a8-de8c-4dd9-a3f6-ab406f8613bf",
+   "420174000",
+   "Allergy to wheat"
+  ],
+  [
+   "7/10/06",
+   null,
+   "9ec3c4fc-2b10-46dc-a766-8c4fe82c2332",
+   "1a7fb6a8-de8c-4dd9-a3f6-ab406f8613bf",
+   "419263009",
+   "Allergy to tree pollen"
+  ],
+  [
+   "7/10/06",
+   null,
+   "9ec3c4fc-2b10-46dc-a766-8c4fe82c2332",
+   "1a7fb6a8-de8c-4dd9-a3f6-ab406f8613bf",
+   "418689008",
+   "Allergy to grass pollen"
+  ],
+  [
+   "7/10/06",
+   null,
+   "9ec3c4fc-2b10-46dc-a766-8c4fe82c2332",
+   "1a7fb6a8-de8c-4dd9-a3f6-ab406f8613bf",
+   "232347008",
+   "Dander (animal) allergy"
+  ],
+  [
+   "7/10/06",
+   null,
+   "9ec3c4fc-2b10-46dc-a766-8c4fe82c2332",
+   "1a7fb6a8-de8c-4dd9-a3f6-ab406f8613bf",
+   "232350006",
+   "House dust mite allergy"
+  ],
+  [
+   "7/10/06",
+   null,
+   "9ec3c4fc-2b10-46dc-a766-8c4fe82c2332",
+   "1a7fb6a8-de8c-4dd9-a3f6-ab406f8613bf",
+   "419474003",
+   "Allergy to mould"
+  ],
+  [
+   "7/10/06",
+   null,
+   "9ec3c4fc-2b10-46dc-a766-8c4fe82c2332",
+   "1a7fb6a8-de8c-4dd9-a3f6-ab406f8613bf",
+   "424213003",
+   "Allergy to bee venom"
+  ],
+  [
+   "7/10/06",
+   null,
+   "9ec3c4fc-2b10-46dc-a766-8c4fe82c2332",
+   "1a7fb6a8-de8c-4dd9-a3f6-ab406f8613bf",
+   "300916003",
+   "Latex allergy"
+  ],
+  [
+   "2/27/44",
+   null,
+   "d085c47c-e280-4297-9ebc-fdf7321b9960",
+   "c35bf005-6bc1-4f9a-b39b-7dd8942c69a2",
+   "300913006",
+   "Shellfish allergy"
+  ],
+  [
+   "12/19/43",
+   null,
+   "0573a385-9603-4fed-9922-c1182b580b4c",
+   "5737e3a9-a455-44cd-9232-bd12b30f05cc",
+   "418689008",
+   "Allergy to grass pollen"
+  ],
+  [
+   "12/19/43",
+   null,
+   "0573a385-9603-4fed-9922-c1182b580b4c",
+   "5737e3a9-a455-44cd-9232-bd12b30f05cc",
+   "232347008",
+   "Dander (animal) allergy"
+  ],
+  [
+   "4/9/66",
+   null,
+   "6059a250-fc18-4b64-bf6d-967848ae252e",
+   "100cb766-bb07-4d29-ada8-521d116bc5c2",
+   "418689008",
+   "Allergy to grass pollen"
+  ],
+  [
+   "4/9/66",
+   null,
+   "6059a250-fc18-4b64-bf6d-967848ae252e",
+   "100cb766-bb07-4d29-ada8-521d116bc5c2",
+   "424213003",
+   "Allergy to bee venom"
+  ],
+  [
+   "4/9/66",
+   null,
+   "6059a250-fc18-4b64-bf6d-967848ae252e",
+   "100cb766-bb07-4d29-ada8-521d116bc5c2",
+   "300916003",
+   "Latex allergy"
+  ],
+  [
+   "4/26/68",
+   null,
+   "f12b31fa-02ff-4c7e-b49b-597b9a4a7d6b",
+   "b03151ad-cfdd-400b-bf32-b0843dc5634a",
+   "91934008",
+   "Allergy to nut"
+  ],
+  [
+   "4/26/68",
+   null,
+   "f12b31fa-02ff-4c7e-b49b-597b9a4a7d6b",
+   "b03151ad-cfdd-400b-bf32-b0843dc5634a",
+   "419263009",
+   "Allergy to tree pollen"
+  ],
+  [
+   "4/26/68",
+   null,
+   "f12b31fa-02ff-4c7e-b49b-597b9a4a7d6b",
+   "b03151ad-cfdd-400b-bf32-b0843dc5634a",
+   "232347008",
+   "Dander (animal) allergy"
+  ],
+  [
+   "4/26/68",
+   null,
+   "f12b31fa-02ff-4c7e-b49b-597b9a4a7d6b",
+   "b03151ad-cfdd-400b-bf32-b0843dc5634a",
+   "232350006",
+   "House dust mite allergy"
+  ],
+  [
+   "4/26/68",
+   null,
+   "f12b31fa-02ff-4c7e-b49b-597b9a4a7d6b",
+   "b03151ad-cfdd-400b-bf32-b0843dc5634a",
+   "419474003",
+   "Allergy to mould"
+  ],
+  [
+   "6/5/17",
+   null,
+   "2ad29b71-144b-4c02-9b6b-644a6c8c09bb",
+   "92535a45-17d9-47fa-a9b2-875390b139c4",
+   "417532002",
+   "Allergy to fish"
+  ],
+  [
+   "11/22/56",
+   null,
+   "d3e36d07-d962-414d-bd6a-01db0065d159",
+   "c6a3e97c-436b-45b5-8c3b-a07ede2cb178",
+   "300913006",
+   "Shellfish allergy"
+  ],
+  [
+   "11/22/56",
+   null,
+   "d3e36d07-d962-414d-bd6a-01db0065d159",
+   "c6a3e97c-436b-45b5-8c3b-a07ede2cb178",
+   "419263009",
+   "Allergy to tree pollen"
+  ],
+  [
+   "11/22/55",
+   null,
+   "95a37592-7e13-4067-88d4-8540f873c858",
+   "0f451ad1-b20b-4671-bba2-0406654882d5",
+   "91934008",
+   "Allergy to nut"
+  ],
+  [
+   "1/6/21",
+   null,
+   "b3531890-0a38-4168-a404-00b06111e8fb",
+   "ecd1d1c8-8a0a-4b78-98ff-9214b94b6079",
+   "91935009",
+   "Allergy to peanuts"
+  ],
+  [
+   "2/21/13",
+   null,
+   "6e8b250f-3ce4-442c-96d7-08786c74a966",
+   "bf15bd84-1d19-4103-97c9-b8e64c09699f",
+   "300913006",
+   "Shellfish allergy"
+  ],
+  [
+   "2/21/13",
+   null,
+   "6e8b250f-3ce4-442c-96d7-08786c74a966",
+   "bf15bd84-1d19-4103-97c9-b8e64c09699f",
+   "91930004",
+   "Allergy to eggs"
+  ],
+  [
+   "2/21/13",
+   null,
+   "6e8b250f-3ce4-442c-96d7-08786c74a966",
+   "bf15bd84-1d19-4103-97c9-b8e64c09699f",
+   "419263009",
+   "Allergy to tree pollen"
+  ],
+  [
+   "2/21/13",
+   null,
+   "6e8b250f-3ce4-442c-96d7-08786c74a966",
+   "bf15bd84-1d19-4103-97c9-b8e64c09699f",
+   "418689008",
+   "Allergy to grass pollen"
+  ],
+  [
+   "2/21/13",
+   null,
+   "6e8b250f-3ce4-442c-96d7-08786c74a966",
+   "bf15bd84-1d19-4103-97c9-b8e64c09699f",
+   "232347008",
+   "Dander (animal) allergy"
+  ],
+  [
+   "2/21/13",
+   null,
+   "6e8b250f-3ce4-442c-96d7-08786c74a966",
+   "bf15bd84-1d19-4103-97c9-b8e64c09699f",
+   "232350006",
+   "House dust mite allergy"
+  ],
+  [
+   "2/21/13",
+   null,
+   "6e8b250f-3ce4-442c-96d7-08786c74a966",
+   "bf15bd84-1d19-4103-97c9-b8e64c09699f",
+   "419474003",
+   "Allergy to mould"
+  ],
+  [
+   "2/21/13",
+   null,
+   "6e8b250f-3ce4-442c-96d7-08786c74a966",
+   "bf15bd84-1d19-4103-97c9-b8e64c09699f",
+   "424213003",
+   "Allergy to bee venom"
+  ],
+  [
+   "10/14/73",
+   null,
+   "d6561c64-9f8f-433d-be69-7e4055a8a3e2",
+   "b922c62d-b537-4b09-be32-a929757230fd",
+   "91930004",
+   "Allergy to eggs"
+  ],
+  [
+   "10/14/73",
+   null,
+   "d6561c64-9f8f-433d-be69-7e4055a8a3e2",
+   "b922c62d-b537-4b09-be32-a929757230fd",
+   "419263009",
+   "Allergy to tree pollen"
+  ],
+  [
+   "10/14/73",
+   null,
+   "d6561c64-9f8f-433d-be69-7e4055a8a3e2",
+   "b922c62d-b537-4b09-be32-a929757230fd",
+   "418689008",
+   "Allergy to grass pollen"
+  ],
+  [
+   "10/14/73",
+   null,
+   "d6561c64-9f8f-433d-be69-7e4055a8a3e2",
+   "b922c62d-b537-4b09-be32-a929757230fd",
+   "232347008",
+   "Dander (animal) allergy"
+  ],
+  [
+   "10/14/73",
+   null,
+   "d6561c64-9f8f-433d-be69-7e4055a8a3e2",
+   "b922c62d-b537-4b09-be32-a929757230fd",
+   "419474003",
+   "Allergy to mould"
+  ],
+  [
+   "7/7/40",
+   null,
+   "23071b13-4b39-4f41-8082-b78097ab2a74",
+   "2924cf80-6a72-4b7d-bb4a-7542e9005759",
+   "300913006",
+   "Shellfish allergy"
+  ],
+  [
+   "6/2/10",
+   null,
+   "8ba68805-5b3d-4fff-bf89-8c2999a313c0",
+   "6a735d53-83ab-4232-9c15-1d3bcf2475ac",
+   "417532002",
+   "Allergy to fish"
+  ],
+  [
+   "6/2/10",
+   null,
+   "8ba68805-5b3d-4fff-bf89-8c2999a313c0",
+   "6a735d53-83ab-4232-9c15-1d3bcf2475ac",
+   "91930004",
+   "Allergy to eggs"
+  ],
+  [
+   "6/2/10",
+   null,
+   "8ba68805-5b3d-4fff-bf89-8c2999a313c0",
+   "6a735d53-83ab-4232-9c15-1d3bcf2475ac",
+   "419263009",
+   "Allergy to tree pollen"
+  ],
+  [
+   "6/2/10",
+   null,
+   "8ba68805-5b3d-4fff-bf89-8c2999a313c0",
+   "6a735d53-83ab-4232-9c15-1d3bcf2475ac",
+   "418689008",
+   "Allergy to grass pollen"
+  ],
+  [
+   "6/2/10",
+   null,
+   "8ba68805-5b3d-4fff-bf89-8c2999a313c0",
+   "6a735d53-83ab-4232-9c15-1d3bcf2475ac",
+   "232347008",
+   "Dander (animal) allergy"
+  ],
+  [
+   "6/2/10",
+   null,
+   "8ba68805-5b3d-4fff-bf89-8c2999a313c0",
+   "6a735d53-83ab-4232-9c15-1d3bcf2475ac",
+   "232350006",
+   "House dust mite allergy"
+  ],
+  [
+   "6/2/10",
+   null,
+   "8ba68805-5b3d-4fff-bf89-8c2999a313c0",
+   "6a735d53-83ab-4232-9c15-1d3bcf2475ac",
+   "419474003",
+   "Allergy to mould"
+  ],
+  [
+   "1/13/75",
+   null,
+   "2d13177b-3b5f-499f-9dbb-d3c05bb99edf",
+   "7b08de3b-2f4c-4340-8610-8df810dd926b",
+   "232350006",
+   "House dust mite allergy"
+  ],
+  [
+   "1/13/75",
+   null,
+   "2d13177b-3b5f-499f-9dbb-d3c05bb99edf",
+   "7b08de3b-2f4c-4340-8610-8df810dd926b",
+   "300916003",
+   "Latex allergy"
+  ],
+  [
+   "4/9/14",
+   null,
+   "fb8233e5-bb4d-420b-ba06-7fd51be685bb",
+   "b72e7a29-e750-4370-8361-016d80094a41",
+   "300913006",
+   "Shellfish allergy"
+  ],
+  [
+   "4/9/14",
+   null,
+   "fb8233e5-bb4d-420b-ba06-7fd51be685bb",
+   "b72e7a29-e750-4370-8361-016d80094a41",
+   "419263009",
+   "Allergy to tree pollen"
+  ],
+  [
+   "4/9/14",
+   null,
+   "fb8233e5-bb4d-420b-ba06-7fd51be685bb",
+   "b72e7a29-e750-4370-8361-016d80094a41",
+   "418689008",
+   "Allergy to grass pollen"
+  ],
+  [
+   "4/9/14",
+   null,
+   "fb8233e5-bb4d-420b-ba06-7fd51be685bb",
+   "b72e7a29-e750-4370-8361-016d80094a41",
+   "232347008",
+   "Dander (animal) allergy"
+  ],
+  [
+   "4/9/14",
+   null,
+   "fb8233e5-bb4d-420b-ba06-7fd51be685bb",
+   "b72e7a29-e750-4370-8361-016d80094a41",
+   "232350006",
+   "House dust mite allergy"
+  ],
+  [
+   "4/9/14",
+   null,
+   "fb8233e5-bb4d-420b-ba06-7fd51be685bb",
+   "b72e7a29-e750-4370-8361-016d80094a41",
+   "419474003",
+   "Allergy to mould"
+  ],
+  [
+   "4/9/14",
+   null,
+   "fb8233e5-bb4d-420b-ba06-7fd51be685bb",
+   "b72e7a29-e750-4370-8361-016d80094a41",
+   "300916003",
+   "Latex allergy"
+  ],
+  [
+   "10/14/26",
+   null,
+   "ca1a0f1e-0739-4fb6-a706-24bdc0a8f5b0",
+   "0fea584c-176c-4e5b-877b-184968af9e25",
+   "91934008",
+   "Allergy to nut"
+  ],
+  [
+   "10/14/26",
+   null,
+   "ca1a0f1e-0739-4fb6-a706-24bdc0a8f5b0",
+   "0fea584c-176c-4e5b-877b-184968af9e25",
+   "419263009",
+   "Allergy to tree pollen"
+  ],
+  [
+   "10/6/06",
+   null,
+   "0a51828e-c916-46d8-b950-1b4ea9adf68b",
+   "b992d4a0-1f46-4c32-9625-b166540a4873",
+   "91934008",
+   "Allergy to nut"
+  ],
+  [
+   "10/6/06",
+   null,
+   "0a51828e-c916-46d8-b950-1b4ea9adf68b",
+   "b992d4a0-1f46-4c32-9625-b166540a4873",
+   "420174000",
+   "Allergy to wheat"
+  ],
+  [
+   "10/6/06",
+   null,
+   "0a51828e-c916-46d8-b950-1b4ea9adf68b",
+   "b992d4a0-1f46-4c32-9625-b166540a4873",
+   "91930004",
+   "Allergy to eggs"
+  ],
+  [
+   "10/6/06",
+   null,
+   "0a51828e-c916-46d8-b950-1b4ea9adf68b",
+   "b992d4a0-1f46-4c32-9625-b166540a4873",
+   "425525006",
+   "Allergy to dairy product"
+  ],
+  [
+   "10/6/06",
+   null,
+   "0a51828e-c916-46d8-b950-1b4ea9adf68b",
+   "b992d4a0-1f46-4c32-9625-b166540a4873",
+   "419263009",
+   "Allergy to tree pollen"
+  ],
+  [
+   "10/6/06",
+   null,
+   "0a51828e-c916-46d8-b950-1b4ea9adf68b",
+   "b992d4a0-1f46-4c32-9625-b166540a4873",
+   "418689008",
+   "Allergy to grass pollen"
+  ],
+  [
+   "10/6/06",
+   null,
+   "0a51828e-c916-46d8-b950-1b4ea9adf68b",
+   "b992d4a0-1f46-4c32-9625-b166540a4873",
+   "232347008",
+   "Dander (animal) allergy"
+  ],
+  [
+   "10/6/06",
+   null,
+   "0a51828e-c916-46d8-b950-1b4ea9adf68b",
+   "b992d4a0-1f46-4c32-9625-b166540a4873",
+   "232350006",
+   "House dust mite allergy"
+  ],
+  [
+   "10/6/06",
+   null,
+   "0a51828e-c916-46d8-b950-1b4ea9adf68b",
+   "b992d4a0-1f46-4c32-9625-b166540a4873",
+   "419474003",
+   "Allergy to mould"
+  ],
+  [
+   "5/14/11",
+   null,
+   "c366da60-5570-420a-acc1-928f658dc8c0",
+   "6211b627-77f3-4664-a1ef-05edf85c9df4",
+   "417532002",
+   "Allergy to fish"
+  ],
+  [
+   "5/14/11",
+   null,
+   "c366da60-5570-420a-acc1-928f658dc8c0",
+   "6211b627-77f3-4664-a1ef-05edf85c9df4",
+   "425525006",
+   "Allergy to dairy product"
+  ],
+  [
+   "5/14/11",
+   null,
+   "c366da60-5570-420a-acc1-928f658dc8c0",
+   "6211b627-77f3-4664-a1ef-05edf85c9df4",
+   "419263009",
+   "Allergy to tree pollen"
+  ],
+  [
+   "5/14/11",
+   null,
+   "c366da60-5570-420a-acc1-928f658dc8c0",
+   "6211b627-77f3-4664-a1ef-05edf85c9df4",
+   "418689008",
+   "Allergy to grass pollen"
+  ],
+  [
+   "5/14/11",
+   null,
+   "c366da60-5570-420a-acc1-928f658dc8c0",
+   "6211b627-77f3-4664-a1ef-05edf85c9df4",
+   "232347008",
+   "Dander (animal) allergy"
+  ],
+  [
+   "5/14/11",
+   null,
+   "c366da60-5570-420a-acc1-928f658dc8c0",
+   "6211b627-77f3-4664-a1ef-05edf85c9df4",
+   "232350006",
+   "House dust mite allergy"
+  ],
+  [
+   "5/14/11",
+   null,
+   "c366da60-5570-420a-acc1-928f658dc8c0",
+   "6211b627-77f3-4664-a1ef-05edf85c9df4",
+   "419474003",
+   "Allergy to mould"
+  ],
+  [
+   "12/15/24",
+   null,
+   "90d86c98-0694-47b6-af52-f57bcd9eaab2",
+   "881662a1-b4c9-4b16-9d84-7113aa5877bc",
+   "300913006",
+   "Shellfish allergy"
+  ],
+  [
+   "12/15/24",
+   null,
+   "90d86c98-0694-47b6-af52-f57bcd9eaab2",
+   "881662a1-b4c9-4b16-9d84-7113aa5877bc",
+   "232347008",
+   "Dander (animal) allergy"
+  ],
+  [
+   "11/12/35",
+   null,
+   "92c74a33-2ccb-4420-b8dc-3f9b70a0f4d2",
+   "667ab9bd-f5ab-4494-bdf4-17bf9b33742e",
+   "91935009",
+   "Allergy to peanuts"
+  ],
+  [
+   "11/3/74",
+   null,
+   "0e9afc8b-c602-4372-a1e3-e94f49b0f6ce",
+   "700864e0-7c12-4518-897a-caf10de9ae9d",
+   "419263009",
+   "Allergy to tree pollen"
+  ],
+  [
+   "11/3/74",
+   null,
+   "0e9afc8b-c602-4372-a1e3-e94f49b0f6ce",
+   "700864e0-7c12-4518-897a-caf10de9ae9d",
+   "418689008",
+   "Allergy to grass pollen"
+  ],
+  [
+   "11/3/74",
+   null,
+   "0e9afc8b-c602-4372-a1e3-e94f49b0f6ce",
+   "700864e0-7c12-4518-897a-caf10de9ae9d",
+   "232347008",
+   "Dander (animal) allergy"
+  ],
+  [
+   "11/3/74",
+   null,
+   "0e9afc8b-c602-4372-a1e3-e94f49b0f6ce",
+   "700864e0-7c12-4518-897a-caf10de9ae9d",
+   "232350006",
+   "House dust mite allergy"
+  ],
+  [
+   "11/3/74",
+   null,
+   "0e9afc8b-c602-4372-a1e3-e94f49b0f6ce",
+   "700864e0-7c12-4518-897a-caf10de9ae9d",
+   "419474003",
+   "Allergy to mould"
+  ],
+  [
+   "11/13/18",
+   null,
+   "f06bccac-a832-44d7-adbf-d77f3db13a41",
+   "518295e6-d80f-4cda-aff0-ca631ccb403f",
+   "300913006",
+   "Shellfish allergy"
+  ],
+  [
+   "12/15/83",
+   null,
+   "dfbd564e-cf52-447b-8a85-30cc5e1656b8",
+   "101e269a-0e4f-40ff-918f-2e7ebb033f28",
+   "91935009",
+   "Allergy to peanuts"
+  ],
+  [
+   "12/15/83",
+   null,
+   "dfbd564e-cf52-447b-8a85-30cc5e1656b8",
+   "101e269a-0e4f-40ff-918f-2e7ebb033f28",
+   "300913006",
+   "Shellfish allergy"
+  ],
+  [
+   "12/15/83",
+   null,
+   "dfbd564e-cf52-447b-8a85-30cc5e1656b8",
+   "101e269a-0e4f-40ff-918f-2e7ebb033f28",
+   "419263009",
+   "Allergy to tree pollen"
+  ],
+  [
+   "12/15/83",
+   null,
+   "dfbd564e-cf52-447b-8a85-30cc5e1656b8",
+   "101e269a-0e4f-40ff-918f-2e7ebb033f28",
+   "418689008",
+   "Allergy to grass pollen"
+  ],
+  [
+   "12/15/83",
+   null,
+   "dfbd564e-cf52-447b-8a85-30cc5e1656b8",
+   "101e269a-0e4f-40ff-918f-2e7ebb033f28",
+   "232347008",
+   "Dander (animal) allergy"
+  ],
+  [
+   "12/15/83",
+   null,
+   "dfbd564e-cf52-447b-8a85-30cc5e1656b8",
+   "101e269a-0e4f-40ff-918f-2e7ebb033f28",
+   "232350006",
+   "House dust mite allergy"
+  ],
+  [
+   "12/24/34",
+   null,
+   "f7208391-f9dd-4185-82b2-f0d6f04d6149",
+   "fbbe3412-ba70-4637-93e2-dea2e1b4cf12",
+   "300913006",
+   "Shellfish allergy"
+  ],
+  [
+   "12/24/34",
+   null,
+   "f7208391-f9dd-4185-82b2-f0d6f04d6149",
+   "fbbe3412-ba70-4637-93e2-dea2e1b4cf12",
+   "419474003",
+   "Allergy to mould"
+  ],
+  [
+   "1/4/17",
+   null,
+   "96f96aaa-9f39-44e4-b8f4-7703893300a3",
+   "d19f262d-28af-47b7-a899-07292efc1b12",
+   "91935009",
+   "Allergy to peanuts"
+  ],
+  [
+   "1/4/17",
+   null,
+   "96f96aaa-9f39-44e4-b8f4-7703893300a3",
+   "d19f262d-28af-47b7-a899-07292efc1b12",
+   "300913006",
+   "Shellfish allergy"
+  ],
+  [
+   "1/4/17",
+   null,
+   "96f96aaa-9f39-44e4-b8f4-7703893300a3",
+   "d19f262d-28af-47b7-a899-07292efc1b12",
+   "420174000",
+   "Allergy to wheat"
+  ],
+  [
+   "1/4/17",
+   null,
+   "96f96aaa-9f39-44e4-b8f4-7703893300a3",
+   "d19f262d-28af-47b7-a899-07292efc1b12",
+   "419263009",
+   "Allergy to tree pollen"
+  ],
+  [
+   "1/4/17",
+   null,
+   "96f96aaa-9f39-44e4-b8f4-7703893300a3",
+   "d19f262d-28af-47b7-a899-07292efc1b12",
+   "418689008",
+   "Allergy to grass pollen"
+  ],
+  [
+   "1/4/17",
+   null,
+   "96f96aaa-9f39-44e4-b8f4-7703893300a3",
+   "d19f262d-28af-47b7-a899-07292efc1b12",
+   "232347008",
+   "Dander (animal) allergy"
+  ],
+  [
+   "1/4/17",
+   null,
+   "96f96aaa-9f39-44e4-b8f4-7703893300a3",
+   "d19f262d-28af-47b7-a899-07292efc1b12",
+   "232350006",
+   "House dust mite allergy"
+  ],
+  [
+   "1/4/17",
+   null,
+   "96f96aaa-9f39-44e4-b8f4-7703893300a3",
+   "d19f262d-28af-47b7-a899-07292efc1b12",
+   "419474003",
+   "Allergy to mould"
+  ],
+  [
+   "5/30/56",
+   null,
+   "bb526c1b-6e39-4662-968c-32a4381371a6",
+   "97d165fc-6376-4c15-b59f-5ac07243cb8a",
+   "232350006",
+   "House dust mite allergy"
+  ],
+  [
+   "11/23/60",
+   null,
+   "44c77449-072b-4559-8608-dc28f4647379",
+   "002c4e2d-f9ff-4502-8818-fedaef3f02c3",
+   "91935009",
+   "Allergy to peanuts"
+  ],
+  [
+   "11/23/60",
+   null,
+   "44c77449-072b-4559-8608-dc28f4647379",
+   "002c4e2d-f9ff-4502-8818-fedaef3f02c3",
+   "425525006",
+   "Allergy to dairy product"
+  ],
+  [
+   "11/23/60",
+   null,
+   "44c77449-072b-4559-8608-dc28f4647379",
+   "002c4e2d-f9ff-4502-8818-fedaef3f02c3",
+   "419263009",
+   "Allergy to tree pollen"
+  ],
+  [
+   "11/23/60",
+   null,
+   "44c77449-072b-4559-8608-dc28f4647379",
+   "002c4e2d-f9ff-4502-8818-fedaef3f02c3",
+   "418689008",
+   "Allergy to grass pollen"
+  ],
+  [
+   "11/23/60",
+   null,
+   "44c77449-072b-4559-8608-dc28f4647379",
+   "002c4e2d-f9ff-4502-8818-fedaef3f02c3",
+   "232347008",
+   "Dander (animal) allergy"
+  ],
+  [
+   "11/23/60",
+   null,
+   "44c77449-072b-4559-8608-dc28f4647379",
+   "002c4e2d-f9ff-4502-8818-fedaef3f02c3",
+   "232350006",
+   "House dust mite allergy"
+  ],
+  [
+   "11/23/60",
+   null,
+   "44c77449-072b-4559-8608-dc28f4647379",
+   "002c4e2d-f9ff-4502-8818-fedaef3f02c3",
+   "419474003",
+   "Allergy to mould"
+  ],
+  [
+   "7/27/51",
+   null,
+   "777054f0-44b8-4e39-8c57-442fa9e3ee64",
+   "c3a815f2-584d-4f4c-b155-067d45f3333c",
+   "91930004",
+   "Allergy to eggs"
+  ],
+  [
+   "6/4/04",
+   null,
+   "7e5ec0c2-f269-48ad-b057-3338744d6290",
+   "c3a8c1b0-7961-4f5d-b183-3f3f36c6a5de",
+   "91935009",
+   "Allergy to peanuts"
+  ],
+  [
+   "6/4/04",
+   null,
+   "7e5ec0c2-f269-48ad-b057-3338744d6290",
+   "c3a8c1b0-7961-4f5d-b183-3f3f36c6a5de",
+   "91934008",
+   "Allergy to nut"
+  ],
+  [
+   "6/4/04",
+   null,
+   "7e5ec0c2-f269-48ad-b057-3338744d6290",
+   "c3a8c1b0-7961-4f5d-b183-3f3f36c6a5de",
+   "417532002",
+   "Allergy to fish"
+  ],
+  [
+   "6/4/04",
+   null,
+   "7e5ec0c2-f269-48ad-b057-3338744d6290",
+   "c3a8c1b0-7961-4f5d-b183-3f3f36c6a5de",
+   "300913006",
+   "Shellfish allergy"
+  ],
+  [
+   "6/4/04",
+   null,
+   "7e5ec0c2-f269-48ad-b057-3338744d6290",
+   "c3a8c1b0-7961-4f5d-b183-3f3f36c6a5de",
+   "419263009",
+   "Allergy to tree pollen"
+  ],
+  [
+   "6/4/04",
+   null,
+   "7e5ec0c2-f269-48ad-b057-3338744d6290",
+   "c3a8c1b0-7961-4f5d-b183-3f3f36c6a5de",
+   "418689008",
+   "Allergy to grass pollen"
+  ],
+  [
+   "6/4/04",
+   null,
+   "7e5ec0c2-f269-48ad-b057-3338744d6290",
+   "c3a8c1b0-7961-4f5d-b183-3f3f36c6a5de",
+   "232347008",
+   "Dander (animal) allergy"
+  ],
+  [
+   "6/4/04",
+   null,
+   "7e5ec0c2-f269-48ad-b057-3338744d6290",
+   "c3a8c1b0-7961-4f5d-b183-3f3f36c6a5de",
+   "232350006",
+   "House dust mite allergy"
+  ],
+  [
+   "6/4/04",
+   null,
+   "7e5ec0c2-f269-48ad-b057-3338744d6290",
+   "c3a8c1b0-7961-4f5d-b183-3f3f36c6a5de",
+   "419474003",
+   "Allergy to mould"
+  ],
+  [
+   "6/4/04",
+   null,
+   "7e5ec0c2-f269-48ad-b057-3338744d6290",
+   "c3a8c1b0-7961-4f5d-b183-3f3f36c6a5de",
+   "424213003",
+   "Allergy to bee venom"
+  ],
+  [
+   "5/29/85",
+   null,
+   "690feab6-69b0-46e3-99ff-f8f94ec50af3",
+   "aa8dc9bb-2983-418e-b1af-55db51cb955d",
+   "417532002",
+   "Allergy to fish"
+  ],
+  [
+   "5/29/85",
+   null,
+   "690feab6-69b0-46e3-99ff-f8f94ec50af3",
+   "aa8dc9bb-2983-418e-b1af-55db51cb955d",
+   "419263009",
+   "Allergy to tree pollen"
+  ]
+ ],
+ "layouts": {
+  "base": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 32
+   },
+   {
+    "page": 2,
+    "lo": 32,
+    "hi": 64
+   },
+   {
+    "page": 3,
+    "lo": 64,
+    "hi": 96
+   },
+   {
+    "page": 4,
+    "lo": 96,
+    "hi": 128
+   }
+  ],
+  "P1_drop_header": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 32
+   },
+   {
+    "page": 2,
+    "lo": 32,
+    "hi": 64
+   },
+   {
+    "page": 3,
+    "lo": 64,
+    "hi": 96
+   },
+   {
+    "page": 4,
+    "lo": 96,
+    "hi": 128
+   }
+  ],
+  "P2_drop_key": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 32
+   },
+   {
+    "page": 2,
+    "lo": 32,
+    "hi": 64
+   },
+   {
+    "page": 3,
+    "lo": 64,
+    "hi": 96
+   },
+   {
+    "page": 4,
+    "lo": 96,
+    "hi": 128
+   }
+  ],
+  "P6_col_drift": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 32
+   },
+   {
+    "page": 2,
+    "lo": 32,
+    "hi": 64
+   },
+   {
+    "page": 3,
+    "lo": 64,
+    "hi": 96
+   },
+   {
+    "page": 4,
+    "lo": 96,
+    "hi": 128
+   }
+  ],
+  "P5_header_orphan": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 0
+   },
+   {
+    "page": 2,
+    "lo": 0,
+    "hi": 32
+   },
+   {
+    "page": 3,
+    "lo": 32,
+    "hi": 64
+   },
+   {
+    "page": 4,
+    "lo": 64,
+    "hi": 96
+   },
+   {
+    "page": 5,
+    "lo": 96,
+    "hi": 128
+   }
+  ]
+ }
+}

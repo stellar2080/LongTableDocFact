@@ -1,0 +1,1238 @@
+{
+ "doc_id": "bird_mondial_geo_country",
+ "uid": "bird.mondial_geo.country",
+ "split": "train",
+ "db": "mondial_geo",
+ "table": "country",
+ "src": "bird",
+ "cols": [
+  "Name",
+  "Code",
+  "Capital",
+  "Province",
+  "Area",
+  "Population"
+ ],
+ "types": [
+  "TEXT",
+  "TEXT",
+  "TEXT",
+  "TEXT",
+  "REAL",
+  "INTEGER"
+ ],
+ "window": {
+  "start": 30,
+  "n": 136
+ },
+ "rows_per_page": 34,
+ "n_rows": 136,
+ "n_cols": 6,
+ "rows": [
+  [
+   "Cuba",
+   "C",
+   "Havana",
+   "Ciudad de la Habana",
+   "110860.0",
+   "10951334"
+  ],
+  [
+   "Cameroon",
+   "CAM",
+   "Yaounde",
+   "Centre",
+   "475440.0",
+   "14261557"
+  ],
+  [
+   "Cayman Islands",
+   "CAYM",
+   "George Town",
+   "Cayman Islands",
+   "262.0",
+   "49035"
+  ],
+  [
+   "Canada",
+   "CDN",
+   "Ottawa",
+   "Ontario",
+   "9976140.0",
+   "28820671"
+  ],
+  [
+   "Switzerland",
+   "CH",
+   "Bern",
+   "BE",
+   "41290.0",
+   "7207060"
+  ],
+  [
+   "Cote dIvoire",
+   "CI",
+   "Yamoussoukro",
+   "Cote dIvoire",
+   "322460.0",
+   "14762445"
+  ],
+  [
+   "Sri Lanka",
+   "CL",
+   "Colombo",
+   "Sri Lanka",
+   "65610.0",
+   "18553074"
+  ],
+  [
+   "Colombia",
+   "CO",
+   "Bogota",
+   "Santa Fe de Bogota, DC",
+   "1138910.0",
+   "36813161"
+  ],
+  [
+   "Cocos Islands",
+   "COCO",
+   "West Island",
+   "Cocos Islands",
+   "14.0",
+   "596"
+  ],
+  [
+   "Comoros",
+   "COM",
+   "Moroni",
+   "Comoros",
+   "2170.0",
+   "569237"
+  ],
+  [
+   "Cook Islands",
+   "COOK",
+   "Avarua",
+   "Cook Islands",
+   "240.0",
+   "11870"
+  ],
+  [
+   "Costa Rica",
+   "CR",
+   "San Jose",
+   "San Jose",
+   "51100.0",
+   "3463083"
+  ],
+  [
+   "Cape Verde",
+   "CV",
+   "Praia",
+   "Cape Verde",
+   "4030.0",
+   "449066"
+  ],
+  [
+   "Cyprus",
+   "CY",
+   "Nicosia",
+   "Cyprus",
+   "9251.0",
+   "744609"
+  ],
+  [
+   "Czech Republic",
+   "CZ",
+   "Prague",
+   "Praha",
+   "78703.0",
+   "10321120"
+  ],
+  [
+   "Germany",
+   "D",
+   "Berlin",
+   "Berlin",
+   "356910.0",
+   "83536115"
+  ],
+  [
+   "Djibouti",
+   "DJI",
+   "Djibouti",
+   "Djibouti",
+   "22000.0",
+   "427642"
+  ],
+  [
+   "Denmark",
+   "DK",
+   "Copenhagen",
+   "Denmark",
+   "43070.0",
+   "5249632"
+  ],
+  [
+   "Dominican Republic",
+   "DOM",
+   "Santo Domingo",
+   "Dominican Republic",
+   "48730.0",
+   "8088881"
+  ],
+  [
+   "Algeria",
+   "DZ",
+   "Algier",
+   "Algeria",
+   "2381740.0",
+   "29183032"
+  ],
+  [
+   "Spain",
+   "E",
+   "Madrid",
+   "Madrid",
+   "504750.0",
+   "39181114"
+  ],
+  [
+   "Kenya",
+   "EAK",
+   "Nairobi",
+   "Nairobi",
+   "582650.0",
+   "28176686"
+  ],
+  [
+   "Tanzania",
+   "EAT",
+   "Dar es Salaam",
+   "Daressalam",
+   "945090.0",
+   "29058470"
+  ],
+  [
+   "Uganda",
+   "EAU",
+   "Kampala",
+   "Uganda",
+   "236040.0",
+   "20158176"
+  ],
+  [
+   "Ecuador",
+   "EC",
+   "Quito",
+   "Ecuador",
+   "283560.0",
+   "11466291"
+  ],
+  [
+   "Eritrea",
+   "ER",
+   "Asmara",
+   "Eritrea",
+   "121320.0",
+   "3427883"
+  ],
+  [
+   "El Salvador",
+   "ES",
+   "San Salvador",
+   "El Salvador",
+   "21040.0",
+   "5828987"
+  ],
+  [
+   "Egypt",
+   "ET",
+   "Cairo",
+   "El Qahira",
+   "1001450.0",
+   "63575107"
+  ],
+  [
+   "Ethiopia",
+   "ETH",
+   "Addis Ababa",
+   "Ethiopia",
+   "1127130.0",
+   "57171662"
+  ],
+  [
+   "Estonia",
+   "EW",
+   "Tallinn",
+   "Estonia",
+   "45100.0",
+   "1459428"
+  ],
+  [
+   "France",
+   "F",
+   "Paris",
+   "Ile de France",
+   "547030.0",
+   "58317450"
+  ],
+  [
+   "Falkland Islands",
+   "FALK",
+   "Stanley",
+   "Falkland Islands",
+   "12173.0",
+   "3140"
+  ],
+  [
+   "Faroe Islands",
+   "FARX",
+   "Torshavn",
+   "Faroe Islands",
+   "1400.0",
+   "43857"
+  ],
+  [
+   "French Guiana",
+   "FGU",
+   "Cayenne",
+   "French Guiana",
+   "91000.0",
+   "151187"
+  ],
+  [
+   "Fiji",
+   "FJI",
+   "Suva",
+   "Fiji",
+   "18270.0",
+   "782381"
+  ],
+  [
+   "Liechtenstein",
+   "FL",
+   "Vaduz",
+   "Liechtenstein",
+   "160.0",
+   "31122"
+  ],
+  [
+   "French Polynesia",
+   "FPOL",
+   "Papeete",
+   "French Polynesia",
+   "4167.0",
+   "287032"
+  ],
+  [
+   "Micronesia",
+   "FSM",
+   "Palikir",
+   "Micronesia",
+   "702.0",
+   "125377"
+  ],
+  [
+   "Gabon",
+   "G",
+   "Libreville",
+   "Gabon",
+   "267670.0",
+   "1172798"
+  ],
+  [
+   "Gaza Strip",
+   "GAZA",
+   null,
+   null,
+   "360.0",
+   "813332"
+  ],
+  [
+   "United Kingdom",
+   "GB",
+   "London",
+   "Greater London",
+   "244820.0",
+   "58489975"
+  ],
+  [
+   "Guernsey",
+   "GBG",
+   "Saint Peter Port",
+   "Guernsey",
+   "194.0",
+   "62920"
+  ],
+  [
+   "Jersey",
+   "GBJ",
+   "Saint Helier",
+   "Jersey",
+   "117.0",
+   "87848"
+  ],
+  [
+   "Man",
+   "GBM",
+   "Douglas",
+   "Man",
+   "588.0",
+   "73837"
+  ],
+  [
+   "Gibraltar",
+   "GBZ",
+   "Gibraltar",
+   "Gibraltar",
+   "6.5",
+   "28765"
+  ],
+  [
+   "Guatemala",
+   "GCA",
+   "Guatemala City",
+   "Guatemala",
+   "108890.0",
+   "11277614"
+  ],
+  [
+   "Georgia",
+   "GE",
+   "Tbilisi",
+   "Georgia",
+   "69700.0",
+   "5219810"
+  ],
+  [
+   "Ghana",
+   "GH",
+   "Accra",
+   "Ghana",
+   "238540.0",
+   "17698271"
+  ],
+  [
+   "Guinea-Bissau",
+   "GNB",
+   "Bissau",
+   "Guinea-Bissau",
+   "36120.0",
+   "1151330"
+  ],
+  [
+   "Equatorial Guinea",
+   "GQ",
+   "Malabo",
+   "Equatorial Guinea",
+   "28050.0",
+   "431282"
+  ],
+  [
+   "Greece",
+   "GR",
+   "Athens",
+   "Attiki",
+   "131940.0",
+   "10538594"
+  ],
+  [
+   "Greenland",
+   "GROX",
+   "Nuuk",
+   "Greenland",
+   "2175600.0",
+   "58203"
+  ],
+  [
+   "Guadeloupe",
+   "GUAD",
+   "Basse-Terre",
+   "Guadeloupe",
+   "1780.0",
+   "407768"
+  ],
+  [
+   "Guam",
+   "GUAM",
+   "Agana",
+   "Guam",
+   "541.3",
+   "178430"
+  ],
+  [
+   "Guyana",
+   "GUY",
+   "Georgetown",
+   "Guyana",
+   "214970.0",
+   "712091"
+  ],
+  [
+   "Hungary",
+   "H",
+   "Budapest",
+   "Budapest (munic.)",
+   "93030.0",
+   "10002541"
+  ],
+  [
+   "Honduras",
+   "HCA",
+   "Tegucigalpa",
+   "Francisco Morazan",
+   "112090.0",
+   "5605193"
+  ],
+  [
+   "Saint Helena",
+   "HELX",
+   "Jamestown",
+   "Saint Helena",
+   "413.0",
+   "7637"
+  ],
+  [
+   "Hong Kong",
+   "HONX",
+   "Hong Kong",
+   "Hong Kong",
+   "1092.0",
+   "7055071"
+  ],
+  [
+   "Croatia",
+   "HR",
+   "Zagreb",
+   "Croatia",
+   "56538.0",
+   "5004112"
+  ],
+  [
+   "Italy",
+   "I",
+   "Rome",
+   "Lazio",
+   "301230.0",
+   "57460274"
+  ],
+  [
+   "Israel",
+   "IL",
+   "Jerusalem",
+   "Central",
+   "20770.0",
+   "5421995"
+  ],
+  [
+   "India",
+   "IND",
+   "New Delhi",
+   "Delhi",
+   "3287590.0",
+   "952107694"
+  ],
+  [
+   "Iran",
+   "IR",
+   "Tehran",
+   "Tehran",
+   "1648000.0",
+   "66094264"
+  ],
+  [
+   "Ireland",
+   "IRL",
+   "Dublin",
+   "Ireland",
+   "70280.0",
+   "3566833"
+  ],
+  [
+   "Iraq",
+   "IRQ",
+   "Baghdad",
+   "Baghdad",
+   "437072.0",
+   "21422292"
+  ],
+  [
+   "Iceland",
+   "IS",
+   "Reykjavik",
+   "Iceland",
+   "103000.0",
+   "270292"
+  ],
+  [
+   "Japan",
+   "J",
+   "Tokyo",
+   "Tokyo",
+   "377835.0",
+   "125449703"
+  ],
+  [
+   "Jamaica",
+   "JA",
+   "Kingston",
+   "Jamaica",
+   "10991.0",
+   "2595275"
+  ],
+  [
+   "Jordan",
+   "JOR",
+   "Amman",
+   "Jordan",
+   "89213.0",
+   "4212152"
+  ],
+  [
+   "Cambodia",
+   "K",
+   "Phnom Penh",
+   "Cambodia",
+   "181040.0",
+   "10861218"
+  ],
+  [
+   "Kazakstan",
+   "KAZ",
+   "Almaty",
+   "Almaty (munic.)",
+   "2717300.0",
+   "16916463"
+  ],
+  [
+   "Kyrgyzstan",
+   "KGZ",
+   "Bishkek",
+   "Kyrgyzstan",
+   "198500.0",
+   "4529648"
+  ],
+  [
+   "Kiribati",
+   "KIR",
+   "Tarawa",
+   "Kiribati",
+   "717.0",
+   "80919"
+  ],
+  [
+   "Saint Kitts and Nevis",
+   "KN",
+   "Basseterre",
+   "Saint Kitts and Nevis",
+   "269.0",
+   "41369"
+  ],
+  [
+   "Kosovo",
+   "KOS",
+   "Pristina",
+   "Kosovo",
+   "10887.0",
+   "1804838"
+  ],
+  [
+   "Kuwait",
+   "KWT",
+   "Kuwait",
+   "Kuwait",
+   "17820.0",
+   "1950047"
+  ],
+  [
+   "Luxembourg",
+   "L",
+   "Luxembourg",
+   "Luxembourg",
+   "2586.0",
+   "415870"
+  ],
+  [
+   "Laos",
+   "LAO",
+   "Vientiane",
+   "Laos",
+   "236800.0",
+   "4975772"
+  ],
+  [
+   "Libya",
+   "LAR",
+   "Tripoli",
+   "Libya",
+   "1759540.0",
+   "5445436"
+  ],
+  [
+   "Liberia",
+   "LB",
+   "Monrovia",
+   "Liberia",
+   "111370.0",
+   "2109789"
+  ],
+  [
+   "Lesotho",
+   "LS",
+   "Maseru",
+   "Lesotho",
+   "30350.0",
+   "1970781"
+  ],
+  [
+   "Lithuania",
+   "LT",
+   "Vilnius",
+   "Lithuania",
+   "65200.0",
+   "3646041"
+  ],
+  [
+   "Latvia",
+   "LV",
+   "Riga",
+   "Latvia",
+   "64100.0",
+   "2468982"
+  ],
+  [
+   "Malta",
+   "M",
+   "Valletta",
+   "Malta",
+   "320.0",
+   "375576"
+  ],
+  [
+   "Morocco",
+   "MA",
+   "Rabat",
+   "Morocco",
+   "446550.0",
+   "29779156"
+  ],
+  [
+   "Macau",
+   "MACX",
+   "Macau",
+   "Macau",
+   "16.0",
+   "496837"
+  ],
+  [
+   "Malaysia",
+   "MAL",
+   "Kuala Lumpur",
+   "Fed. Terr. of Kuala Lumpur",
+   "329750.0",
+   "19962893"
+  ],
+  [
+   "Martinique",
+   "MART",
+   "Fort-de-France",
+   "Martinique",
+   "1128.0",
+   "399151"
+  ],
+  [
+   "Mayotte",
+   "MAYO",
+   "Mamoutzou",
+   "Mayotte",
+   "374.0",
+   "223765"
+  ],
+  [
+   "Monaco",
+   "MC",
+   "Monaco",
+   "Monaco",
+   "1.9",
+   "31719"
+  ],
+  [
+   "Moldova",
+   "MD",
+   "Chisinau",
+   "Moldova",
+   "33700.0",
+   "4463847"
+  ],
+  [
+   "Mexico",
+   "MEX",
+   "Mexico City",
+   "Distrito Federal",
+   "1972550.0",
+   "95772462"
+  ],
+  [
+   "Marshall Islands",
+   "MH",
+   "Majuro",
+   "Marshall Islands",
+   "181.3",
+   "58363"
+  ],
+  [
+   "Macedonia",
+   "MK",
+   "Skopje",
+   "Macedonia",
+   "25333.0",
+   "2104035"
+  ],
+  [
+   "Montenegro",
+   "MNE",
+   "Podgorica",
+   "Montenegro",
+   "14026.0",
+   "672180"
+  ],
+  [
+   "Mongolia",
+   "MNG",
+   "Ulaanbaatar",
+   "Mongolia",
+   "1565000.0",
+   "2496617"
+  ],
+  [
+   "Montserrat",
+   "MNTS",
+   "Plymouth",
+   "Montserrat",
+   "102.0",
+   "5097"
+  ],
+  [
+   "Mozambique",
+   "MOC",
+   "Maputo",
+   "Maputo (munic.)",
+   "801590.0",
+   "17877927"
+  ],
+  [
+   "Mauritius",
+   "MS",
+   "Port Louis",
+   "Mauritius",
+   "2040.0",
+   "1140256"
+  ],
+  [
+   "Maldives",
+   "MV",
+   "Male",
+   "Maldives",
+   "300.0",
+   "270758"
+  ],
+  [
+   "Malawi",
+   "MW",
+   "Lilongwe",
+   "Malawi",
+   "118480.0",
+   "9452844"
+  ],
+  [
+   "Myanmar",
+   "MYA",
+   "Rangoon",
+   "Yangon",
+   "678500.0",
+   "45975625"
+  ],
+  [
+   "Norway",
+   "N",
+   "Oslo",
+   "Oslo",
+   "324220.0",
+   "4383807"
+  ],
+  [
+   "Netherlands Antilles",
+   "NA",
+   "Willemstad",
+   "Netherlands Antilles",
+   "960.0",
+   "227049"
+  ],
+  [
+   "Namibia",
+   "NAM",
+   "Windhoek",
+   "Namibia",
+   "825418.0",
+   "1677243"
+  ],
+  [
+   "Nauru",
+   "NAU",
+   "Yaren",
+   "Nauru",
+   "21.0",
+   "10273"
+  ],
+  [
+   "New Caledonia",
+   "NCA",
+   "Noumea",
+   "New Caledonia",
+   "19060.0",
+   "227436"
+  ],
+  [
+   "Nepal",
+   "NEP",
+   "Kathmandu",
+   "Nepal",
+   "140800.0",
+   "22094033"
+  ],
+  [
+   "Nicaragua",
+   "NIC",
+   "Managua",
+   "Nicaragua",
+   "129494.0",
+   "4272352"
+  ],
+  [
+   "Niue",
+   "NIUE",
+   "Alofi",
+   "Niue",
+   "260.0",
+   "1398"
+  ],
+  [
+   "Netherlands",
+   "NL",
+   "Amsterdam",
+   "Noord Holland",
+   "37330.0",
+   "15568034"
+  ],
+  [
+   "Northern Mariana Islands",
+   "NMIS",
+   "Saipan",
+   "Northern Mariana Islands",
+   "477.0",
+   "88662"
+  ],
+  [
+   "North Korea",
+   "NOK",
+   "Pyongyang",
+   "North Korea",
+   "120540.0",
+   "23904124"
+  ],
+  [
+   "Norfolk Island",
+   "NORF",
+   "Kingston",
+   "Norfolk Island",
+   "34.6",
+   "2209"
+  ],
+  [
+   "New Zealand",
+   "NZ",
+   "Wellington",
+   "New Zealand",
+   "268680.0",
+   "3547983"
+  ],
+  [
+   "Oman",
+   "OM",
+   "Muscat",
+   "Oman",
+   "212460.0",
+   "2186548"
+  ],
+  [
+   "Portugal",
+   "P",
+   "Lisbon",
+   "Lisbon",
+   "92080.0",
+   "9865114"
+  ],
+  [
+   "Panama",
+   "PA",
+   "Panama City",
+   "Panama",
+   "78200.0",
+   "2655094"
+  ],
+  [
+   "Palau",
+   "PAL",
+   "Melekeok",
+   "Palau",
+   "458.0",
+   "16952"
+  ],
+  [
+   "Peru",
+   "PE",
+   "Lima",
+   "Lima",
+   "1285220.0",
+   "24523408"
+  ],
+  [
+   "Pitcairn Islands",
+   "PITC",
+   "Adamstown",
+   "Pitcairn Islands",
+   "47.0",
+   "48"
+  ],
+  [
+   "Pakistan",
+   "PK",
+   "Islamabad",
+   "Pakistan",
+   "803940.0",
+   "129275660"
+  ],
+  [
+   "Poland",
+   "PL",
+   "Warsaw",
+   "Warszwaskie",
+   "312683.0",
+   "38642565"
+  ],
+  [
+   "Papua New Guinea",
+   "PNG",
+   "Port Moresby",
+   "Papua New Guinea",
+   "461690.0",
+   "4394537"
+  ],
+  [
+   "Puerto Rico",
+   "PR",
+   "San Juan",
+   "Puerto Rico",
+   "8870.0",
+   "3971020"
+  ],
+  [
+   "Paraguay",
+   "PY",
+   "Asuncion",
+   "Paraguay",
+   "406750.0",
+   "5504146"
+  ],
+  [
+   "Qatar",
+   "Q",
+   "Doha",
+   "Qatar",
+   "11000.0",
+   "547761"
+  ],
+  [
+   "Russia",
+   "R",
+   "Moscow",
+   "Moskva",
+   "17075200.0",
+   "148178487"
+  ],
+  [
+   "Argentina",
+   "RA",
+   "Buenos Aires",
+   "Distrito Federal",
+   "2766890.0",
+   "34672997"
+  ],
+  [
+   "Botswana",
+   "RB",
+   "Gaborone",
+   "Botswana",
+   "600370.0",
+   "1477630"
+  ],
+  [
+   "Taiwan",
+   "RC",
+   "Taipei",
+   "Taiwan",
+   "36179.0",
+   "21465881"
+  ],
+  [
+   "Central African Republic",
+   "RCA",
+   "Bangui",
+   "Central African Republic",
+   "622980.0",
+   "3274426"
+  ],
+  [
+   "Congo",
+   "RCB",
+   "Brazzaville",
+   "Congo",
+   "342000.0",
+   "2527841"
+  ],
+  [
+   "Chile",
+   "RCH",
+   "Santiago",
+   "Chile",
+   "756950.0",
+   "14333258"
+  ],
+  [
+   "Reunion",
+   "REUN",
+   "Saint-Denis",
+   "Reunion",
+   "2510.0",
+   "679198"
+  ]
+ ],
+ "layouts": {
+  "base": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P1_drop_header": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P2_drop_key": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P6_col_drift": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P5_header_orphan": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 0
+   },
+   {
+    "page": 2,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 3,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 4,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 5,
+    "lo": 102,
+    "hi": 136
+   }
+  ]
+ }
+}

@@ -1,0 +1,1238 @@
+{
+ "doc_id": "bird_professional_basketball_awards_players",
+ "uid": "bird.professional_basketball.awards_players",
+ "split": "train",
+ "db": "professional_basketball",
+ "table": "awards_players",
+ "src": "bird",
+ "cols": [
+  "playerID",
+  "award",
+  "year",
+  "lgID",
+  "note",
+  "pos"
+ ],
+ "types": [
+  "TEXT",
+  "TEXT",
+  "INTEGER",
+  "TEXT",
+  "TEXT",
+  "TEXT"
+ ],
+ "window": {
+  "start": 100,
+  "n": 136
+ },
+ "rows_per_page": 34,
+ "n_rows": 136,
+ "n_cols": 6,
+ "rows": [
+  [
+   "barryri01",
+   "All-NBA First Team",
+   "1974",
+   "NBA",
+   null,
+   "F"
+  ],
+  [
+   "barryri01",
+   "Finals MVP",
+   "1974",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "barryri01",
+   "All-NBA First Team",
+   "1975",
+   "NBA",
+   null,
+   "F"
+  ],
+  [
+   "battish01",
+   "All-Defensive Second Team",
+   "2007",
+   "NBA",
+   null,
+   "F"
+  ],
+  [
+   "battish01",
+   "All-Defensive Second Team",
+   "2008",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "baumhfr01",
+   "All-NBA Second Team",
+   "1946",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "bayloel01",
+   "All-NBA First Team",
+   "1958",
+   "NBA",
+   null,
+   "F"
+  ],
+  [
+   "bayloel01",
+   "Rookie of the Year",
+   "1958",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "bayloel01",
+   "All-NBA First Team",
+   "1959",
+   "NBA",
+   null,
+   "F"
+  ],
+  [
+   "bayloel01",
+   "All-NBA First Team",
+   "1960",
+   "NBA",
+   null,
+   "F"
+  ],
+  [
+   "bayloel01",
+   "All-NBA First Team",
+   "1961",
+   "NBA",
+   null,
+   "F"
+  ],
+  [
+   "bayloel01",
+   "All-NBA First Team",
+   "1962",
+   "NBA",
+   null,
+   "F"
+  ],
+  [
+   "bayloel01",
+   "All-NBA First Team",
+   "1963",
+   "NBA",
+   null,
+   "F"
+  ],
+  [
+   "bayloel01",
+   "All-NBA First Team",
+   "1964",
+   "NBA",
+   null,
+   "F"
+  ],
+  [
+   "bayloel01",
+   "All-NBA First Team",
+   "1966",
+   "NBA",
+   null,
+   "F"
+  ],
+  [
+   "bayloel01",
+   "All-NBA First Team",
+   "1967",
+   "NBA",
+   null,
+   "F"
+  ],
+  [
+   "bayloel01",
+   "All-NBA First Team",
+   "1968",
+   "NBA",
+   null,
+   "F"
+  ],
+  [
+   "beardra01",
+   "All-NBA Second Team",
+   "1949",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "beardra01",
+   "All-NBA First Team",
+   "1950",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "beasljo01",
+   "All-ABA Second Team",
+   "1967",
+   "ABA",
+   null,
+   "C"
+  ],
+  [
+   "beasljo01",
+   "All-ABA Second Team",
+   "1968",
+   "ABA",
+   null,
+   "F"
+  ],
+  [
+   "beaslmi01",
+   "All-Rookie First Team",
+   "2008",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "beatyze01",
+   "All-ABA Second Team",
+   "1970",
+   "ABA",
+   "tie",
+   "C"
+  ],
+  [
+   "beatyze01",
+   "Finals MVP",
+   "1970",
+   "ABA",
+   null,
+   null
+  ],
+  [
+   "beatyze01",
+   "All-ABA Second Team",
+   "1971",
+   "ABA",
+   null,
+   "C"
+  ],
+  [
+   "bellawa01",
+   "Rookie of the Year",
+   "1961",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "bellra01",
+   "All-Defensive First Team",
+   "2006",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "bellra01",
+   "All-Defensive Second Team",
+   "2007",
+   "NBA",
+   null,
+   "G"
+  ],
+  [
+   "billuch01",
+   "Finals MVP",
+   "2003",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "billuch01",
+   "All-Defensive Second Team",
+   "2004",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "billuch01",
+   "All-Defensive Second Team",
+   "2005",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "billuch01",
+   "All-NBA Second Team",
+   "2005",
+   "NBA",
+   null,
+   "G"
+  ],
+  [
+   "billuch01",
+   "All-NBA Third Team",
+   "2006",
+   "NBA",
+   null,
+   "G"
+  ],
+  [
+   "billuch01",
+   "All-NBA Third Team",
+   "2008",
+   "NBA",
+   null,
+   "G"
+  ],
+  [
+   "billuch01",
+   "Sportsmanship Award",
+   "2008",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "bingda01",
+   "Rookie of the Year",
+   "1966",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "bingda01",
+   "All-NBA First Team",
+   "1967",
+   "NBA",
+   null,
+   "G"
+  ],
+  [
+   "bingda01",
+   "All-NBA First Team",
+   "1970",
+   "NBA",
+   null,
+   "G"
+  ],
+  [
+   "bingda01",
+   "All-NBA Second Team",
+   "1973",
+   "NBA",
+   null,
+   "G"
+  ],
+  [
+   "birdla01",
+   "All-NBA First Team",
+   "1979",
+   "NBA",
+   null,
+   "F"
+  ],
+  [
+   "birdla01",
+   "Rookie of the Year",
+   "1979",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "birdla01",
+   "All-NBA First Team",
+   "1980",
+   "NBA",
+   null,
+   "F"
+  ],
+  [
+   "birdla01",
+   "All-Defensive Second Team",
+   "1981",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "birdla01",
+   "All-NBA First Team",
+   "1981",
+   "NBA",
+   null,
+   "F"
+  ],
+  [
+   "birdla01",
+   "All-Defensive Second Team",
+   "1982",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "birdla01",
+   "All-NBA First Team",
+   "1982",
+   "NBA",
+   null,
+   "F"
+  ],
+  [
+   "birdla01",
+   "All-Defensive Second Team",
+   "1983",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "birdla01",
+   "All-NBA First Team",
+   "1983",
+   "NBA",
+   null,
+   "F"
+  ],
+  [
+   "birdla01",
+   "Finals MVP",
+   "1983",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "birdla01",
+   "Most Valuable Player",
+   "1983",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "birdla01",
+   "All-NBA First Team",
+   "1984",
+   "NBA",
+   null,
+   "F"
+  ],
+  [
+   "birdla01",
+   "Most Valuable Player",
+   "1984",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "birdla01",
+   "All-NBA First Team",
+   "1985",
+   "NBA",
+   null,
+   "F"
+  ],
+  [
+   "birdla01",
+   "Finals MVP",
+   "1985",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "birdla01",
+   "Most Valuable Player",
+   "1985",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "birdla01",
+   "All-NBA First Team",
+   "1986",
+   "NBA",
+   null,
+   "F"
+  ],
+  [
+   "birdla01",
+   "All-NBA First Team",
+   "1987",
+   "NBA",
+   null,
+   "F"
+  ],
+  [
+   "birdla01",
+   "All-NBA Second Team",
+   "1989",
+   "NBA",
+   null,
+   "F"
+  ],
+  [
+   "birdsot01",
+   "All-NBA Second Team",
+   "1980",
+   "NBA",
+   null,
+   "G"
+  ],
+  [
+   "blairde01",
+   "All-Rookie Second Team",
+   "2009",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "blaylmo01",
+   "All-Defensive First Team",
+   "1993",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "blaylmo01",
+   "All-Defensive First Team",
+   "1994",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "blaylmo01",
+   "All-Defensive Second Team",
+   "1995",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "blaylmo01",
+   "All-Defensive Second Team",
+   "1996",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "blaylmo01",
+   "All-Defensive Second Team",
+   "1997",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "blaylmo01",
+   "All-Defensive Second Team",
+   "1998",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "bledser01",
+   "All-Rookie Second Team",
+   "2010",
+   "NBA",
+   null,
+   "G"
+  ],
+  [
+   "bogutan01",
+   "All-NBA Third Team",
+   "2009",
+   "NBA",
+   null,
+   "C"
+  ],
+  [
+   "bolma01",
+   "All-Defensive Second Team",
+   "1985",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "boonero01",
+   "All-ABA Second Team",
+   "1973",
+   "ABA",
+   null,
+   "G"
+  ],
+  [
+   "boonero01",
+   "All-ABA First Team",
+   "1974",
+   "ABA",
+   null,
+   "G"
+  ],
+  [
+   "boozeca01",
+   "All-NBA Third Team",
+   "2007",
+   "NBA",
+   null,
+   "F"
+  ],
+  [
+   "boshch01",
+   "All-NBA Second Team",
+   "2006",
+   "NBA",
+   null,
+   "F"
+  ],
+  [
+   "bowenbr01",
+   "All-Defensive Second Team",
+   "2000",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "bowenbr01",
+   "All-Defensive Second Team",
+   "2001",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "bowenbr01",
+   "All-Defensive Second Team",
+   "2002",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "bowenbr01",
+   "All-Defensive First Team",
+   "2003",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "bowenbr01",
+   "All-Defensive First Team",
+   "2004",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "bowenbr01",
+   "All-Defensive First Team",
+   "2005",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "bowenbr01",
+   "All-Defensive First Team",
+   "2006",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "bowenbr01",
+   "All-Defensive First Team",
+   "2007",
+   "NBA",
+   null,
+   "G"
+  ],
+  [
+   "bradldu01",
+   "All-Defensive Second Team",
+   "1980",
+   "NBA",
+   "tie",
+   null
+  ],
+  [
+   "brandel01",
+   "Rookie of the Year",
+   "1999",
+   "NBA",
+   "tie",
+   null
+  ],
+  [
+   "brandel01",
+   "All-NBA Second Team",
+   "2005",
+   "NBA",
+   null,
+   "F"
+  ],
+  [
+   "braunca01",
+   "All-NBA Second Team",
+   "1947",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "braunca01",
+   "All-NBA Second Team",
+   "1953",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "breweji01",
+   "All-Defensive Second Team",
+   "1975",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "breweji01",
+   "All-Defensive Second Team",
+   "1976",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "brianfr01",
+   "All-NBA Second Team",
+   "1949",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "brianfr01",
+   "All-NBA Second Team",
+   "1950",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "bridgbi01",
+   "All-Defensive Second Team",
+   "1968",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "bridgbi01",
+   "All-Defensive Second Team",
+   "1969",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "briskjo01",
+   "All-ABA Second Team",
+   "1970",
+   "ABA",
+   null,
+   "F"
+  ],
+  [
+   "brookaa01",
+   "Most Improved Player",
+   "2009",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "brookma01",
+   "All-Rookie Second Team",
+   "2011",
+   "NBA",
+   null,
+   "F/G"
+  ],
+  [
+   "brownla01",
+   "All-ABA Second Team",
+   "1967",
+   "ABA",
+   null,
+   "G"
+  ],
+  [
+   "brownpj01",
+   "All-Defensive Second Team",
+   "1996",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "brownpj01",
+   "All-Defensive Second Team",
+   "1998",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "brownpj01",
+   "All-Defensive Second Team",
+   "2000",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "brownro01",
+   "All-ABA Second Team",
+   "1967",
+   "ABA",
+   null,
+   "F"
+  ],
+  [
+   "brownro01",
+   "All-ABA Second Team",
+   "1969",
+   "ABA",
+   null,
+   "F"
+  ],
+  [
+   "brownro01",
+   "Finals MVP",
+   "1969",
+   "ABA",
+   null,
+   null
+  ],
+  [
+   "brownro01",
+   "All-ABA First Team",
+   "1970",
+   "ABA",
+   null,
+   "F"
+  ],
+  [
+   "bryanko01",
+   "All-NBA Third Team",
+   "1998",
+   "NBA",
+   null,
+   "G"
+  ],
+  [
+   "bryanko01",
+   "All-Defensive First Team",
+   "1999",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "bryanko01",
+   "All-NBA Second Team",
+   "1999",
+   "NBA",
+   null,
+   "G"
+  ],
+  [
+   "bryanko01",
+   "All-Defensive Second Team",
+   "2000",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "bryanko01",
+   "All-NBA Second Team",
+   "2000",
+   "NBA",
+   null,
+   "G"
+  ],
+  [
+   "bryanko01",
+   "All-Defensive Second Team",
+   "2001",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "bryanko01",
+   "All-NBA First Team",
+   "2001",
+   "NBA",
+   null,
+   "G"
+  ],
+  [
+   "bryanko01",
+   "All-Defensive First Team",
+   "2002",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "bryanko01",
+   "All-NBA First Team",
+   "2002",
+   "NBA",
+   null,
+   "G"
+  ],
+  [
+   "bryanko01",
+   "All-Defensive First Team",
+   "2003",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "bryanko01",
+   "All-NBA First Team",
+   "2003",
+   "NBA",
+   null,
+   "G"
+  ],
+  [
+   "bryanko01",
+   "All-NBA Third Team",
+   "2004",
+   "NBA",
+   null,
+   "G"
+  ],
+  [
+   "bryanko01",
+   "All-Defensive First Team",
+   "2005",
+   "NBA",
+   "tie",
+   null
+  ],
+  [
+   "bryanko01",
+   "All-NBA First Team",
+   "2005",
+   "NBA",
+   null,
+   "G"
+  ],
+  [
+   "bryanko01",
+   "All-Defensive First Team",
+   "2006",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "bryanko01",
+   "All-NBA First Team",
+   "2006",
+   "NBA",
+   null,
+   "G"
+  ],
+  [
+   "bryanko01",
+   "All-Defensive First Team",
+   "2007",
+   "NBA",
+   null,
+   "G"
+  ],
+  [
+   "bryanko01",
+   "All-NBA First Team",
+   "2007",
+   "NBA",
+   null,
+   "G"
+  ],
+  [
+   "bryanko01",
+   "Most Valuable Player",
+   "2007",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "bryanko01",
+   "All-Defensive First Team",
+   "2008",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "bryanko01",
+   "All-NBA First Team",
+   "2008",
+   "NBA",
+   null,
+   "G"
+  ],
+  [
+   "bryanko01",
+   "Finals MVP ",
+   "2008",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "bryanko01",
+   "All-Defensive First Team",
+   "2009",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "bryanko01",
+   "All-NBA First Team",
+   "2009",
+   "NBA",
+   null,
+   "G"
+  ],
+  [
+   "bryanko01",
+   "Finals MVP ",
+   "2009",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "bryanko01",
+   "All-Defensive First Team",
+   "2010",
+   "NBA",
+   null,
+   "G"
+  ],
+  [
+   "bryanko01",
+   "All-NBA First Team",
+   "2010",
+   "NBA",
+   null,
+   "G"
+  ],
+  [
+   "bryanko01",
+   "All-Defensive Second Team",
+   "2011",
+   "NBA",
+   null,
+   "G"
+  ],
+  [
+   "bryanko01",
+   "All-NBA First Team",
+   "2011",
+   "NBA",
+   null,
+   "G"
+  ],
+  [
+   "bucknqu01",
+   "All-Defensive Second Team",
+   "1977",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "bucknqu01",
+   "All-Defensive Second Team",
+   "1979",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "bucknqu01",
+   "All-Defensive Second Team",
+   "1980",
+   "NBA",
+   null,
+   null
+  ],
+  [
+   "bucknqu01",
+   "All-Defensive Second Team",
+   "1981",
+   "NBA",
+   null,
+   null
+  ]
+ ],
+ "layouts": {
+  "base": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P1_drop_header": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P2_drop_key": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P6_col_drift": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P5_header_orphan": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 0
+   },
+   {
+    "page": 2,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 3,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 4,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 5,
+    "lo": 102,
+    "hi": 136
+   }
+  ]
+ }
+}

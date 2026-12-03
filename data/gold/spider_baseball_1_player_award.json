@@ -1,0 +1,1072 @@
+{
+ "doc_id": "spider_baseball_1_player_award",
+ "uid": "spider.baseball_1.player_award",
+ "split": "val",
+ "db": "baseball_1",
+ "table": "player_award",
+ "src": "spider",
+ "cols": [
+  "player_id",
+  "award_id",
+  "year",
+  "league_id",
+  "notes"
+ ],
+ "types": [
+  "TEXT",
+  "TEXT",
+  "INTEGER",
+  "TEXT",
+  "TEXT"
+ ],
+ "window": {
+  "start": 97,
+  "n": 132
+ },
+ "rows_per_page": 33,
+ "n_rows": 132,
+ "n_cols": 5,
+ "rows": [
+  [
+   "reulbed01",
+   "Baseball Magazine All-Star",
+   "1909",
+   "NL",
+   "P3"
+  ],
+  [
+   "camniho01",
+   "Baseball Magazine All-Star",
+   "1909",
+   "NL",
+   "P4"
+  ],
+  [
+   "adamsba01",
+   "Baseball Magazine All-Star",
+   "1909",
+   "NL",
+   "P5"
+  ],
+  [
+   "hofmaso01",
+   "Baseball Magazine All-Star",
+   "1909",
+   "NL",
+   "RF"
+  ],
+  [
+   "wagneho01",
+   "Baseball Magazine All-Star",
+   "1909",
+   "NL",
+   "SS"
+  ],
+  [
+   "cobbty01",
+   "Triple Crown",
+   "1909",
+   "AL",
+   ""
+  ],
+  [
+   "chaseha01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "AL",
+   "1B"
+  ],
+  [
+   "lajoina01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "AL",
+   "2B"
+  ],
+  [
+   "lordha01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "AL",
+   "3B"
+  ],
+  [
+   "thomair01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "AL",
+   "C1"
+  ],
+  [
+   "sweened01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "AL",
+   "C2"
+  ],
+  [
+   "speaktr01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "AL",
+   "CF"
+  ],
+  [
+   "stonege01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "AL",
+   "LF"
+  ],
+  [
+   "walshed01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "AL",
+   "P1"
+  ],
+  [
+   "coombja01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "AL",
+   "P2"
+  ],
+  [
+   "bendech01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "AL",
+   "P3"
+  ],
+  [
+   "cobbty01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "AL",
+   "RF"
+  ],
+  [
+   "wallabo01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "AL",
+   "SS"
+  ],
+  [
+   "chaseha01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "ML",
+   "1B"
+  ],
+  [
+   "lajoina01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "ML",
+   "2B"
+  ],
+  [
+   "devliar01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "ML",
+   "3B"
+  ],
+  [
+   "gibsoge01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "ML",
+   "C1"
+  ],
+  [
+   "archeji01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "ML",
+   "C2"
+  ],
+  [
+   "speaktr01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "ML",
+   "CF"
+  ],
+  [
+   "mageesh01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "ML",
+   "LF"
+  ],
+  [
+   "walshed01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "ML",
+   "P1"
+  ],
+  [
+   "mathech01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "ML",
+   "P2"
+  ],
+  [
+   "coombja01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "ML",
+   "P3"
+  ],
+  [
+   "bendech01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "ML",
+   "P4"
+  ],
+  [
+   "johnswa01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "ML",
+   "P5"
+  ],
+  [
+   "cobbty01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "ML",
+   "RF"
+  ],
+  [
+   "wagneho01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "ML",
+   "SS"
+  ],
+  [
+   "chancfr01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "NL",
+   "1B"
+  ],
+  [
+   "eversjo01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "NL",
+   "2B"
+  ],
+  [
+   "devliar01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "NL",
+   "3B"
+  ],
+  [
+   "gibsoge01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "NL",
+   "C1"
+  ],
+  [
+   "archeji01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "NL",
+   "C2"
+  ],
+  [
+   "leachto01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "NL",
+   "CF"
+  ],
+  [
+   "mageesh01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "NL",
+   "LF"
+  ],
+  [
+   "mathech01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "NL",
+   "P1"
+  ],
+  [
+   "ruckena01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "NL",
+   "P2"
+  ],
+  [
+   "coleki01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "NL",
+   "P3"
+  ],
+  [
+   "schulfr01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "NL",
+   "RF"
+  ],
+  [
+   "wagneho01",
+   "Baseball Magazine All-Star",
+   "1910",
+   "NL",
+   "SS"
+  ],
+  [
+   "chaseha01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "AL",
+   "1B"
+  ],
+  [
+   "collied01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "AL",
+   "2B"
+  ],
+  [
+   "bakerfr01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "AL",
+   "3B"
+  ],
+  [
+   "thomair01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "AL",
+   "C1"
+  ],
+  [
+   "carribi02",
+   "Baseball Magazine All-Star",
+   "1911",
+   "AL",
+   "C2"
+  ],
+  [
+   "stanaos01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "AL",
+   "C3"
+  ],
+  [
+   "cobbty01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "AL",
+   "CF"
+  ],
+  [
+   "crawfsa01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "AL",
+   "LF"
+  ],
+  [
+   "johnswa01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "AL",
+   "P1"
+  ],
+  [
+   "walshed01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "AL",
+   "P2"
+  ],
+  [
+   "greggve01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "AL",
+   "P3"
+  ],
+  [
+   "bendech01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "AL",
+   "P4"
+  ],
+  [
+   "coombja01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "AL",
+   "P5"
+  ],
+  [
+   "jacksjo01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "AL",
+   "RF"
+  ],
+  [
+   "bushdo01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "AL",
+   "SS"
+  ],
+  [
+   "chaseha01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "ML",
+   "1B"
+  ],
+  [
+   "collied01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "ML",
+   "2B"
+  ],
+  [
+   "bakerfr01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "ML",
+   "3B"
+  ],
+  [
+   "bresnro01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "ML",
+   "C1"
+  ],
+  [
+   "dooinre01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "ML",
+   "C2"
+  ],
+  [
+   "meyerch01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "ML",
+   "C3"
+  ],
+  [
+   "thomair01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "ML",
+   "C4"
+  ],
+  [
+   "cobbty01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "ML",
+   "CF"
+  ],
+  [
+   "clarkfr01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "ML",
+   "LF"
+  ],
+  [
+   "johnswa01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "ML",
+   "P2"
+  ],
+  [
+   "mathech01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "ML",
+   "P2"
+  ],
+  [
+   "alexape01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "ML",
+   "P3"
+  ],
+  [
+   "greggve01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "ML",
+   "P4"
+  ],
+  [
+   "ruckena01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "ML",
+   "P5"
+  ],
+  [
+   "walshed01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "ML",
+   "P6"
+  ],
+  [
+   "jacksjo01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "ML",
+   "RF"
+  ],
+  [
+   "wagneho01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "ML",
+   "SS"
+  ],
+  [
+   "daubeja01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "NL",
+   "1B"
+  ],
+  [
+   "doylela01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "NL",
+   "2B"
+  ],
+  [
+   "loberha01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "NL",
+   "3B"
+  ],
+  [
+   "bresnro01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "NL",
+   "C1"
+  ],
+  [
+   "dooinre01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "NL",
+   "C2"
+  ],
+  [
+   "meyerch01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "NL",
+   "C3"
+  ],
+  [
+   "archeji01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "NL",
+   "C4"
+  ],
+  [
+   "donlimi01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "NL",
+   "CF"
+  ],
+  [
+   "clarkfr01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "NL",
+   "LF"
+  ],
+  [
+   "mathech01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "NL",
+   "P1"
+  ],
+  [
+   "marquru01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "NL",
+   "P2"
+  ],
+  [
+   "alexape01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "NL",
+   "P3"
+  ],
+  [
+   "ruckena01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "NL",
+   "P4"
+  ],
+  [
+   "schulfr01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "NL",
+   "RF"
+  ],
+  [
+   "wagneho01",
+   "Baseball Magazine All-Star",
+   "1911",
+   "NL",
+   "SS"
+  ],
+  [
+   "cobbty01",
+   "Most Valuable Player",
+   "1911",
+   "AL",
+   ""
+  ],
+  [
+   "schulfr01",
+   "Most Valuable Player",
+   "1911",
+   "NL",
+   ""
+  ],
+  [
+   "mcinnst01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "AL",
+   "1B"
+  ],
+  [
+   "collied01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "AL",
+   "2B"
+  ],
+  [
+   "gardnla01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "AL",
+   "3B"
+  ],
+  [
+   "stanaos01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "AL",
+   "C1"
+  ],
+  [
+   "ainsmed01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "AL",
+   "C2"
+  ],
+  [
+   "cobbty01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "AL",
+   "OF"
+  ],
+  [
+   "jacksjo01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "AL",
+   "OF"
+  ],
+  [
+   "speaktr01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "AL",
+   "OF"
+  ],
+  [
+   "johnswa01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "AL",
+   "P1"
+  ],
+  [
+   "woodjo02",
+   "Baseball Magazine All-Star",
+   "1912",
+   "AL",
+   "P2"
+  ],
+  [
+   "planked01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "AL",
+   "P3"
+  ],
+  [
+   "wagnehe01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "AL",
+   "SS"
+  ],
+  [
+   "daubeja01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "ML",
+   "1B"
+  ],
+  [
+   "eversjo01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "ML",
+   "2B"
+  ],
+  [
+   "zimmehe01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "ML",
+   "3B"
+  ],
+  [
+   "archeji01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "ML",
+   "C1"
+  ],
+  [
+   "meyerch01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "ML",
+   "C2"
+  ],
+  [
+   "cobbty01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "ML",
+   "OF"
+  ],
+  [
+   "jacksjo01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "ML",
+   "OF"
+  ],
+  [
+   "speaktr01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "ML",
+   "OF"
+  ],
+  [
+   "johnswa01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "ML",
+   "P1"
+  ],
+  [
+   "woodjo02",
+   "Baseball Magazine All-Star",
+   "1912",
+   "ML",
+   "P1"
+  ],
+  [
+   "ruckena01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "ML",
+   "P2"
+  ],
+  [
+   "wagneho01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "ML",
+   "SS"
+  ],
+  [
+   "daubeja01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "NL",
+   "1B"
+  ],
+  [
+   "eversjo01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "NL",
+   "2B"
+  ],
+  [
+   "zimmehe01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "NL",
+   "3B"
+  ],
+  [
+   "archeji01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "NL",
+   "C1"
+  ],
+  [
+   "meyerch01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "NL",
+   "C2"
+  ],
+  [
+   "mageesh01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "NL",
+   "OF"
+  ],
+  [
+   "paskedo01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "NL",
+   "OF"
+  ],
+  [
+   "wilsoch01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "NL",
+   "OF"
+  ],
+  [
+   "tesreje01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "NL",
+   "P1"
+  ],
+  [
+   "mathech01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "NL",
+   "P2"
+  ],
+  [
+   "ruckena01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "NL",
+   "P3"
+  ],
+  [
+   "wagneho01",
+   "Baseball Magazine All-Star",
+   "1912",
+   "NL",
+   "SS"
+  ],
+  [
+   "speaktr01",
+   "Most Valuable Player",
+   "1912",
+   "AL",
+   ""
+  ],
+  [
+   "doylela01",
+   "Most Valuable Player",
+   "1912",
+   "NL",
+   ""
+  ],
+  [
+   "mcinnst01",
+   "Baseball Magazine All-Star",
+   "1913",
+   "AL",
+   "1B"
+  ]
+ ],
+ "layouts": {
+  "base": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 33
+   },
+   {
+    "page": 2,
+    "lo": 33,
+    "hi": 66
+   },
+   {
+    "page": 3,
+    "lo": 66,
+    "hi": 99
+   },
+   {
+    "page": 4,
+    "lo": 99,
+    "hi": 132
+   }
+  ],
+  "P1_drop_header": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 33
+   },
+   {
+    "page": 2,
+    "lo": 33,
+    "hi": 66
+   },
+   {
+    "page": 3,
+    "lo": 66,
+    "hi": 99
+   },
+   {
+    "page": 4,
+    "lo": 99,
+    "hi": 132
+   }
+  ],
+  "P2_drop_key": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 33
+   },
+   {
+    "page": 2,
+    "lo": 33,
+    "hi": 66
+   },
+   {
+    "page": 3,
+    "lo": 66,
+    "hi": 99
+   },
+   {
+    "page": 4,
+    "lo": 99,
+    "hi": 132
+   }
+  ],
+  "P6_col_drift": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 33
+   },
+   {
+    "page": 2,
+    "lo": 33,
+    "hi": 66
+   },
+   {
+    "page": 3,
+    "lo": 66,
+    "hi": 99
+   },
+   {
+    "page": 4,
+    "lo": 99,
+    "hi": 132
+   }
+  ],
+  "P5_header_orphan": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 0
+   },
+   {
+    "page": 2,
+    "lo": 0,
+    "hi": 33
+   },
+   {
+    "page": 3,
+    "lo": 33,
+    "hi": 66
+   },
+   {
+    "page": 4,
+    "lo": 66,
+    "hi": 99
+   },
+   {
+    "page": 5,
+    "lo": 99,
+    "hi": 132
+   }
+  ]
+ }
+}

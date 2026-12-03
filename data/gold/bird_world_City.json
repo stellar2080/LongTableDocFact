@@ -1,0 +1,962 @@
+{
+ "doc_id": "bird_world_City",
+ "uid": "bird.world.City",
+ "split": "train",
+ "db": "world",
+ "table": "City",
+ "src": "bird",
+ "cols": [
+  "Name",
+  "CountryCode",
+  "District",
+  "Population"
+ ],
+ "types": [
+  "TEXT",
+  "TEXT",
+  "TEXT",
+  "INTEGER"
+ ],
+ "window": {
+  "start": 95,
+  "n": 136
+ },
+ "rows_per_page": 34,
+ "n_rows": 136,
+ "n_cols": 4,
+ "rows": [
+  [
+   "Bahía Blanca",
+   "ARG",
+   "Buenos Aires",
+   "239810"
+  ],
+  [
+   "Esteban Echeverría",
+   "ARG",
+   "Buenos Aires",
+   "235760"
+  ],
+  [
+   "Resistencia",
+   "ARG",
+   "Chaco",
+   "229212"
+  ],
+  [
+   "José C. Paz",
+   "ARG",
+   "Buenos Aires",
+   "221754"
+  ],
+  [
+   "Paraná",
+   "ARG",
+   "Entre Rios",
+   "207041"
+  ],
+  [
+   "Godoy Cruz",
+   "ARG",
+   "Mendoza",
+   "206998"
+  ],
+  [
+   "Posadas",
+   "ARG",
+   "Misiones",
+   "201273"
+  ],
+  [
+   "Guaymallén",
+   "ARG",
+   "Mendoza",
+   "200595"
+  ],
+  [
+   "Santiago del Estero",
+   "ARG",
+   "Santiago del Estero",
+   "189947"
+  ],
+  [
+   "San Salvador de Jujuy",
+   "ARG",
+   "Jujuy",
+   "178748"
+  ],
+  [
+   "Hurlingham",
+   "ARG",
+   "Buenos Aires",
+   "170028"
+  ],
+  [
+   "Neuquén",
+   "ARG",
+   "Neuquén",
+   "167296"
+  ],
+  [
+   "Ituzaingó",
+   "ARG",
+   "Buenos Aires",
+   "158197"
+  ],
+  [
+   "San Fernando",
+   "ARG",
+   "Buenos Aires",
+   "153036"
+  ],
+  [
+   "Formosa",
+   "ARG",
+   "Formosa",
+   "147636"
+  ],
+  [
+   "Las Heras",
+   "ARG",
+   "Mendoza",
+   "145823"
+  ],
+  [
+   "La Rioja",
+   "ARG",
+   "La Rioja",
+   "138117"
+  ],
+  [
+   "San Fernando del Valle de Cata",
+   "ARG",
+   "Catamarca",
+   "134935"
+  ],
+  [
+   "Río Cuarto",
+   "ARG",
+   "Córdoba",
+   "134355"
+  ],
+  [
+   "Comodoro Rivadavia",
+   "ARG",
+   "Chubut",
+   "124104"
+  ],
+  [
+   "Mendoza",
+   "ARG",
+   "Mendoza",
+   "123027"
+  ],
+  [
+   "San Nicolás de los Arroyos",
+   "ARG",
+   "Buenos Aires",
+   "119302"
+  ],
+  [
+   "San Juan",
+   "ARG",
+   "San Juan",
+   "119152"
+  ],
+  [
+   "Escobar",
+   "ARG",
+   "Buenos Aires",
+   "116675"
+  ],
+  [
+   "Concordia",
+   "ARG",
+   "Entre Rios",
+   "116485"
+  ],
+  [
+   "Pilar",
+   "ARG",
+   "Buenos Aires",
+   "113428"
+  ],
+  [
+   "San Luis",
+   "ARG",
+   "San Luis",
+   "110136"
+  ],
+  [
+   "Ezeiza",
+   "ARG",
+   "Buenos Aires",
+   "99578"
+  ],
+  [
+   "San Rafael",
+   "ARG",
+   "Mendoza",
+   "94651"
+  ],
+  [
+   "Tandil",
+   "ARG",
+   "Buenos Aires",
+   "91101"
+  ],
+  [
+   "Yerevan",
+   "ARM",
+   "Yerevan",
+   "1248700"
+  ],
+  [
+   "Gjumri",
+   "ARM",
+   "Širak",
+   "211700"
+  ],
+  [
+   "Vanadzor",
+   "ARM",
+   "Lori",
+   "172700"
+  ],
+  [
+   "Oranjestad",
+   "ABW",
+   "–",
+   "29034"
+  ],
+  [
+   "Sydney",
+   "AUS",
+   "New South Wales",
+   "3276207"
+  ],
+  [
+   "Melbourne",
+   "AUS",
+   "Victoria",
+   "2865329"
+  ],
+  [
+   "Brisbane",
+   "AUS",
+   "Queensland",
+   "1291117"
+  ],
+  [
+   "Perth",
+   "AUS",
+   "West Australia",
+   "1096829"
+  ],
+  [
+   "Adelaide",
+   "AUS",
+   "South Australia",
+   "978100"
+  ],
+  [
+   "Canberra",
+   "AUS",
+   "Capital Region",
+   "322723"
+  ],
+  [
+   "Gold Coast",
+   "AUS",
+   "Queensland",
+   "311932"
+  ],
+  [
+   "Newcastle",
+   "AUS",
+   "New South Wales",
+   "270324"
+  ],
+  [
+   "Central Coast",
+   "AUS",
+   "New South Wales",
+   "227657"
+  ],
+  [
+   "Wollongong",
+   "AUS",
+   "New South Wales",
+   "219761"
+  ],
+  [
+   "Hobart",
+   "AUS",
+   "Tasmania",
+   "126118"
+  ],
+  [
+   "Geelong",
+   "AUS",
+   "Victoria",
+   "125382"
+  ],
+  [
+   "Townsville",
+   "AUS",
+   "Queensland",
+   "109914"
+  ],
+  [
+   "Cairns",
+   "AUS",
+   "Queensland",
+   "92273"
+  ],
+  [
+   "Baku",
+   "AZE",
+   "Baki",
+   "1787800"
+  ],
+  [
+   "Gäncä",
+   "AZE",
+   "Gäncä",
+   "299300"
+  ],
+  [
+   "Sumqayit",
+   "AZE",
+   "Sumqayit",
+   "283000"
+  ],
+  [
+   "Mingäçevir",
+   "AZE",
+   "Mingäçevir",
+   "93900"
+  ],
+  [
+   "Nassau",
+   "BHS",
+   "New Providence",
+   "172000"
+  ],
+  [
+   "al-Manama",
+   "BHR",
+   "al-Manama",
+   "148000"
+  ],
+  [
+   "Dhaka",
+   "BGD",
+   "Dhaka",
+   "3612850"
+  ],
+  [
+   "Chittagong",
+   "BGD",
+   "Chittagong",
+   "1392860"
+  ],
+  [
+   "Khulna",
+   "BGD",
+   "Khulna",
+   "663340"
+  ],
+  [
+   "Rajshahi",
+   "BGD",
+   "Rajshahi",
+   "294056"
+  ],
+  [
+   "Narayanganj",
+   "BGD",
+   "Dhaka",
+   "202134"
+  ],
+  [
+   "Rangpur",
+   "BGD",
+   "Rajshahi",
+   "191398"
+  ],
+  [
+   "Mymensingh",
+   "BGD",
+   "Dhaka",
+   "188713"
+  ],
+  [
+   "Barisal",
+   "BGD",
+   "Barisal",
+   "170232"
+  ],
+  [
+   "Tungi",
+   "BGD",
+   "Dhaka",
+   "168702"
+  ],
+  [
+   "Jessore",
+   "BGD",
+   "Khulna",
+   "139710"
+  ],
+  [
+   "Comilla",
+   "BGD",
+   "Chittagong",
+   "135313"
+  ],
+  [
+   "Nawabganj",
+   "BGD",
+   "Rajshahi",
+   "130577"
+  ],
+  [
+   "Dinajpur",
+   "BGD",
+   "Rajshahi",
+   "127815"
+  ],
+  [
+   "Bogra",
+   "BGD",
+   "Rajshahi",
+   "120170"
+  ],
+  [
+   "Sylhet",
+   "BGD",
+   "Sylhet",
+   "117396"
+  ],
+  [
+   "Brahmanbaria",
+   "BGD",
+   "Chittagong",
+   "109032"
+  ],
+  [
+   "Tangail",
+   "BGD",
+   "Dhaka",
+   "106004"
+  ],
+  [
+   "Jamalpur",
+   "BGD",
+   "Dhaka",
+   "103556"
+  ],
+  [
+   "Pabna",
+   "BGD",
+   "Rajshahi",
+   "103277"
+  ],
+  [
+   "Naogaon",
+   "BGD",
+   "Rajshahi",
+   "101266"
+  ],
+  [
+   "Sirajganj",
+   "BGD",
+   "Rajshahi",
+   "99669"
+  ],
+  [
+   "Narsinghdi",
+   "BGD",
+   "Dhaka",
+   "98342"
+  ],
+  [
+   "Saidpur",
+   "BGD",
+   "Rajshahi",
+   "96777"
+  ],
+  [
+   "Gazipur",
+   "BGD",
+   "Dhaka",
+   "96717"
+  ],
+  [
+   "Bridgetown",
+   "BRB",
+   "St Michael",
+   "6070"
+  ],
+  [
+   "Antwerpen",
+   "BEL",
+   "Antwerpen",
+   "446525"
+  ],
+  [
+   "Gent",
+   "BEL",
+   "East Flanderi",
+   "224180"
+  ],
+  [
+   "Charleroi",
+   "BEL",
+   "Hainaut",
+   "200827"
+  ],
+  [
+   "Liège",
+   "BEL",
+   "Liège",
+   "185639"
+  ],
+  [
+   "Bruxelles [Brussel]",
+   "BEL",
+   "Bryssel",
+   "133859"
+  ],
+  [
+   "Brugge",
+   "BEL",
+   "West Flanderi",
+   "116246"
+  ],
+  [
+   "Schaerbeek",
+   "BEL",
+   "Bryssel",
+   "105692"
+  ],
+  [
+   "Namur",
+   "BEL",
+   "Namur",
+   "105419"
+  ],
+  [
+   "Mons",
+   "BEL",
+   "Hainaut",
+   "90935"
+  ],
+  [
+   "Belize City",
+   "BLZ",
+   "Belize City",
+   "55810"
+  ],
+  [
+   "Belmopan",
+   "BLZ",
+   "Cayo",
+   "7105"
+  ],
+  [
+   "Cotonou",
+   "BEN",
+   "Atlantique",
+   "536827"
+  ],
+  [
+   "Porto-Novo",
+   "BEN",
+   "Ouémé",
+   "194000"
+  ],
+  [
+   "Djougou",
+   "BEN",
+   "Atacora",
+   "134099"
+  ],
+  [
+   "Parakou",
+   "BEN",
+   "Borgou",
+   "103577"
+  ],
+  [
+   "Saint George",
+   "BMU",
+   "Saint George´s",
+   "1800"
+  ],
+  [
+   "Hamilton",
+   "BMU",
+   "Hamilton",
+   "1200"
+  ],
+  [
+   "Thimphu",
+   "BTN",
+   "Thimphu",
+   "22000"
+  ],
+  [
+   "Santa Cruz de la Sierra",
+   "BOL",
+   "Santa Cruz",
+   "935361"
+  ],
+  [
+   "La Paz",
+   "BOL",
+   "La Paz",
+   "758141"
+  ],
+  [
+   "El Alto",
+   "BOL",
+   "La Paz",
+   "534466"
+  ],
+  [
+   "Cochabamba",
+   "BOL",
+   "Cochabamba",
+   "482800"
+  ],
+  [
+   "Oruro",
+   "BOL",
+   "Oruro",
+   "223553"
+  ],
+  [
+   "Sucre",
+   "BOL",
+   "Chuquisaca",
+   "178426"
+  ],
+  [
+   "Potosí",
+   "BOL",
+   "Potosí",
+   "140642"
+  ],
+  [
+   "Tarija",
+   "BOL",
+   "Tarija",
+   "125255"
+  ],
+  [
+   "Sarajevo",
+   "BIH",
+   "Federaatio",
+   "360000"
+  ],
+  [
+   "Banja Luka",
+   "BIH",
+   "Republika Srpska",
+   "143079"
+  ],
+  [
+   "Zenica",
+   "BIH",
+   "Federaatio",
+   "96027"
+  ],
+  [
+   "Gaborone",
+   "BWA",
+   "Gaborone",
+   "213017"
+  ],
+  [
+   "Francistown",
+   "BWA",
+   "Francistown",
+   "101805"
+  ],
+  [
+   "São Paulo",
+   "BRA",
+   "São Paulo",
+   "9968485"
+  ],
+  [
+   "Rio de Janeiro",
+   "BRA",
+   "Rio de Janeiro",
+   "5598953"
+  ],
+  [
+   "Salvador",
+   "BRA",
+   "Bahia",
+   "2302832"
+  ],
+  [
+   "Belo Horizonte",
+   "BRA",
+   "Minas Gerais",
+   "2139125"
+  ],
+  [
+   "Fortaleza",
+   "BRA",
+   "Ceará",
+   "2097757"
+  ],
+  [
+   "Brasília",
+   "BRA",
+   "Distrito Federal",
+   "1969868"
+  ],
+  [
+   "Curitiba",
+   "BRA",
+   "Paraná",
+   "1584232"
+  ],
+  [
+   "Recife",
+   "BRA",
+   "Pernambuco",
+   "1378087"
+  ],
+  [
+   "Porto Alegre",
+   "BRA",
+   "Rio Grande do Sul",
+   "1314032"
+  ],
+  [
+   "Manaus",
+   "BRA",
+   "Amazonas",
+   "1255049"
+  ],
+  [
+   "Belém",
+   "BRA",
+   "Pará",
+   "1186926"
+  ],
+  [
+   "Guarulhos",
+   "BRA",
+   "São Paulo",
+   "1095874"
+  ],
+  [
+   "Goiânia",
+   "BRA",
+   "Goiás",
+   "1056330"
+  ],
+  [
+   "Campinas",
+   "BRA",
+   "São Paulo",
+   "950043"
+  ],
+  [
+   "São Gonçalo",
+   "BRA",
+   "Rio de Janeiro",
+   "869254"
+  ],
+  [
+   "Nova Iguaçu",
+   "BRA",
+   "Rio de Janeiro",
+   "862225"
+  ],
+  [
+   "São Luís",
+   "BRA",
+   "Maranhão",
+   "837588"
+  ],
+  [
+   "Maceió",
+   "BRA",
+   "Alagoas",
+   "786288"
+  ],
+  [
+   "Duque de Caxias",
+   "BRA",
+   "Rio de Janeiro",
+   "746758"
+  ],
+  [
+   "São Bernardo do Campo",
+   "BRA",
+   "São Paulo",
+   "723132"
+  ],
+  [
+   "Teresina",
+   "BRA",
+   "Piauí",
+   "691942"
+  ],
+  [
+   "Natal",
+   "BRA",
+   "Rio Grande do Norte",
+   "688955"
+  ],
+  [
+   "Osasco",
+   "BRA",
+   "São Paulo",
+   "659604"
+  ],
+  [
+   "Campo Grande",
+   "BRA",
+   "Mato Grosso do Sul",
+   "649593"
+  ],
+  [
+   "Santo André",
+   "BRA",
+   "São Paulo",
+   "630073"
+  ],
+  [
+   "João Pessoa",
+   "BRA",
+   "Paraíba",
+   "584029"
+  ]
+ ],
+ "layouts": {
+  "base": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P1_drop_header": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P2_drop_key": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P6_col_drift": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P5_header_orphan": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 0
+   },
+   {
+    "page": 2,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 3,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 4,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 5,
+    "lo": 102,
+    "hi": 136
+   }
+  ]
+ }
+}

@@ -1,0 +1,962 @@
+{
+ "doc_id": "spider_soccer_1_Team",
+ "uid": "spider.soccer_1.Team",
+ "split": "train",
+ "db": "soccer_1",
+ "table": "Team",
+ "src": "spider",
+ "cols": [
+  "team_api_id",
+  "team_fifa_api_id",
+  "team_long_name",
+  "team_short_name"
+ ],
+ "types": [
+  "INTEGER",
+  "INTEGER",
+  "TEXT",
+  "TEXT"
+ ],
+ "window": {
+  "start": 15,
+  "n": 136
+ },
+ "rows_per_page": 34,
+ "n_rows": 136,
+ "n_cols": 4,
+ "rows": [
+  [
+   "9996",
+   "111560",
+   "Royal Excel Mouscron",
+   "MOU"
+  ],
+  [
+   "10001",
+   "681",
+   "KVC Westerlo",
+   "WES"
+  ],
+  [
+   "9986",
+   "670",
+   "Sporting Charleroi",
+   "CHA"
+  ],
+  [
+   "9997",
+   "680",
+   "Sint-Truidense VV",
+   "STT"
+  ],
+  [
+   "9989",
+   "239",
+   "Lierse SK",
+   "LIE"
+  ],
+  [
+   "6351",
+   "2013",
+   "KAS Eupen",
+   "EUP"
+  ],
+  [
+   "1773",
+   "100087",
+   "Oud-Heverlee Leuven",
+   "O-H"
+  ],
+  [
+   "8475",
+   "110913",
+   "Waasland-Beveren",
+   "WAA"
+  ],
+  [
+   "8573",
+   "682",
+   "KV Oostende",
+   "OOS"
+  ],
+  [
+   "274581",
+   "111560",
+   "Royal Excel Mouscron",
+   "MOP"
+  ],
+  [
+   "10260",
+   "11",
+   "Manchester United",
+   "MUN"
+  ],
+  [
+   "10261",
+   "13",
+   "Newcastle United",
+   "NEW"
+  ],
+  [
+   "9825",
+   "1",
+   "Arsenal",
+   "ARS"
+  ],
+  [
+   "8659",
+   "109",
+   "West Bromwich Albion",
+   "WBA"
+  ],
+  [
+   "8472",
+   "106",
+   "Sunderland",
+   "SUN"
+  ],
+  [
+   "8650",
+   "9",
+   "Liverpool",
+   "LIV"
+  ],
+  [
+   "8654",
+   "19",
+   "West Ham United",
+   "WHU"
+  ],
+  [
+   "8528",
+   "1917",
+   "Wigan Athletic",
+   "WIG"
+  ],
+  [
+   "10252",
+   "2",
+   "Aston Villa",
+   "AVL"
+  ],
+  [
+   "8456",
+   "10",
+   "Manchester City",
+   "MCI"
+  ],
+  [
+   "8668",
+   "7",
+   "Everton",
+   "EVE"
+  ],
+  [
+   "8655",
+   "3",
+   "Blackburn Rovers",
+   "BLB"
+  ],
+  [
+   "8549",
+   "12",
+   "Middlesbrough",
+   "MID"
+  ],
+  [
+   "8586",
+   "18",
+   "Tottenham Hotspur",
+   "TOT"
+  ],
+  [
+   "8559",
+   "4",
+   "Bolton Wanderers",
+   "BOL"
+  ],
+  [
+   "10194",
+   "1806",
+   "Stoke City",
+   "STK"
+  ],
+  [
+   "8667",
+   "1952",
+   "Hull City",
+   "HUL"
+  ],
+  [
+   "9879",
+   "144",
+   "Fulham",
+   "FUL"
+  ],
+  [
+   "8455",
+   "5",
+   "Chelsea",
+   "CHE"
+  ],
+  [
+   "8462",
+   "1790",
+   "Portsmouth",
+   "POR"
+  ],
+  [
+   "8658",
+   "88",
+   "Birmingham City",
+   "BIR"
+  ],
+  [
+   "8602",
+   "110",
+   "Wolverhampton Wanderers",
+   "WOL"
+  ],
+  [
+   "8191",
+   "1796",
+   "Burnley",
+   "BUR"
+  ],
+  [
+   "8483",
+   "1926",
+   "Blackpool",
+   "BLA"
+  ],
+  [
+   "10003",
+   "1960",
+   "Swansea City",
+   "SWA"
+  ],
+  [
+   "10172",
+   "15",
+   "Queens Park Rangers",
+   "QPR"
+  ],
+  [
+   "9850",
+   "1792",
+   "Norwich City",
+   "NOR"
+  ],
+  [
+   "8466",
+   "17",
+   "Southampton",
+   "SOU"
+  ],
+  [
+   "9798",
+   "1793",
+   "Reading",
+   "REA"
+  ],
+  [
+   "9826",
+   "1799",
+   "Crystal Palace",
+   "CRY"
+  ],
+  [
+   "8344",
+   "1961",
+   "Cardiff City",
+   "CAR"
+  ],
+  [
+   "8197",
+   "95",
+   "Leicester City",
+   "LEI"
+  ],
+  [
+   "8678",
+   "1943",
+   "Bournemouth",
+   "BOU"
+  ],
+  [
+   "9817",
+   "1795",
+   "Watford",
+   "WAT"
+  ],
+  [
+   "8583",
+   "57",
+   "AJ Auxerre",
+   "AUX"
+  ],
+  [
+   "9830",
+   "71",
+   "FC Nantes",
+   "NAN"
+  ],
+  [
+   "9827",
+   "59",
+   "Girondins de Bordeaux",
+   "BOR"
+  ],
+  [
+   "7819",
+   "210",
+   "SM Caen",
+   "CAE"
+  ],
+  [
+   "9746",
+   "1738",
+   "Le Havre AC",
+   "LEH"
+  ],
+  [
+   "9831",
+   "72",
+   "OGC Nice",
+   "NIC"
+  ],
+  [
+   "8682",
+   "1739",
+   "Le Mans FC",
+   "LEM"
+  ],
+  [
+   "8689",
+   "217",
+   "FC Lorient",
+   "LOR"
+  ],
+  [
+   "9748",
+   "66",
+   "Olympique Lyonnais",
+   "LYO"
+  ],
+  [
+   "9941",
+   "1809",
+   "Toulouse FC",
+   "TOU"
+  ],
+  [
+   "9829",
+   "69",
+   "AS Monaco",
+   "MON"
+  ],
+  [
+   "9847",
+   "73",
+   "Paris Saint-Germain",
+   "PSG"
+  ],
+  [
+   "8481",
+   "1823",
+   "AS Nancy-Lorraine",
+   "NAN"
+  ],
+  [
+   "8639",
+   "65",
+   "LOSC Lille",
+   "LIL"
+  ],
+  [
+   "9851",
+   "74",
+   "Stade Rennais FC",
+   "REN"
+  ],
+  [
+   "8592",
+   "219",
+   "Olympique de Marseille",
+   "MAR"
+  ],
+  [
+   "9874",
+   "226",
+   "FC Sochaux-Montbéliard",
+   "SOC"
+  ],
+  [
+   "9855",
+   "1805",
+   "Grenoble Foot 38",
+   "GRE"
+  ],
+  [
+   "9873",
+   "110456",
+   "Valenciennes FC",
+   "VAL"
+  ],
+  [
+   "9853",
+   "1819",
+   "AS Saint-Étienne",
+   "ETI"
+  ],
+  [
+   "8588",
+   "64",
+   "RC Lens",
+   "LEN"
+  ],
+  [
+   "10249",
+   "70",
+   "Montpellier Hérault SC",
+   "MON"
+  ],
+  [
+   "4170",
+   "111376",
+   "US Boulogne Cote D'Opale",
+   "BOU"
+  ],
+  [
+   "108893",
+   "111989",
+   "AC Arles-Avignon",
+   "ARL"
+  ],
+  [
+   "8521",
+   "378",
+   "Stade Brestois 29",
+   "BRE"
+  ],
+  [
+   "8576",
+   "614",
+   "AC Ajaccio",
+   "AJA"
+  ],
+  [
+   "4087",
+   "111271",
+   "Évian Thonon Gaillard FC",
+   "ETG"
+  ],
+  [
+   "9836",
+   "110569",
+   "Dijon FCO",
+   "DIJ"
+  ],
+  [
+   "9837",
+   "379",
+   "Stade de Reims",
+   "REI"
+  ],
+  [
+   "7794",
+   "58",
+   "SC Bastia",
+   "BAS"
+  ],
+  [
+   "10242",
+   "294",
+   "ES Troyes AC",
+   "TRO"
+  ],
+  [
+   "9747",
+   "62",
+   "En Avant de Guingamp",
+   "GUI"
+  ],
+  [
+   "8550",
+   "68",
+   "FC Metz",
+   "MET"
+  ],
+  [
+   "8121",
+   "1530",
+   "Angers SCO",
+   "ANG"
+  ],
+  [
+   "6391",
+   "110316",
+   "GFC Ajaccio",
+   "GAJ"
+  ],
+  [
+   "9823",
+   "21",
+   "FC Bayern Munich",
+   "BMU"
+  ],
+  [
+   "9790",
+   "28",
+   "Hamburger SV",
+   "HAM"
+  ],
+  [
+   "8178",
+   "32",
+   "Bayer 04 Leverkusen",
+   "LEV"
+  ],
+  [
+   "9789",
+   "22",
+   "Borussia Dortmund",
+   "DOR"
+  ],
+  [
+   "10189",
+   "34",
+   "FC Schalke 04",
+   "S04"
+  ],
+  [
+   "9904",
+   "485",
+   "Hannover 96",
+   "HAN"
+  ],
+  [
+   "8721",
+   "175",
+   "VfL Wolfsburg",
+   "WOL"
+  ],
+  [
+   "8722",
+   "31",
+   "1. FC Köln",
+   "FCK"
+  ],
+  [
+   "9810",
+   "1824",
+   "Eintracht Frankfurt",
+   "EFR"
+  ],
+  [
+   "8177",
+   "166",
+   "Hertha BSC Berlin",
+   "HBE"
+  ],
+  [
+   "9912",
+   "159",
+   "DSC Arminia Bielefeld",
+   "BIE"
+  ],
+  [
+   "8697",
+   "38",
+   "SV Werder Bremen",
+   "WBR"
+  ],
+  [
+   "8398",
+   "162",
+   "FC Energie Cottbus",
+   "COT"
+  ],
+  [
+   "8226",
+   "10029",
+   "TSG 1899 Hoffenheim",
+   "HOF"
+  ],
+  [
+   "9788",
+   "23",
+   "Borussia Mönchengladbach",
+   "GLA"
+  ],
+  [
+   "10269",
+   "36",
+   "VfB Stuttgart",
+   "STU"
+  ],
+  [
+   "8295",
+   "1832",
+   "Karlsruher SC",
+   "KAR"
+  ],
+  [
+   "9911",
+   "160",
+   "VfL Bochum",
+   "BOC"
+  ],
+  [
+   "8358",
+   "25",
+   "SC Freiburg",
+   "FRE"
+  ],
+  [
+   "8165",
+   "171",
+   "1. FC Nürnberg",
+   "NUR"
+  ],
+  [
+   "9905",
+   "169",
+   "1. FSV Mainz 05",
+   "MAI"
+  ],
+  [
+   "8350",
+   "29",
+   "1. FC Kaiserslautern",
+   "KAI"
+  ],
+  [
+   "8152",
+   "110329",
+   "FC St. Pauli",
+   "STP"
+  ],
+  [
+   "8406",
+   "100409",
+   "FC Augsburg",
+   "AUG"
+  ],
+  [
+   "8194",
+   "110636",
+   "Fortuna Düsseldorf",
+   "FDU"
+  ],
+  [
+   "8357",
+   "165",
+   "SpVgg Greuther Fürth",
+   "GRF"
+  ],
+  [
+   "9776",
+   "110500",
+   "Eintracht Braunschweig",
+   "BRA"
+  ],
+  [
+   "8460",
+   "10030",
+   "SC Paderborn 07",
+   "PAD"
+  ],
+  [
+   "8234",
+   "111239",
+   "FC Ingolstadt 04",
+   "ING"
+  ],
+  [
+   "8262",
+   "110502",
+   "SV Darmstadt 98",
+   "DAR"
+  ],
+  [
+   "8524",
+   "39",
+   "Atalanta",
+   "ATA"
+  ],
+  [
+   "8551",
+   "1838",
+   "Siena",
+   "SIE"
+  ],
+  [
+   "8529",
+   "1842",
+   "Cagliari",
+   "CAG"
+  ],
+  [
+   "8543",
+   "46",
+   "Lazio",
+   "LAZ"
+  ],
+  [
+   "8530",
+   "110364",
+   "Catania",
+   "CAT"
+  ],
+  [
+   "10233",
+   "110556",
+   "Genoa",
+   "GEN"
+  ],
+  [
+   "8533",
+   "192",
+   "Chievo Verona",
+   "CHI"
+  ],
+  [
+   "8690",
+   "203",
+   "Reggio Calabria",
+   "REG"
+  ],
+  [
+   "8535",
+   "110374",
+   "Fiorentina",
+   "FIO"
+  ],
+  [
+   "9885",
+   "45",
+   "Juventus",
+   "JUV"
+  ],
+  [
+   "8564",
+   "47",
+   "Milan",
+   "ACM"
+  ],
+  [
+   "9857",
+   "189",
+   "Bologna",
+   "BOL"
+  ],
+  [
+   "8686",
+   "52",
+   "Roma",
+   "ROM"
+  ],
+  [
+   "9875",
+   "48",
+   "Napoli",
+   "NAP"
+  ],
+  [
+   "9882",
+   "1837",
+   "Sampdoria",
+   "SAM"
+  ],
+  [
+   "8636",
+   "44",
+   "Inter",
+   "INT"
+  ],
+  [
+   "9804",
+   "54",
+   "Torino",
+   "TOR"
+  ],
+  [
+   "9888",
+   "347",
+   "Lecce",
+   "LEC"
+  ],
+  [
+   "8600",
+   "55",
+   "Udinese",
+   "UDI"
+  ],
+  [
+   "8540",
+   "1843",
+   "Palermo",
+   "PAL"
+  ],
+  [
+   "9976",
+   "1848",
+   "Bari",
+   "BAR"
+  ],
+  [
+   "8537",
+   "1844",
+   "Livorno",
+   "LIV"
+  ],
+  [
+   "10167",
+   "50",
+   "Parma",
+   "PAR"
+  ],
+  [
+   "9880",
+   "110915",
+   "Cesena",
+   "CES"
+  ],
+  [
+   "9858",
+   "190",
+   "Brescia",
+   "BRE"
+  ],
+  [
+   "6269",
+   "112225",
+   "Novara",
+   "NOV"
+  ],
+  [
+   "9878",
+   "200",
+   "Pescara",
+   "PES"
+  ]
+ ],
+ "layouts": {
+  "base": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P1_drop_header": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P2_drop_key": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P6_col_drift": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P5_header_orphan": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 0
+   },
+   {
+    "page": 2,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 3,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 4,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 5,
+    "lo": 102,
+    "hi": 136
+   }
+  ]
+ }
+}

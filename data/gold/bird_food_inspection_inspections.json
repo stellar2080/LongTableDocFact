@@ -1,0 +1,962 @@
+{
+ "doc_id": "bird_food_inspection_inspections",
+ "uid": "bird.food_inspection.inspections",
+ "split": "test",
+ "db": "food_inspection",
+ "table": "inspections",
+ "src": "bird",
+ "cols": [
+  "business_id",
+  "score",
+  "date",
+  "type"
+ ],
+ "types": [
+  "INTEGER",
+  "INTEGER",
+  "DATE",
+  "TEXT"
+ ],
+ "window": {
+  "start": 54,
+  "n": 136
+ },
+ "rows_per_page": 34,
+ "n_rows": 136,
+ "n_cols": 4,
+ "rows": [
+  [
+   "73",
+   "92",
+   "2016-09-27",
+   "Routine - Unscheduled"
+  ],
+  [
+   "76",
+   "98",
+   "2013-11-18",
+   "Routine - Unscheduled"
+  ],
+  [
+   "76",
+   "96",
+   "2014-06-12",
+   "Routine - Unscheduled"
+  ],
+  [
+   "76",
+   "100",
+   "2014-11-24",
+   "Routine - Unscheduled"
+  ],
+  [
+   "76",
+   "100",
+   "2016-03-11",
+   "Routine - Unscheduled"
+  ],
+  [
+   "77",
+   "100",
+   "2013-11-18",
+   "Routine - Unscheduled"
+  ],
+  [
+   "77",
+   "94",
+   "2014-06-12",
+   "Routine - Unscheduled"
+  ],
+  [
+   "77",
+   "96",
+   "2014-11-24",
+   "Routine - Unscheduled"
+  ],
+  [
+   "77",
+   "91",
+   "2016-03-11",
+   "Routine - Unscheduled"
+  ],
+  [
+   "80",
+   "86",
+   "2013-12-04",
+   "Routine - Unscheduled"
+  ],
+  [
+   "80",
+   "100",
+   "2014-05-20",
+   "Routine - Unscheduled"
+  ],
+  [
+   "80",
+   "98",
+   "2016-04-12",
+   "Routine - Unscheduled"
+  ],
+  [
+   "88",
+   "78",
+   "2014-02-11",
+   "Routine - Unscheduled"
+  ],
+  [
+   "88",
+   null,
+   "2014-03-19",
+   "Reinspection/Followup"
+  ],
+  [
+   "88",
+   "74",
+   "2014-10-14",
+   "Routine - Unscheduled"
+  ],
+  [
+   "88",
+   null,
+   "2014-10-16",
+   "Reinspection/Followup"
+  ],
+  [
+   "88",
+   null,
+   "2014-10-17",
+   "Reinspection/Followup"
+  ],
+  [
+   "88",
+   null,
+   "2014-10-24",
+   "Reinspection/Followup"
+  ],
+  [
+   "88",
+   null,
+   "2014-11-10",
+   "Reinspection/Followup"
+  ],
+  [
+   "88",
+   "89",
+   "2015-08-24",
+   "Routine - Unscheduled"
+  ],
+  [
+   "88",
+   null,
+   "2015-10-06",
+   "Reinspection/Followup"
+  ],
+  [
+   "95",
+   "86",
+   "2014-05-06",
+   "Routine - Unscheduled"
+  ],
+  [
+   "95",
+   null,
+   "2014-05-23",
+   "Reinspection/Followup"
+  ],
+  [
+   "95",
+   "85",
+   "2014-10-09",
+   "Routine - Unscheduled"
+  ],
+  [
+   "95",
+   "88",
+   "2015-12-10",
+   "Routine - Unscheduled"
+  ],
+  [
+   "95",
+   "86",
+   "2016-07-18",
+   "Routine - Unscheduled"
+  ],
+  [
+   "95",
+   null,
+   "2016-08-29",
+   "Reinspection/Followup"
+  ],
+  [
+   "98",
+   "96",
+   "2014-03-24",
+   "Routine - Unscheduled"
+  ],
+  [
+   "98",
+   "94",
+   "2015-06-29",
+   "Routine - Unscheduled"
+  ],
+  [
+   "98",
+   "96",
+   "2016-03-16",
+   "Routine - Unscheduled"
+  ],
+  [
+   "99",
+   "76",
+   "2015-08-11",
+   "Routine - Unscheduled"
+  ],
+  [
+   "99",
+   null,
+   "2015-08-18",
+   "Reinspection/Followup"
+  ],
+  [
+   "101",
+   "100",
+   "2013-10-30",
+   "Routine - Unscheduled"
+  ],
+  [
+   "101",
+   "96",
+   "2014-09-02",
+   "Routine - Unscheduled"
+  ],
+  [
+   "101",
+   "98",
+   "2016-05-25",
+   "Routine - Unscheduled"
+  ],
+  [
+   "102",
+   "91",
+   "2014-05-07",
+   "Routine - Unscheduled"
+  ],
+  [
+   "102",
+   null,
+   "2014-05-14",
+   "Reinspection/Followup"
+  ],
+  [
+   "102",
+   "100",
+   "2015-06-09",
+   "Routine - Unscheduled"
+  ],
+  [
+   "108",
+   "80",
+   "2013-11-05",
+   "Routine - Unscheduled"
+  ],
+  [
+   "108",
+   null,
+   "2013-11-15",
+   "Reinspection/Followup"
+  ],
+  [
+   "108",
+   "94",
+   "2015-04-17",
+   "Routine - Unscheduled"
+  ],
+  [
+   "116",
+   "96",
+   "2014-09-10",
+   "Routine - Unscheduled"
+  ],
+  [
+   "116",
+   null,
+   "2015-08-14",
+   "Non-inspection site visit"
+  ],
+  [
+   "116",
+   "76",
+   "2016-05-27",
+   "Routine - Unscheduled"
+  ],
+  [
+   "116",
+   null,
+   "2016-06-10",
+   "Reinspection/Followup"
+  ],
+  [
+   "121",
+   "87",
+   "2014-01-29",
+   "Routine - Unscheduled"
+  ],
+  [
+   "121",
+   null,
+   "2014-02-12",
+   "Reinspection/Followup"
+  ],
+  [
+   "121",
+   "90",
+   "2014-08-13",
+   "Routine - Unscheduled"
+  ],
+  [
+   "121",
+   null,
+   "2014-08-20",
+   "Reinspection/Followup"
+  ],
+  [
+   "121",
+   "86",
+   "2015-10-20",
+   "Routine - Unscheduled"
+  ],
+  [
+   "121",
+   null,
+   "2015-10-29",
+   "Reinspection/Followup"
+  ],
+  [
+   "126",
+   "70",
+   "2014-04-10",
+   "Routine - Unscheduled"
+  ],
+  [
+   "126",
+   "75",
+   "2014-10-28",
+   "Routine - Unscheduled"
+  ],
+  [
+   "126",
+   null,
+   "2014-11-03",
+   "Reinspection/Followup"
+  ],
+  [
+   "126",
+   "80",
+   "2015-12-01",
+   "Routine - Unscheduled"
+  ],
+  [
+   "126",
+   null,
+   "2015-12-01",
+   "Complaint"
+  ],
+  [
+   "126",
+   null,
+   "2016-05-10",
+   "Complaint"
+  ],
+  [
+   "132",
+   "88",
+   "2014-06-25",
+   "Routine - Unscheduled"
+  ],
+  [
+   "132",
+   null,
+   "2014-07-17",
+   "Reinspection/Followup"
+  ],
+  [
+   "132",
+   "86",
+   "2015-02-25",
+   "Routine - Unscheduled"
+  ],
+  [
+   "132",
+   null,
+   "2016-05-09",
+   "Reinspection/Followup"
+  ],
+  [
+   "132",
+   "81",
+   "2016-05-09",
+   "Routine - Unscheduled"
+  ],
+  [
+   "134",
+   "98",
+   "2015-08-06",
+   "Routine - Unscheduled"
+  ],
+  [
+   "140",
+   "80",
+   "2013-11-22",
+   "Routine - Unscheduled"
+  ],
+  [
+   "140",
+   null,
+   "2013-12-06",
+   "Reinspection/Followup"
+  ],
+  [
+   "140",
+   null,
+   "2013-12-27",
+   "Non-inspection site visit"
+  ],
+  [
+   "140",
+   "96",
+   "2014-07-09",
+   "Routine - Unscheduled"
+  ],
+  [
+   "140",
+   "85",
+   "2016-04-14",
+   "Routine - Unscheduled"
+  ],
+  [
+   "140",
+   null,
+   "2016-05-20",
+   "Reinspection/Followup"
+  ],
+  [
+   "141",
+   "98",
+   "2014-04-09",
+   "Routine - Unscheduled"
+  ],
+  [
+   "141",
+   "100",
+   "2014-10-17",
+   "Routine - Unscheduled"
+  ],
+  [
+   "141",
+   "100",
+   "2016-06-27",
+   "Routine - Unscheduled"
+  ],
+  [
+   "164",
+   "100",
+   "2014-04-03",
+   "Routine - Unscheduled"
+  ],
+  [
+   "164",
+   "100",
+   "2014-10-17",
+   "Routine - Unscheduled"
+  ],
+  [
+   "164",
+   "96",
+   "2015-11-06",
+   "Routine - Unscheduled"
+  ],
+  [
+   "178",
+   "96",
+   "2014-02-04",
+   "Routine - Unscheduled"
+  ],
+  [
+   "178",
+   "90",
+   "2014-07-30",
+   "Routine - Unscheduled"
+  ],
+  [
+   "178",
+   "66",
+   "2016-06-23",
+   "Routine - Unscheduled"
+  ],
+  [
+   "178",
+   null,
+   "2016-07-08",
+   "Reinspection/Followup"
+  ],
+  [
+   "179",
+   "94",
+   "2014-05-22",
+   "Routine - Unscheduled"
+  ],
+  [
+   "180",
+   "91",
+   "2013-10-21",
+   "Routine - Unscheduled"
+  ],
+  [
+   "180",
+   null,
+   "2013-10-21",
+   "Reinspection/Followup"
+  ],
+  [
+   "180",
+   "100",
+   "2014-05-20",
+   "Routine - Unscheduled"
+  ],
+  [
+   "180",
+   "91",
+   "2014-11-04",
+   "Routine - Unscheduled"
+  ],
+  [
+   "180",
+   "88",
+   "2016-01-06",
+   "Routine - Unscheduled"
+  ],
+  [
+   "180",
+   "98",
+   "2016-06-17",
+   "Routine - Unscheduled"
+  ],
+  [
+   "180",
+   null,
+   "2016-07-19",
+   "Non-inspection site visit"
+  ],
+  [
+   "184",
+   "96",
+   "2014-09-23",
+   "Routine - Unscheduled"
+  ],
+  [
+   "184",
+   "98",
+   "2016-10-03",
+   "Routine - Unscheduled"
+  ],
+  [
+   "187",
+   "100",
+   "2014-04-01",
+   "Routine - Unscheduled"
+  ],
+  [
+   "187",
+   "100",
+   "2014-10-23",
+   "Routine - Unscheduled"
+  ],
+  [
+   "187",
+   null,
+   "2016-04-29",
+   "Non-inspection site visit"
+  ],
+  [
+   "187",
+   "89",
+   "2016-05-11",
+   "Routine - Unscheduled"
+  ],
+  [
+   "190",
+   "98",
+   "2014-04-21",
+   "Routine - Unscheduled"
+  ],
+  [
+   "190",
+   "92",
+   "2015-03-27",
+   "Routine - Unscheduled"
+  ],
+  [
+   "192",
+   "92",
+   "2014-08-13",
+   "Routine - Unscheduled"
+  ],
+  [
+   "192",
+   "90",
+   "2016-06-28",
+   "Routine - Unscheduled"
+  ],
+  [
+   "194",
+   "88",
+   "2014-03-05",
+   "Routine - Unscheduled"
+  ],
+  [
+   "194",
+   "90",
+   "2014-03-07",
+   "Routine - Unscheduled"
+  ],
+  [
+   "194",
+   "80",
+   "2015-04-20",
+   "Routine - Unscheduled"
+  ],
+  [
+   "194",
+   null,
+   "2015-04-29",
+   "Reinspection/Followup"
+  ],
+  [
+   "198",
+   "96",
+   "2014-05-05",
+   "Routine - Unscheduled"
+  ],
+  [
+   "198",
+   "94",
+   "2015-02-06",
+   "Routine - Unscheduled"
+  ],
+  [
+   "198",
+   "92",
+   "2015-10-29",
+   "Routine - Unscheduled"
+  ],
+  [
+   "200",
+   "92",
+   "2014-03-17",
+   "Routine - Unscheduled"
+  ],
+  [
+   "200",
+   "87",
+   "2015-01-29",
+   "Routine - Unscheduled"
+  ],
+  [
+   "200",
+   null,
+   "2015-02-20",
+   "Reinspection/Followup"
+  ],
+  [
+   "200",
+   "94",
+   "2015-10-01",
+   "Routine - Unscheduled"
+  ],
+  [
+   "208",
+   "91",
+   "2014-03-13",
+   "Routine - Unscheduled"
+  ],
+  [
+   "208",
+   null,
+   "2014-04-15",
+   "Reinspection/Followup"
+  ],
+  [
+   "208",
+   null,
+   "2014-06-03",
+   "Complaint"
+  ],
+  [
+   "208",
+   "94",
+   "2015-02-12",
+   "Routine - Unscheduled"
+  ],
+  [
+   "208",
+   null,
+   "2015-02-24",
+   "Reinspection/Followup"
+  ],
+  [
+   "208",
+   null,
+   "2015-09-28",
+   "Non-inspection site visit"
+  ],
+  [
+   "208",
+   "92",
+   "2015-10-07",
+   "Routine - Unscheduled"
+  ],
+  [
+   "216",
+   "100",
+   "2013-10-17",
+   "Routine - Unscheduled"
+  ],
+  [
+   "216",
+   "100",
+   "2014-06-26",
+   "Routine - Unscheduled"
+  ],
+  [
+   "216",
+   "100",
+   "2015-01-26",
+   "Routine - Unscheduled"
+  ],
+  [
+   "217",
+   "100",
+   "2013-12-09",
+   "Routine - Unscheduled"
+  ],
+  [
+   "217",
+   null,
+   "2014-03-11",
+   "Complaint"
+  ],
+  [
+   "217",
+   "94",
+   "2014-06-24",
+   "Routine - Unscheduled"
+  ],
+  [
+   "217",
+   "94",
+   "2015-08-18",
+   "Routine - Unscheduled"
+  ],
+  [
+   "217",
+   "94",
+   "2016-03-29",
+   "Routine - Unscheduled"
+  ],
+  [
+   "217",
+   "90",
+   "2016-09-12",
+   "Routine - Unscheduled"
+  ],
+  [
+   "221",
+   "91",
+   "2014-01-22",
+   "Routine - Unscheduled"
+  ],
+  [
+   "221",
+   "100",
+   "2016-05-11",
+   "Routine - Unscheduled"
+  ],
+  [
+   "226",
+   "89",
+   "2014-09-10",
+   "Routine - Unscheduled"
+  ],
+  [
+   "226",
+   null,
+   "2015-04-30",
+   "Non-inspection site visit"
+  ],
+  [
+   "226",
+   "82",
+   "2016-05-23",
+   "Routine - Unscheduled"
+  ],
+  [
+   "226",
+   null,
+   "2016-06-27",
+   "Reinspection/Followup"
+  ],
+  [
+   "231",
+   "92",
+   "2014-02-04",
+   "Routine - Unscheduled"
+  ],
+  [
+   "231",
+   "92",
+   "2014-09-02",
+   "Routine - Unscheduled"
+  ],
+  [
+   "231",
+   null,
+   "2014-09-11",
+   "Reinspection/Followup"
+  ],
+  [
+   "231",
+   "88",
+   "2016-03-01",
+   "Routine - Unscheduled"
+  ],
+  [
+   "231",
+   null,
+   "2016-03-16",
+   "Reinspection/Followup"
+  ],
+  [
+   "234",
+   "79",
+   "2014-04-15",
+   "Routine - Unscheduled"
+  ]
+ ],
+ "layouts": {
+  "base": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P1_drop_header": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P2_drop_key": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P6_col_drift": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 2,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 3,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 4,
+    "lo": 102,
+    "hi": 136
+   }
+  ],
+  "P5_header_orphan": [
+   {
+    "page": 1,
+    "lo": 0,
+    "hi": 0
+   },
+   {
+    "page": 2,
+    "lo": 0,
+    "hi": 34
+   },
+   {
+    "page": 3,
+    "lo": 34,
+    "hi": 68
+   },
+   {
+    "page": 4,
+    "lo": 68,
+    "hi": 102
+   },
+   {
+    "page": 5,
+    "lo": 102,
+    "hi": 136
+   }
+  ]
+ }
+}
